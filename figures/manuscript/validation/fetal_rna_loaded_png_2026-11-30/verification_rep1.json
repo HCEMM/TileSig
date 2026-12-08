@@ -1,0 +1,20 @@
+{
+  "status": "verified",
+  "runs": 24,
+  "runs_per_size_and_engine": 1,
+  "primary_comparator_runs": 12,
+  "cuda_runs": 8,
+  "all_renders_completed": true,
+  "all_input_hashes_match_archive": true,
+  "all_numeric_and_order_checks_passed": true,
+  "tile_sig_rgba_identical_across_all_backends": true,
+  "all_cuda_vram_sampled": true,
+  "all_workers_below_48_gib": true,
+  "official_csv_sha256": "2f9e25cb154445450c0a7501075ceb0cda00ae59de8854152befc181e52d056a",
+  "matrix_sha256": {
+    "2400": "7332794b200ceecaef976eabc05c537d380fcf45f0b6c8735bc4b8bc1bc03302",
+    "10000": "98d246516b23f0b39bd1c28ac65bcbdf3747ae833e2cf01f9497b9789aa3ff25",
+    "50000": "6504f0f0f413396d2a06d5530b2194a10051d14f29c9efefe7361c179d82d49d",
+    "71752": "5bc214b0cbfe54bef48d243b4060b9790a12fce780d962b84775c6426b8ab039"
+  }
+}

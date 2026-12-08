@@ -1,0 +1,273 @@
+[
+  {
+    "id": "07_ts_first",
+    "title": "Read several event types in one cell",
+    "figures": [
+      "07_ts_first__first_event_view"
+    ],
+    "code": "code/07_ts_first.py",
+    "synthetic": true
+  },
+  {
+    "id": "07_ts_oncoprint",
+    "title": "Read a gene-by-sample OncoPrint",
+    "figures": [
+      "07_ts_oncoprint__gene_alterations"
+    ],
+    "code": "code/07_ts_oncoprint.py",
+    "synthetic": true
+  },
+  {
+    "id": "07_ts_parser",
+    "title": "Choose the token separator explicitly",
+    "figures": [
+      "07_ts_parser__custom_separator"
+    ],
+    "code": "code/07_ts_parser.py",
+    "synthetic": true
+  },
+  {
+    "id": "07_ts_binary",
+    "title": "Provide one binary matrix per type",
+    "figures": [
+      "07_ts_binary__binary_input"
+    ],
+    "code": "code/07_ts_binary.py",
+    "synthetic": true
+  },
+  {
+    "id": "07_ts_align",
+    "title": "Align partially overlapping binary tables by ID",
+    "figures": [
+      "07_ts_align__aligned_binary_tables"
+    ],
+    "code": "code/07_ts_align.py",
+    "synthetic": true
+  },
+  {
+    "id": "07_ts_generated",
+    "title": "Generate distinct marks and a matching key",
+    "figures": [
+      "07_ts_generated__generated_event_marks"
+    ],
+    "code": "code/07_ts_generated.py",
+    "synthetic": true
+  },
+  {
+    "id": "07_ts_layer_order",
+    "title": "Let the mapping control the painting order",
+    "figures": [
+      "07_ts_layer_order__drop_over_shift",
+      "07_ts_layer_order__shift_over_drop"
+    ],
+    "code": "code/07_ts_layer_order.py",
+    "synthetic": true
+  },
+  {
+    "id": "07_ts_background",
+    "title": "Paint a light background or leave no-event cells white",
+    "figures": [
+      "07_ts_background__light_tiles",
+      "07_ts_background__white_gaps"
+    ],
+    "code": "code/07_ts_background.py",
+    "synthetic": true
+  },
+  {
+    "id": "07_ts_single",
+    "title": "Build a combined mark from the active-type dictionary",
+    "figures": [
+      "07_ts_single__combined_callback"
+    ],
+    "code": "code/07_ts_single.py",
+    "synthetic": true
+  },
+  {
+    "id": "07_ts_preview",
+    "title": "Preview single, paired and triple combinations",
+    "figures": [
+      "07_ts_preview__combination_preview"
+    ],
+    "code": "code/07_ts_preview.py",
+    "synthetic": true
+  },
+  {
+    "id": "07_ts_secondary",
+    "title": "Keep secondary tags separate from primary event totals",
+    "figures": [
+      "07_ts_secondary__primary_and_secondary"
+    ],
+    "code": "code/07_ts_secondary.py",
+    "synthetic": true
+  },
+  {
+    "id": "07_ts_vector",
+    "title": "Batch event layers without changing their meaning",
+    "figures": [
+      "07_ts_vector__scalar",
+      "07_ts_vector__vectorized"
+    ],
+    "code": "code/07_ts_vector.py",
+    "synthetic": true
+  },
+  {
+    "id": "07_ts_indices",
+    "title": "Inspect final displayed positions in a batched callback",
+    "figures": [
+      "07_ts_indices__indexed_batch_callback"
+    ],
+    "code": "code/07_ts_indices.py",
+    "synthetic": true
+  },
+  {
+    "id": "07_ts_labels",
+    "title": "Place names and percentages on opposite sides",
+    "figures": [
+      "07_ts_labels__names_left",
+      "07_ts_labels__no_percentages"
+    ],
+    "code": "code/07_ts_labels.py",
+    "synthetic": true
+  },
+  {
+    "id": "07_ts_filter",
+    "title": "Remove empty axes while retaining source meaning",
+    "figures": [
+      "07_ts_filter__all_axes",
+      "07_ts_filter__nonempty_axes"
+    ],
+    "code": "code/07_ts_filter.py",
+    "synthetic": true
+  },
+  {
+    "id": "07_ts_orders",
+    "title": "Compare input, pattern and explicit ordering",
+    "figures": [
+      "07_ts_orders__explicit",
+      "07_ts_orders__input",
+      "07_ts_orders__pattern"
+    ],
+    "code": "code/07_ts_orders.py",
+    "synthetic": true
+  },
+  {
+    "id": "07_ts_split",
+    "title": "Split event views without reclustering the binary mask",
+    "figures": [
+      "07_ts_split__grouped_event_view"
+    ],
+    "code": "code/07_ts_split.py",
+    "synthetic": true
+  },
+  {
+    "id": "07_ts_selected_bars",
+    "title": "Summarize selected event types on either axis",
+    "figures": [
+      "07_ts_selected_bars__selected_type_counts"
+    ],
+    "code": "code/07_ts_selected_bars.py",
+    "synthetic": true
+  },
+  {
+    "id": "07_ts_fractions",
+    "title": "Distinguish event fractions from affected-item percentages",
+    "figures": [
+      "07_ts_fractions__cooccurring_fractions"
+    ],
+    "code": "code/07_ts_fractions.py",
+    "synthetic": true
+  },
+  {
+    "id": "07_ts_item_colors",
+    "title": "Bind one-type bar colours to original run IDs",
+    "figures": [
+      "07_ts_item_colors__identity_bound_bar_colors"
+    ],
+    "code": "code/07_ts_item_colors.py",
+    "synthetic": true
+  },
+  {
+    "id": "07_ts_bar_sides",
+    "title": "Compare two directions for a left-hand summary axis",
+    "figures": [
+      "07_ts_bar_sides__normal_left_summary",
+      "07_ts_bar_sides__reverse_left_summary"
+    ],
+    "code": "code/07_ts_bar_sides.py",
+    "synthetic": true
+  },
+  {
+    "id": "07_ts_context",
+    "title": "Combine event totals with independent metadata tracks",
+    "figures": [
+      "07_ts_context__metadata_context"
+    ],
+    "code": "code/07_ts_context.py",
+    "synthetic": true
+  },
+  {
+    "id": "07_ts_table_import",
+    "title": "Read a local event table and retain its IDs",
+    "figures": [
+      "07_ts_table_import__local_table"
+    ],
+    "code": "code/07_ts_table_import.py",
+    "synthetic": true
+  },
+  {
+    "id": "07_ts_horizontal",
+    "title": "Align an event view with a numeric module matrix",
+    "figures": [
+      "07_ts_horizontal__events_and_response"
+    ],
+    "code": "code/07_ts_horizontal.py",
+    "synthetic": true
+  },
+  {
+    "id": "07_ts_vertical",
+    "title": "Align an event view with a numeric run matrix",
+    "figures": [
+      "07_ts_vertical__events_and_run_metrics"
+    ],
+    "code": "code/07_ts_vertical.py",
+    "synthetic": true
+  },
+  {
+    "id": "07_ts_composed_split",
+    "title": "Apply shared groups to an event composition",
+    "figures": [
+      "07_ts_composed_split__shared_groups"
+    ],
+    "code": "code/07_ts_composed_split.py",
+    "synthetic": true
+  },
+  {
+    "id": "07_ts_copy_subset",
+    "title": "Retain event identity through copying, subsetting and renaming",
+    "figures": [
+      "07_ts_copy_subset__copied",
+      "07_ts_copy_subset__selected_and_renamed"
+    ],
+    "code": "code/07_ts_copy_subset.py",
+    "synthetic": true
+  },
+  {
+    "id": "07_ts_recompute",
+    "title": "Recompute percentages for a deliberately selected cohort",
+    "figures": [
+      "07_ts_recompute__selected_denominator_4",
+      "07_ts_recompute__source_denominator_12"
+    ],
+    "code": "code/07_ts_recompute.py",
+    "synthetic": true
+  },
+  {
+    "id": "07_ts_long_table",
+    "title": "Build an OncoPrint directly from event records",
+    "figures": [
+      "07_ts_long_table__full_cohort"
+    ],
+    "code": "code/07_ts_long_table.py",
+    "synthetic": true
+  }
+]

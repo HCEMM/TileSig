@@ -1,0 +1,2624 @@
+[
+  {
+    "source": "docs/book_gallery_en/code/01_first_heatmap.py",
+    "packaged": "figures/user_guide/code/01_first_heatmap.py",
+    "bytes": 832,
+    "sha256": "be8c4baa13c246c5714a1ba81a2e0561a2d9de3459eeb5e780c6edb81c391fc5"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_borders.py",
+    "packaged": "figures/user_guide/code/02_borders.py",
+    "bytes": 1905,
+    "sha256": "77df8bf301a34c086d489e3173a565ffdabc6525c096bbd605479be0ed47b88b"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_categorical.py",
+    "packaged": "figures/user_guide/code/02_categorical.py",
+    "bytes": 1834,
+    "sha256": "684e8ca3b6d7d2e614d335d0736c4764caf988ae1da812e8f7c01f5c8a5dec7b"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_cell_text.py",
+    "packaged": "figures/user_guide/code/02_cell_text.py",
+    "bytes": 1843,
+    "sha256": "691964b7ad3d3e06f37d5580f1da7c4c7ba8ad5670d091fbaacc1501aa51a5c1"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_cluster.py",
+    "packaged": "figures/user_guide/code/02_cluster.py",
+    "bytes": 2089,
+    "sha256": "f77d5f47850a650a8d43bc54c7167e18b651655ddff22b68bf203aa1667fb1e2"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_colors.py",
+    "packaged": "figures/user_guide/code/02_colors.py",
+    "bytes": 1811,
+    "sha256": "2cab120e2e35eedb12e5ef8ca235ded4dc018c85d17f8f6fed2691013853db6b"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_correlation.py",
+    "packaged": "figures/user_guide/code/02_correlation.py",
+    "bytes": 1793,
+    "sha256": "29fe3990221111cfa5ddbf26c9795cf0340475b55e8fb96a0a0f61c8cd4576ad"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_external_tree.py",
+    "packaged": "figures/user_guide/code/02_external_tree.py",
+    "bytes": 1959,
+    "sha256": "decee969c6594f7d576a102425a3e1dd2282934dde6037da52836189d3854f48"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_order.py",
+    "packaged": "figures/user_guide/code/02_order.py",
+    "bytes": 1837,
+    "sha256": "1155f2efbd5f38eff1d2b41423b9810d92e2b2b79be3ea8b92064052d156f52c"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_raster.py",
+    "packaged": "figures/user_guide/code/02_raster.py",
+    "bytes": 1718,
+    "sha256": "605018a21047ee57853969dd92485d242de36c09dbfb3a7a7395ca6a39fca5bc"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_size.py",
+    "packaged": "figures/user_guide/code/02_size.py",
+    "bytes": 1759,
+    "sha256": "8ee39122d9f2608fdab4c82d3c306e70512904fb2f30d54ccb93ff06338606e6"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_splits.py",
+    "packaged": "figures/user_guide/code/02_splits.py",
+    "bytes": 1881,
+    "sha256": "ce8d09991b7918fcaed8062f9230b47402b08f2c1a72765dbf6b27b30886e798"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_titles.py",
+    "packaged": "figures/user_guide/code/02_titles.py",
+    "bytes": 1968,
+    "sha256": "ed1651769b9adde7aed68e85dc2c3ed4071e4464c5c37745575855d812e43ca4"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_ts_area_raster.py",
+    "packaged": "figures/user_guide/code/02_ts_area_raster.py",
+    "bytes": 3068,
+    "sha256": "d84b554cbc65780d7a0cd1a52f657eb95e08fcd640399a4c9f1bae221b0a3cd2"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_ts_automatic_ordering.py",
+    "packaged": "figures/user_guide/code/02_ts_automatic_ordering.py",
+    "bytes": 5523,
+    "sha256": "cdb82c6a63455a6f5c92c6e7c26b9f6ecaefcd92579a905d5cf376b009991890"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_ts_axis_scaling.py",
+    "packaged": "figures/user_guide/code/02_ts_axis_scaling.py",
+    "bytes": 4601,
+    "sha256": "040a9890c5563a25524392c575249e831358a5136b0f8a9e90f9d36773a20ac3"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_ts_categories.py",
+    "packaged": "figures/user_guide/code/02_ts_categories.py",
+    "bytes": 3095,
+    "sha256": "0aed7fa12b2b5fbceadaac88fdf49605f9a1c4cbe785a4e4abe0562c0cc72c17"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_ts_cells.py",
+    "packaged": "figures/user_guide/code/02_ts_cells.py",
+    "bytes": 2742,
+    "sha256": "b8a24625845f4f4d3c32d1241bf6cbb358887977ca3d6d4ac956870558317a07"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_ts_colour_spaces.py",
+    "packaged": "figures/user_guide/code/02_ts_colour_spaces.py",
+    "bytes": 2956,
+    "sha256": "269ec0825f3ab6d9fa201568f713b5fd0c6fef6e70b966b8005974e2e0e78c63"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_ts_continuous_palettes.py",
+    "packaged": "figures/user_guide/code/02_ts_continuous_palettes.py",
+    "bytes": 5291,
+    "sha256": "04ea9c17556e4727d6b21b95c8a2ccd1eb3aac90d5b8655a044191b31c83ef8c"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_ts_dimensions.py",
+    "packaged": "figures/user_guide/code/02_ts_dimensions.py",
+    "bytes": 2773,
+    "sha256": "bb54aa702696246e19d45589a660e3bb810b71f96e637b8dfbd96236ea935dcb"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_ts_distances.py",
+    "packaged": "figures/user_guide/code/02_ts_distances.py",
+    "bytes": 3740,
+    "sha256": "984bb33c40c3fb284e0290ac399c7ca68e50110be781122f2a34ff0cedab490a"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_ts_export.py",
+    "packaged": "figures/user_guide/code/02_ts_export.py",
+    "bytes": 2896,
+    "sha256": "c74cf4e914ce9e4d1bc62a16afd76232a37b3895e98e326692838fe096e8d8d3"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_ts_extract.py",
+    "packaged": "figures/user_guide/code/02_ts_extract.py",
+    "bytes": 2948,
+    "sha256": "90f4c345e37dc3b3b36bb0c471063449eddee59981c901f5f3eb7be4564810d7"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_ts_kmeans.py",
+    "packaged": "figures/user_guide/code/02_ts_kmeans.py",
+    "bytes": 2712,
+    "sha256": "185535cb924cd27e524f412d43e9821baebc8a1405b39eda8e3fa39d4408d58a"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_ts_labels.py",
+    "packaged": "figures/user_guide/code/02_ts_labels.py",
+    "bytes": 2848,
+    "sha256": "f1a94d8acf26e01dd26ea4ba6349ee5bad6672a611d89ca88b3718be830d6111"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_ts_layers.py",
+    "packaged": "figures/user_guide/code/02_ts_layers.py",
+    "bytes": 3080,
+    "sha256": "1c57bd5396bcad3e9d0c1fdd29b55a0ad156142c300439c69954472286b23404"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_ts_linkage.py",
+    "packaged": "figures/user_guide/code/02_ts_linkage.py",
+    "bytes": 2845,
+    "sha256": "8844f23a1b8f245bfb8fa6dddb209b9e7b102ed88ee655812af09b7d2107e813"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_ts_metadata_split.py",
+    "packaged": "figures/user_guide/code/02_ts_metadata_split.py",
+    "bytes": 2860,
+    "sha256": "590e7cb11d5851e77250ce111642a7d742f8e62397efb99d358f40d495c357e1"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_ts_orders.py",
+    "packaged": "figures/user_guide/code/02_ts_orders.py",
+    "bytes": 2815,
+    "sha256": "31381b8e7800806d96150c9ed3771191478d8debae3bf47741048e1877854719"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_ts_raster.py",
+    "packaged": "figures/user_guide/code/02_ts_raster.py",
+    "bytes": 3101,
+    "sha256": "589cec0b0a5116eabaa917b6940a45531e58713b023de9c58078ef1596443472"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_ts_scales.py",
+    "packaged": "figures/user_guide/code/02_ts_scales.py",
+    "bytes": 2835,
+    "sha256": "f3ccde6be3053d67820cae65f7ee957fae352e3d9b7472a3f855844b5a35a1b5"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_ts_seriation.py",
+    "packaged": "figures/user_guide/code/02_ts_seriation.py",
+    "bytes": 2833,
+    "sha256": "cf98adb5cca8fb9b16b0bf12f4d291ff7a249ed57ec81dd42bbd7fb6d014c409"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_ts_slice_gaps.py",
+    "packaged": "figures/user_guide/code/02_ts_slice_gaps.py",
+    "bytes": 2645,
+    "sha256": "9806d385e58b3e82e293e3bfa6156f65eaffce4494475939ee58a32103bdcf2d"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_ts_slice_order.py",
+    "packaged": "figures/user_guide/code/02_ts_slice_order.py",
+    "bytes": 2906,
+    "sha256": "21023ee43b00f8a50d6e8ed8a599c1300d7ad8ecabc8f40d393f9f9865384924"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_ts_slice_style.py",
+    "packaged": "figures/user_guide/code/02_ts_slice_style.py",
+    "bytes": 2857,
+    "sha256": "732d969c9c4285646b70c9bb12e026a86dd46ec4739cfd59b85796a719ae9542"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_ts_slice_titles.py",
+    "packaged": "figures/user_guide/code/02_ts_slice_titles.py",
+    "bytes": 2770,
+    "sha256": "c094e9c7a399bda1bc78f3b679bdb9c8ae9476ec93d4a8082fdedd23bd9a30e6"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_ts_split_annotations.py",
+    "packaged": "figures/user_guide/code/02_ts_split_annotations.py",
+    "bytes": 2989,
+    "sha256": "05af28758bf0f5bb2296f348df7117769e95413e4b691ee61aed51abc85231ea"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_ts_split_dendrogram.py",
+    "packaged": "figures/user_guide/code/02_ts_split_dendrogram.py",
+    "bytes": 3526,
+    "sha256": "4c87f5ebf2778bf4ac8266f0d176e0b32d45e690b1c83167c7089cc8ddfaacab"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_ts_subset.py",
+    "packaged": "figures/user_guide/code/02_ts_subset.py",
+    "bytes": 3105,
+    "sha256": "5a7c5e64f58850162a7893ef7ed09ab54a220f3e955af3b28058edf1de7be766"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_ts_titles.py",
+    "packaged": "figures/user_guide/code/02_ts_titles.py",
+    "bytes": 3158,
+    "sha256": "5a4077afddb750c512a845b82987d27f3a9bb13b95fab4cd95fa91d353892d27"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_ts_tree_cut.py",
+    "packaged": "figures/user_guide/code/02_ts_tree_cut.py",
+    "bytes": 2671,
+    "sha256": "57649e9f77db6c0ec95dad8d30f01ada3e01c8ee3316e993557975b03bfff955"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_ts_tree_rotation.py",
+    "packaged": "figures/user_guide/code/02_ts_tree_rotation.py",
+    "bytes": 2733,
+    "sha256": "c76ee26878ec675299d46908e1e2e5b904b840522ec43ea791d2c144c001aef0"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_ts_tree_style.py",
+    "packaged": "figures/user_guide/code/02_ts_tree_style.py",
+    "bytes": 3000,
+    "sha256": "7b925a38c97ca103576ac2e78d8f96ab73d4968625def84a3c59398b5dd7de2c"
+  },
+  {
+    "source": "docs/book_gallery_en/code/02_ts_within_block_order.py",
+    "packaged": "figures/user_guide/code/02_ts_within_block_order.py",
+    "bytes": 7956,
+    "sha256": "2350c9535a647e8487f53b5eb30e68fc7f94865fb83688b66463eced39247413"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_bars.py",
+    "packaged": "figures/user_guide/code/03_bars.py",
+    "bytes": 1790,
+    "sha256": "9195c1c4c71707f2b27ddbb51ccab4d550189b6c19db0a27ec8cd76a4657dd3e"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_blocks.py",
+    "packaged": "figures/user_guide/code/03_blocks.py",
+    "bytes": 1882,
+    "sha256": "f43e2f59a6ae6e2241c8b17ef238a9111d7a7218585eed341e65c8ed263e9d48"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_boxplots.py",
+    "packaged": "figures/user_guide/code/03_boxplots.py",
+    "bytes": 1839,
+    "sha256": "20573cabf89873b898f8d5f88e1d71df56f4959bd3a616d36c918340fee8a707"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_content_boxes.py",
+    "packaged": "figures/user_guide/code/03_content_boxes.py",
+    "bytes": 6184,
+    "sha256": "20661307b8a535852b0c4c8a08624ab146018e38d7406ec8364b949ea92f477f"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_custom.py",
+    "packaged": "figures/user_guide/code/03_custom.py",
+    "bytes": 2475,
+    "sha256": "e990f718af8bdedb4648dc083f0071f28ba525e2930e529370a13c71705fb0a1"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_density.py",
+    "packaged": "figures/user_guide/code/03_density.py",
+    "bytes": 1837,
+    "sha256": "e83aa4b7cb36dc0d36d50e9711d9ebbacebd49c1188ff689ccdd0002ddd5815a"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_histograms.py",
+    "packaged": "figures/user_guide/code/03_histograms.py",
+    "bytes": 1847,
+    "sha256": "48efcb3fb022a7af74441cd7c2c6d63c8296af4127457826d81bb8c85ac9542a"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_horizon.py",
+    "packaged": "figures/user_guide/code/03_horizon.py",
+    "bytes": 1843,
+    "sha256": "f3049bdfeb5c5ba101d49259eec18c3da349a5a1d97183a3fd41bed8fca98f2c"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_images.py",
+    "packaged": "figures/user_guide/code/03_images.py",
+    "bytes": 1829,
+    "sha256": "d96298c6706467dc6afe0b8f48b330e13b4987efb159b20007cde3d7b98f29b5"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_joyplot.py",
+    "packaged": "figures/user_guide/code/03_joyplot.py",
+    "bytes": 1837,
+    "sha256": "51abeb0abb599fadb21d2364e8f6803a5a80ef202421959ded6e955b48ee7598"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_lines.py",
+    "packaged": "figures/user_guide/code/03_lines.py",
+    "bytes": 1787,
+    "sha256": "7906e08286caa19cb4141e83dead96f05ae7bcc0b23a7004d5b18b97c1f3f888"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_mark.py",
+    "packaged": "figures/user_guide/code/03_mark.py",
+    "bytes": 1817,
+    "sha256": "c69c10a0b16e4365cb100c2688a7fbdc68fb61313cbb80ca2765355f7c2b99c0"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_points.py",
+    "packaged": "figures/user_guide/code/03_points.py",
+    "bytes": 1791,
+    "sha256": "2c4ed140be39bc7f45a779278967d795aa0d8a5ddd1212a400302d3eb1486a10"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_simple.py",
+    "packaged": "figures/user_guide/code/03_simple.py",
+    "bytes": 2091,
+    "sha256": "559772a114153d394e22b2d34113c65c283f60faf1dd8f98282d0a11cac05ffb"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_stacked.py",
+    "packaged": "figures/user_guide/code/03_stacked.py",
+    "bytes": 1871,
+    "sha256": "cc6af458c7c0d365488cbe154e649bbd55e1bae5b60e3539eb854f5b76d46367"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_summary.py",
+    "packaged": "figures/user_guide/code/03_summary.py",
+    "bytes": 1862,
+    "sha256": "6b8fb323826686a35704d57abfdf83b8b5c305ad470a34b7771128c428e2bf74"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_text.py",
+    "packaged": "figures/user_guide/code/03_text.py",
+    "bytes": 1846,
+    "sha256": "3bb4ff262e0196724f535e2001c198e0dbf2b1de01d19807c855784d9fabbe1c"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_textboxes.py",
+    "packaged": "figures/user_guide/code/03_textboxes.py",
+    "bytes": 1898,
+    "sha256": "887f83672c3917039dcd317d2085b76a9aa251c4367525e395d28772c53b3a6b"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_ts_bars.py",
+    "packaged": "figures/user_guide/code/03_ts_bars.py",
+    "bytes": 3720,
+    "sha256": "6bcda57517f61352b9c6dc31845b9174f292f9e3c2ec4a3d2d1d6a31923907e0"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_ts_block_labels.py",
+    "packaged": "figures/user_guide/code/03_ts_block_labels.py",
+    "bytes": 3273,
+    "sha256": "1029a2a701cdf0b131a82c4d45a93ab7c57aadcf1eef99f76070b715e4c7ee93"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_ts_block_panels.py",
+    "packaged": "figures/user_guide/code/03_ts_block_panels.py",
+    "bytes": 3252,
+    "sha256": "56d44658988a7117ca70e31593280c7b32d865758a76166d4192e1c68d3c1a50"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_ts_boxes.py",
+    "packaged": "figures/user_guide/code/03_ts_boxes.py",
+    "bytes": 3593,
+    "sha256": "3ee37a22d1df8126655b9f5523099413326d62c620545a65b756a34d51836210"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_ts_collections.py",
+    "packaged": "figures/user_guide/code/03_ts_collections.py",
+    "bytes": 3462,
+    "sha256": "b972a5f09fdd076fd29f0cb6fbc60a74bcfbf320e4dea1055d319ef0301b7044"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_ts_custom.py",
+    "packaged": "figures/user_guide/code/03_ts_custom.py",
+    "bytes": 3182,
+    "sha256": "bc36374ea312041529b3b247184292524fbae4edba9575b0bf7dc441ae12a2ff"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_ts_densities.py",
+    "packaged": "figures/user_guide/code/03_ts_densities.py",
+    "bytes": 3057,
+    "sha256": "ad1c3abbeed97198d3630d84d0544f404c1d7fb531d31078f74c2e022f0f7cf4"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_ts_empty.py",
+    "packaged": "figures/user_guide/code/03_ts_empty.py",
+    "bytes": 3257,
+    "sha256": "bd374416024505a9d26946dd9f3e676b75a3b0ac0ee5adb82bfdc9c2ec92bcfd"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_ts_factories.py",
+    "packaged": "figures/user_guide/code/03_ts_factories.py",
+    "bytes": 3401,
+    "sha256": "a24fbcf274989c197d3b9605dd238fc0960354dbe4df4e63c3b1fe777071b82e"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_ts_group_text.py",
+    "packaged": "figures/user_guide/code/03_ts_group_text.py",
+    "bytes": 3216,
+    "sha256": "fef6e8c45283601acfc8b710cb096fe11629682947a385426f5a63473543aa3b"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_ts_histograms.py",
+    "packaged": "figures/user_guide/code/03_ts_histograms.py",
+    "bytes": 3156,
+    "sha256": "454ec0992611c7a6c4ff59eea8f20eb919a427cb1ae2f9981d2e63062dce8c0d"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_ts_horizons.py",
+    "packaged": "figures/user_guide/code/03_ts_horizons.py",
+    "bytes": 3127,
+    "sha256": "6a73e0be580fec5d13beff1d2991d380b44765338841334ea07deca3a307cc86"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_ts_images.py",
+    "packaged": "figures/user_guide/code/03_ts_images.py",
+    "bytes": 3474,
+    "sha256": "d59b36dca71b2d8c188c2eeb88f5206b5afc0c303b0f5299a19d302ba62e53ea"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_ts_item_callback.py",
+    "packaged": "figures/user_guide/code/03_ts_item_callback.py",
+    "bytes": 3352,
+    "sha256": "c6da02bd57c28d36aa63dcdcc810a0ec28c1be5209748ccd259cbac5ba560be9"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_ts_labels.py",
+    "packaged": "figures/user_guide/code/03_ts_labels.py",
+    "bytes": 3313,
+    "sha256": "8ff668dfa8864262b658dee604a8be8fb4f8f80a5e53942665aba6e7c0db2c99"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_ts_lines.py",
+    "packaged": "figures/user_guide/code/03_ts_lines.py",
+    "bytes": 3211,
+    "sha256": "69be0d126328239f6924e22b21d886203e3d6a186a9fd9b78ccd6940d7e8b709"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_ts_links.py",
+    "packaged": "figures/user_guide/code/03_ts_links.py",
+    "bytes": 3417,
+    "sha256": "9c24836c279d6f56961b2c95716fb290f1d7fc636abb2b13d521b3afc59f2b45"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_ts_marks.py",
+    "packaged": "figures/user_guide/code/03_ts_marks.py",
+    "bytes": 3181,
+    "sha256": "29cd8ec81a907048fbddee8a5164c7e9b4473598e8a95ca9b8956f869afa2c26"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_ts_matrix.py",
+    "packaged": "figures/user_guide/code/03_ts_matrix.py",
+    "bytes": 3244,
+    "sha256": "aa7f13bb106c0fcfc9c97dda15f4794f3c94c8f59841f8889ffd371ce1d7ee6b"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_ts_numeric.py",
+    "packaged": "figures/user_guide/code/03_ts_numeric.py",
+    "bytes": 3444,
+    "sha256": "56ed3d850dc2460d3b9e609faa8d606c8d0c07e925888c3d5234006d264d89c5"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_ts_operations.py",
+    "packaged": "figures/user_guide/code/03_ts_operations.py",
+    "bytes": 3830,
+    "sha256": "8797f05cde5573703906f2f8b7da976875e63f6f01d9b3ed8c9fc189e8ae4bce"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_ts_placement.py",
+    "packaged": "figures/user_guide/code/03_ts_placement.py",
+    "bytes": 3333,
+    "sha256": "b0ba3ae263f39aded2e28a74bf462a5f2748aa902d48ee286c108505eeb3f97e"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_ts_points.py",
+    "packaged": "figures/user_guide/code/03_ts_points.py",
+    "bytes": 3455,
+    "sha256": "fdcd2aeeb733175e60ab392415a88e5b9313764985fe11e0fd7b3ab4d0b1f673"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_ts_ridges.py",
+    "packaged": "figures/user_guide/code/03_ts_ridges.py",
+    "bytes": 3058,
+    "sha256": "03ee4374edfd62a63dede18e4606ef1fac973f2ba16d7fc71ddf09714d033f14"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_ts_simple.py",
+    "packaged": "figures/user_guide/code/03_ts_simple.py",
+    "bytes": 3314,
+    "sha256": "862f72c384a0a9d523c6b44876340d2026c98feaebb4c433b393f8757ed379e4"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_ts_sizes.py",
+    "packaged": "figures/user_guide/code/03_ts_sizes.py",
+    "bytes": 3206,
+    "sha256": "b588944daee2fea998159d2ea50294a0cc33820717c2a4f30c3fb88a16c6ea33"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_ts_summaries.py",
+    "packaged": "figures/user_guide/code/03_ts_summaries.py",
+    "bytes": 3645,
+    "sha256": "4350d9c0887ea4610848572ba8b196bd699aa97b5c3aaa3e2f78715453ca7349"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_ts_symbols.py",
+    "packaged": "figures/user_guide/code/03_ts_symbols.py",
+    "bytes": 3138,
+    "sha256": "8df7dec5e19211d3685522a5bbf1528bf4dafdfb0902341a272289f636922685"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_ts_text.py",
+    "packaged": "figures/user_guide/code/03_ts_text.py",
+    "bytes": 3310,
+    "sha256": "d79cb3071f0ac44a067e38589455f76777f9602259e0be2b7c4bc74a9c163d19"
+  },
+  {
+    "source": "docs/book_gallery_en/code/03_ts_textboxes.py",
+    "packaged": "figures/user_guide/code/03_ts_textboxes.py",
+    "bytes": 3109,
+    "sha256": "ba183ed1430f900843098728934705507e955f19618fa6854514c656fd4f4b4e"
+  },
+  {
+    "source": "docs/book_gallery_en/code/04_annotation_only.py",
+    "packaged": "figures/user_guide/code/04_annotation_only.py",
+    "bytes": 1754,
+    "sha256": "9b22424f6af0a418ccfee1e26ded1c25d7a5236c80e3d59d34a4a709b49bb1b2"
+  },
+  {
+    "source": "docs/book_gallery_en/code/04_global.py",
+    "packaged": "figures/user_guide/code/04_global.py",
+    "bytes": 1781,
+    "sha256": "39e981be767410aae44249e45726b87d69860302caff6d0e023e03ca179528b8"
+  },
+  {
+    "source": "docs/book_gallery_en/code/04_horizontal.py",
+    "packaged": "figures/user_guide/code/04_horizontal.py",
+    "bytes": 1961,
+    "sha256": "20c16d8f675c64b42ce64eeadbe8a439fb5dbea3db1a46d14719740d67071e71"
+  },
+  {
+    "source": "docs/book_gallery_en/code/04_main_panel.py",
+    "packaged": "figures/user_guide/code/04_main_panel.py",
+    "bytes": 1830,
+    "sha256": "434095f643bac5975334d8e45053676932f435f83a608a50075483bedcc5bcab"
+  },
+  {
+    "source": "docs/book_gallery_en/code/04_subset.py",
+    "packaged": "figures/user_guide/code/04_subset.py",
+    "bytes": 1726,
+    "sha256": "d06cd9375b23ba3a35e3376e472c3e1be6c6683ffd9246ae1a5a49025e9acc0e"
+  },
+  {
+    "source": "docs/book_gallery_en/code/04_ts_annotation_components.py",
+    "packaged": "figures/user_guide/code/04_ts_annotation_components.py",
+    "bytes": 3072,
+    "sha256": "f75b5bd189c6741344f579f49e9107385acbc0157cb2979b7de865ae8cd3a9c8"
+  },
+  {
+    "source": "docs/book_gallery_en/code/04_ts_annotations_only.py",
+    "packaged": "figures/user_guide/code/04_ts_annotations_only.py",
+    "bytes": 3125,
+    "sha256": "82b32d24599ab60cdc3694139ac946fde14eec4fd364d9174ba023e10339ed13"
+  },
+  {
+    "source": "docs/book_gallery_en/code/04_ts_assembly.py",
+    "packaged": "figures/user_guide/code/04_ts_assembly.py",
+    "bytes": 2932,
+    "sha256": "af58bc957a2b9bf674aea95d1f4c27c03038d37fcf8cefb469f71b05974766fc"
+  },
+  {
+    "source": "docs/book_gallery_en/code/04_ts_configured.py",
+    "packaged": "figures/user_guide/code/04_ts_configured.py",
+    "bytes": 2999,
+    "sha256": "f1f94128fe617faffd130bc406dc85f680ccc81f45fc14617204871653bb76f2"
+  },
+  {
+    "source": "docs/book_gallery_en/code/04_ts_exports.py",
+    "packaged": "figures/user_guide/code/04_ts_exports.py",
+    "bytes": 2953,
+    "sha256": "d31f9f8c4e7bf6691d67530d166486526ebfaf6589acbe0286b1557c328416f6"
+  },
+  {
+    "source": "docs/book_gallery_en/code/04_ts_gaps.py",
+    "packaged": "figures/user_guide/code/04_ts_gaps.py",
+    "bytes": 2760,
+    "sha256": "bbab6c07ca3ddac16e33742da88274f1854c3c3231b1814e504ff7bb74a6f2ba"
+  },
+  {
+    "source": "docs/book_gallery_en/code/04_ts_global_style.py",
+    "packaged": "figures/user_guide/code/04_ts_global_style.py",
+    "bytes": 3434,
+    "sha256": "89815df2df47e0de39b827dbc8b329e3bf2e4e3f861cd24cb2c30c8725765c42"
+  },
+  {
+    "source": "docs/book_gallery_en/code/04_ts_groups.py",
+    "packaged": "figures/user_guide/code/04_ts_groups.py",
+    "bytes": 3051,
+    "sha256": "a9a37f48682ae1569039fc6eb264a64c11b14daefeb502b993563cbbbf9c8e91"
+  },
+  {
+    "source": "docs/book_gallery_en/code/04_ts_label_space.py",
+    "packaged": "figures/user_guide/code/04_ts_label_space.py",
+    "bytes": 3207,
+    "sha256": "f0e61c5463200c2be80a075c59f42eb6d4af0c07086472ccecc9259d36f40101"
+  },
+  {
+    "source": "docs/book_gallery_en/code/04_ts_names.py",
+    "packaged": "figures/user_guide/code/04_ts_names.py",
+    "bytes": 3106,
+    "sha256": "fd796db6207e4f160d0e73474e35245e92ea28cbd7a0e48d9f0856db78ce1828"
+  },
+  {
+    "source": "docs/book_gallery_en/code/04_ts_orders.py",
+    "packaged": "figures/user_guide/code/04_ts_orders.py",
+    "bytes": 3272,
+    "sha256": "c5830b38e25284ff35378ee8ee8842e2dba225bbc27492f9a07dc08428d8bb87"
+  },
+  {
+    "source": "docs/book_gallery_en/code/04_ts_padding.py",
+    "packaged": "figures/user_guide/code/04_ts_padding.py",
+    "bytes": 2889,
+    "sha256": "671611932c3e58bc1eba790f291622101675bdfd5b14b2132d4ef81eceffec8c"
+  },
+  {
+    "source": "docs/book_gallery_en/code/04_ts_paired.py",
+    "packaged": "figures/user_guide/code/04_ts_paired.py",
+    "bytes": 2781,
+    "sha256": "0cde28b9eccd89009fce646187a246f9c3856a61345328cb67ee829a23ead4d6"
+  },
+  {
+    "source": "docs/book_gallery_en/code/04_ts_presentation.py",
+    "packaged": "figures/user_guide/code/04_ts_presentation.py",
+    "bytes": 2777,
+    "sha256": "8f41127a735901b92e126a4bb19dd54284a15274a751f040c27d746eacb1c85d"
+  },
+  {
+    "source": "docs/book_gallery_en/code/04_ts_reference.py",
+    "packaged": "figures/user_guide/code/04_ts_reference.py",
+    "bytes": 3010,
+    "sha256": "2fd65f2a0fc764cb630bee153b48f4bd57e63fd4daa684502f555bd4bbcec240"
+  },
+  {
+    "source": "docs/book_gallery_en/code/04_ts_subset.py",
+    "packaged": "figures/user_guide/code/04_ts_subset.py",
+    "bytes": 3087,
+    "sha256": "31f326505e5ef6bcb9072f0feaa6d0c6aa7921498201bc11d1433e106e3fb05c"
+  },
+  {
+    "source": "docs/book_gallery_en/code/04_ts_titles.py",
+    "packaged": "figures/user_guide/code/04_ts_titles.py",
+    "bytes": 2830,
+    "sha256": "679e8307d46d21e5a7b9ee51c5d44755826f659e264bddd6e4d4427ddf9988e7"
+  },
+  {
+    "source": "docs/book_gallery_en/code/04_ts_total_width.py",
+    "packaged": "figures/user_guide/code/04_ts_total_width.py",
+    "bytes": 3167,
+    "sha256": "349e61c04e799c9c507abde437bd2d21e475c7741cf33fbdc18140bb4d9fd90c"
+  },
+  {
+    "source": "docs/book_gallery_en/code/04_ts_tracks.py",
+    "packaged": "figures/user_guide/code/04_ts_tracks.py",
+    "bytes": 3356,
+    "sha256": "ce54c29566af73d540078b478480ebdbcf8614eca89961c98ea259021f17994b"
+  },
+  {
+    "source": "docs/book_gallery_en/code/04_ts_vertical.py",
+    "packaged": "figures/user_guide/code/04_ts_vertical.py",
+    "bytes": 2942,
+    "sha256": "bf86bfa384c1963a724aad45888f9ea59200c4c72bfbb43b06e966df2fc44a8e"
+  },
+  {
+    "source": "docs/book_gallery_en/code/04_ts_vertical_context.py",
+    "packaged": "figures/user_guide/code/04_ts_vertical_context.py",
+    "bytes": 3110,
+    "sha256": "521d4a098c619e014dd9f00f433917f5ae63a0e577821ee297dd12c2db4cacf4"
+  },
+  {
+    "source": "docs/book_gallery_en/code/04_ts_vertical_subset.py",
+    "packaged": "figures/user_guide/code/04_ts_vertical_subset.py",
+    "bytes": 2861,
+    "sha256": "d484a81c58bc394048bbe773cada87c7cad2d2874ae450e0472156dca971dcc3"
+  },
+  {
+    "source": "docs/book_gallery_en/code/04_ts_widths.py",
+    "packaged": "figures/user_guide/code/04_ts_widths.py",
+    "bytes": 3000,
+    "sha256": "9fff71a09afa86ac7f31a80db6b7441370cdf531713c391372c6adb7f47c6397"
+  },
+  {
+    "source": "docs/book_gallery_en/code/04_vertical.py",
+    "packaged": "figures/user_guide/code/04_vertical.py",
+    "bytes": 1707,
+    "sha256": "0fad29dcd278095bfca0cb3f1ccb8ba480afd0d6d2f97b7bd06a49341f95189c"
+  },
+  {
+    "source": "docs/book_gallery_en/code/05_continuous.py",
+    "packaged": "figures/user_guide/code/05_continuous.py",
+    "bytes": 1915,
+    "sha256": "c1e9d92c63b7f0b3c1efb90259a903dfaff265f7dfb07fe257265ca65ee3d900"
+  },
+  {
+    "source": "docs/book_gallery_en/code/05_discrete.py",
+    "packaged": "figures/user_guide/code/05_discrete.py",
+    "bytes": 1887,
+    "sha256": "07685487db3db8f23df40d8a5b7596a5dd85f2834d0003c99dae59f12b6b0045"
+  },
+  {
+    "source": "docs/book_gallery_en/code/05_palette_switching.py",
+    "packaged": "figures/user_guide/code/05_palette_switching.py",
+    "bytes": 5093,
+    "sha256": "4a16567cfffcc2ddfd457fff024563d615d553a9883f242ed0f2ff6a43d86ee0"
+  },
+  {
+    "source": "docs/book_gallery_en/code/05_sides.py",
+    "packaged": "figures/user_guide/code/05_sides.py",
+    "bytes": 1818,
+    "sha256": "a98a0c45630bc8ec6c9049b39ae3c95d2fd6a9d4a283b7421ab974c62d8d21ac"
+  },
+  {
+    "source": "docs/book_gallery_en/code/05_symbols.py",
+    "packaged": "figures/user_guide/code/05_symbols.py",
+    "bytes": 1825,
+    "sha256": "5ba0fff62b15c7d0da50bc4f1d3547d8bd5d1d8680d17aac521d9b38769988ba"
+  },
+  {
+    "source": "docs/book_gallery_en/code/05_ticks.py",
+    "packaged": "figures/user_guide/code/05_ticks.py",
+    "bytes": 1988,
+    "sha256": "b65956c3dfc56af2b3939a22f7475becb23b1fbd40a88cbe871d950e1ba19b77"
+  },
+  {
+    "source": "docs/book_gallery_en/code/05_ts_automatic.py",
+    "packaged": "figures/user_guide/code/05_ts_automatic.py",
+    "bytes": 2849,
+    "sha256": "595bd57dda20b1d179114be8c4fc5666808e49d299fe0f551e94a194551f5ce9"
+  },
+  {
+    "source": "docs/book_gallery_en/code/05_ts_automatic_samples.py",
+    "packaged": "figures/user_guide/code/05_ts_automatic_samples.py",
+    "bytes": 2627,
+    "sha256": "1b104baaea3c1a84483806844a59bd10a29eb06514bd2ea37ec3b647651cb3dd"
+  },
+  {
+    "source": "docs/book_gallery_en/code/05_ts_breaks.py",
+    "packaged": "figures/user_guide/code/05_ts_breaks.py",
+    "bytes": 2707,
+    "sha256": "4ab16083feeaf648cbaf7758e5f7c8e9d22fb69389e1b42f0d2acb27eaeb7fc1"
+  },
+  {
+    "source": "docs/book_gallery_en/code/05_ts_callbacks.py",
+    "packaged": "figures/user_guide/code/05_ts_callbacks.py",
+    "bytes": 2896,
+    "sha256": "fb447d454714b5e3a1e41319a62dca382a5a747dcf3321bf61806a3a8d4262ba"
+  },
+  {
+    "source": "docs/book_gallery_en/code/05_ts_categories.py",
+    "packaged": "figures/user_guide/code/05_ts_categories.py",
+    "bytes": 2757,
+    "sha256": "90128cad3eca22dbadf4af4304a6236dcb0831ac4c73274a56789df60cf131f7"
+  },
+  {
+    "source": "docs/book_gallery_en/code/05_ts_composition.py",
+    "packaged": "figures/user_guide/code/05_ts_composition.py",
+    "bytes": 2849,
+    "sha256": "845b70b97d7b89defe6915a599c2b7935875e6d9344ca89476dcd0458dfb30a7"
+  },
+  {
+    "source": "docs/book_gallery_en/code/05_ts_crowding.py",
+    "packaged": "figures/user_guide/code/05_ts_crowding.py",
+    "bytes": 2682,
+    "sha256": "a37bde73ee21968278f3cb8f2592d7c62a57dab918988b3344015b994449cb1a"
+  },
+  {
+    "source": "docs/book_gallery_en/code/05_ts_dimensions.py",
+    "packaged": "figures/user_guide/code/05_ts_dimensions.py",
+    "bytes": 2687,
+    "sha256": "6fcc4382a1bed1c89177d387a80c20fe4714c0377926fb98d821b448c6868d53"
+  },
+  {
+    "source": "docs/book_gallery_en/code/05_ts_distance.py",
+    "packaged": "figures/user_guide/code/05_ts_distance.py",
+    "bytes": 2840,
+    "sha256": "3d89a14645e18c72f9b7da29479e87e2816b5c75fb0d1fad93b1404db47aeea2"
+  },
+  {
+    "source": "docs/book_gallery_en/code/05_ts_extract.py",
+    "packaged": "figures/user_guide/code/05_ts_extract.py",
+    "bytes": 2804,
+    "sha256": "51575ac670a22137a0321c1abcb2823990947644c732575989630bf203702025"
+  },
+  {
+    "source": "docs/book_gallery_en/code/05_ts_first_keys.py",
+    "packaged": "figures/user_guide/code/05_ts_first_keys.py",
+    "bytes": 2530,
+    "sha256": "9aff9a76f758926f2e0ad6b7fab14f43af5ee480004e5f493a36c003dccfe56f"
+  },
+  {
+    "source": "docs/book_gallery_en/code/05_ts_grids.py",
+    "packaged": "figures/user_guide/code/05_ts_grids.py",
+    "bytes": 2792,
+    "sha256": "01ced4da8ad2d6814a2bdde56d462fc7ce78db693ee15708b549f5f627dc5bdb"
+  },
+  {
+    "source": "docs/book_gallery_en/code/05_ts_manual.py",
+    "packaged": "figures/user_guide/code/05_ts_manual.py",
+    "bytes": 3021,
+    "sha256": "4228a1013cd46f54ffd091c103c0141116312ad5312a42309e4ddb22de4ad98d"
+  },
+  {
+    "source": "docs/book_gallery_en/code/05_ts_measure.py",
+    "packaged": "figures/user_guide/code/05_ts_measure.py",
+    "bytes": 2832,
+    "sha256": "ba8f4c0c01d31eee098efe5c10ba3c6c2b8b0012678b2ee3c2a0e5ca63040897"
+  },
+  {
+    "source": "docs/book_gallery_en/code/05_ts_merge.py",
+    "packaged": "figures/user_guide/code/05_ts_merge.py",
+    "bytes": 2899,
+    "sha256": "9b9421d01486d6c3f2ff263c22f81cc27ca64640b9202307117997ed71269ff8"
+  },
+  {
+    "source": "docs/book_gallery_en/code/05_ts_multiline.py",
+    "packaged": "figures/user_guide/code/05_ts_multiline.py",
+    "bytes": 2643,
+    "sha256": "50b9a28faa581cccea1e2ba7a430e88ae1fd57de4f03edbe62b403d901e99c0b"
+  },
+  {
+    "source": "docs/book_gallery_en/code/05_ts_packing.py",
+    "packaged": "figures/user_guide/code/05_ts_packing.py",
+    "bytes": 2769,
+    "sha256": "d5fb53cc06db268bcc4b80087346125773ae0a192da62e0bddeb726d330a5b26"
+  },
+  {
+    "source": "docs/book_gallery_en/code/05_ts_reverse.py",
+    "packaged": "figures/user_guide/code/05_ts_reverse.py",
+    "bytes": 2669,
+    "sha256": "563fcd2d8bc3a788d903139a43ece4e55112bf43d043dae4e30fac4113bbc9c0"
+  },
+  {
+    "source": "docs/book_gallery_en/code/05_ts_sampled.py",
+    "packaged": "figures/user_guide/code/05_ts_sampled.py",
+    "bytes": 2780,
+    "sha256": "81fc7ea6a12ce86220e04db587a0ad0cb47c88cef2fe2e353fb3e6c2f741befe"
+  },
+  {
+    "source": "docs/book_gallery_en/code/05_ts_sides.py",
+    "packaged": "figures/user_guide/code/05_ts_sides.py",
+    "bytes": 2713,
+    "sha256": "ac2f9a0bf8164dbbc5359d0b07618a6687a5d704d847440b72f8d795d470c503"
+  },
+  {
+    "source": "docs/book_gallery_en/code/05_ts_symbols.py",
+    "packaged": "figures/user_guide/code/05_ts_symbols.py",
+    "bytes": 2745,
+    "sha256": "9e6a7a90c981b6580ae73cfd9733e0934161458febe0aee913a0f00c52c70404"
+  },
+  {
+    "source": "docs/book_gallery_en/code/05_ts_text.py",
+    "packaged": "figures/user_guide/code/05_ts_text.py",
+    "bytes": 2727,
+    "sha256": "aaab0499d5d31836f7bebc04465b91ee35de4619c9dac9dd1db1e4464e137dba"
+  },
+  {
+    "source": "docs/book_gallery_en/code/05_ts_tick_style.py",
+    "packaged": "figures/user_guide/code/05_ts_tick_style.py",
+    "bytes": 2710,
+    "sha256": "2e8638e94434fdd34b92947e5d80863861ef4caa8e69446ff5e0dde0f25fcd70"
+  },
+  {
+    "source": "docs/book_gallery_en/code/05_ts_transition.py",
+    "packaged": "figures/user_guide/code/05_ts_transition.py",
+    "bytes": 2687,
+    "sha256": "e20223cccbbeeafc1ee63d5f8a3f745e933b814d2adb8707f84fec6bdf123246"
+  },
+  {
+    "source": "docs/book_gallery_en/code/05_ts_visibility.py",
+    "packaged": "figures/user_guide/code/05_ts_visibility.py",
+    "bytes": 2674,
+    "sha256": "8d7afd5c0e67bb6e851480c566232610565d41ec31eacf0bf4865af505cc234d"
+  },
+  {
+    "source": "docs/book_gallery_en/code/06_decoration.py",
+    "packaged": "figures/user_guide/code/06_decoration.py",
+    "bytes": 2009,
+    "sha256": "fbde78f966e346d13034ffe4e4245656c3368b2adc681d956bb833385712cdee"
+  },
+  {
+    "source": "docs/book_gallery_en/code/06_slices.py",
+    "packaged": "figures/user_guide/code/06_slices.py",
+    "bytes": 1796,
+    "sha256": "e894ab086261072676365f4054be941ac1e0a0f4c3979fb15601ac18c3d43d9e"
+  },
+  {
+    "source": "docs/book_gallery_en/code/06_ts_annotation_slices.py",
+    "packaged": "figures/user_guide/code/06_ts_annotation_slices.py",
+    "bytes": 2663,
+    "sha256": "d16524867118a912880adbafd1d60f0bab75533c73acdffed14e59c79b67f999"
+  },
+  {
+    "source": "docs/book_gallery_en/code/06_ts_baseline.py",
+    "packaged": "figures/user_guide/code/06_ts_baseline.py",
+    "bytes": 2650,
+    "sha256": "2ffbcf2dfab8f9056cfe044640267d85aa4db031834445756f09bb920871df2c"
+  },
+  {
+    "source": "docs/book_gallery_en/code/06_ts_brackets.py",
+    "packaged": "figures/user_guide/code/06_ts_brackets.py",
+    "bytes": 2786,
+    "sha256": "b24e04ff2b173f4e571d7cc5c35e9a53be71446fcdb8f527ee7c7547e05793e8"
+  },
+  {
+    "source": "docs/book_gallery_en/code/06_ts_components.py",
+    "packaged": "figures/user_guide/code/06_ts_components.py",
+    "bytes": 2984,
+    "sha256": "465d67d298ef99917679a89ba6d727fdb8ec34549c2073019371ccc6b4267124"
+  },
+  {
+    "source": "docs/book_gallery_en/code/06_ts_composition.py",
+    "packaged": "figures/user_guide/code/06_ts_composition.py",
+    "bytes": 2611,
+    "sha256": "fd17fe0b3b3cb3c091d10ac70ecb8aa752b9930d2cd68f61dd1c28451126a1cf"
+  },
+  {
+    "source": "docs/book_gallery_en/code/06_ts_data_frame.py",
+    "packaged": "figures/user_guide/code/06_ts_data_frame.py",
+    "bytes": 2915,
+    "sha256": "26354a0e28d8118d4bf622e4bda1c363c7ff31144d723f956bf24eb1bca75a5b"
+  },
+  {
+    "source": "docs/book_gallery_en/code/06_ts_extract.py",
+    "packaged": "figures/user_guide/code/06_ts_extract.py",
+    "bytes": 2502,
+    "sha256": "c0f6e40a01bbd2741be5263e745ca4c3bc25e732ba5f22d9c00581ab0ae3df4d"
+  },
+  {
+    "source": "docs/book_gallery_en/code/06_ts_headings.py",
+    "packaged": "figures/user_guide/code/06_ts_headings.py",
+    "bytes": 2954,
+    "sha256": "fd8d948b043da24595cfdb77a39230c30f272cbe96067e4bf2c3a867dfc11364"
+  },
+  {
+    "source": "docs/book_gallery_en/code/06_ts_hierarchy.py",
+    "packaged": "figures/user_guide/code/06_ts_hierarchy.py",
+    "bytes": 2914,
+    "sha256": "b7115a58f2f554742b0a25bb5c4ac01ef25381510aa6cf018b51abd66b611611"
+  },
+  {
+    "source": "docs/book_gallery_en/code/06_ts_identity.py",
+    "packaged": "figures/user_guide/code/06_ts_identity.py",
+    "bytes": 2807,
+    "sha256": "938f97a2b5e184d9d25570d941e531b68725a113827d0df3d18b83d9f1440e01"
+  },
+  {
+    "source": "docs/book_gallery_en/code/06_ts_lifecycle.py",
+    "packaged": "figures/user_guide/code/06_ts_lifecycle.py",
+    "bytes": 2447,
+    "sha256": "7a2ad9ae12aa0b7a037d044032f9bcac570f313fca193d31147c4e01e27876f5"
+  },
+  {
+    "source": "docs/book_gallery_en/code/06_ts_measure.py",
+    "packaged": "figures/user_guide/code/06_ts_measure.py",
+    "bytes": 2565,
+    "sha256": "5a8d2293827c37927f69fc9f8b00a961923b67249f18d794921bec7ea657554c"
+  },
+  {
+    "source": "docs/book_gallery_en/code/06_ts_names.py",
+    "packaged": "figures/user_guide/code/06_ts_names.py",
+    "bytes": 2438,
+    "sha256": "277554df586aa03b1521860f675411ef49504b6f801fec01497620137dfe9b22"
+  },
+  {
+    "source": "docs/book_gallery_en/code/06_ts_primitives.py",
+    "packaged": "figures/user_guide/code/06_ts_primitives.py",
+    "bytes": 2512,
+    "sha256": "bb80213d80809dd10ce82fd7070366ea3f3b61f343ddd06b5fd82cc1ff2bed51"
+  },
+  {
+    "source": "docs/book_gallery_en/code/06_ts_qualified.py",
+    "packaged": "figures/user_guide/code/06_ts_qualified.py",
+    "bytes": 2633,
+    "sha256": "1d24bd3e3d59de8dfc982619e3dd976a9dd9c45c87e514cedbbfa626674884e7"
+  },
+  {
+    "source": "docs/book_gallery_en/code/06_ts_quantiles.py",
+    "packaged": "figures/user_guide/code/06_ts_quantiles.py",
+    "bytes": 3294,
+    "sha256": "7ba23b0ab01e738eade6a666e0e1751f84ca78c6a2bb9dd13b5d97e169efc3ef"
+  },
+  {
+    "source": "docs/book_gallery_en/code/06_ts_repeat.py",
+    "packaged": "figures/user_guide/code/06_ts_repeat.py",
+    "bytes": 2423,
+    "sha256": "a40d8fadba5b81da8792b0c065c42315dedb47446a6aaceff7c7e144ff91b109"
+  },
+  {
+    "source": "docs/book_gallery_en/code/06_ts_slices.py",
+    "packaged": "figures/user_guide/code/06_ts_slices.py",
+    "bytes": 2624,
+    "sha256": "07c3630d8c2e35c29b275ed40ccc2d3cb76e211f865e3ccb650f40bbf5097e70"
+  },
+  {
+    "source": "docs/book_gallery_en/code/06_ts_titles.py",
+    "packaged": "figures/user_guide/code/06_ts_titles.py",
+    "bytes": 2454,
+    "sha256": "0f1eb37b8bfb35ac11ceb6af0d6647417cd5189620331f6b94f926f76b92e154"
+  },
+  {
+    "source": "docs/book_gallery_en/code/06_ts_weighted.py",
+    "packaged": "figures/user_guide/code/06_ts_weighted.py",
+    "bytes": 3872,
+    "sha256": "e4e78d4597987564b474fe57e4ef47889202b616cf5e26d7201732c9ec1dbc5e"
+  },
+  {
+    "source": "docs/book_gallery_en/code/07_cohort.py",
+    "packaged": "figures/user_guide/code/07_cohort.py",
+    "bytes": 2011,
+    "sha256": "a29a0cec769c8b26f0649e8d154026297bfbfb3e772fb2eaee24af652bd1f711"
+  },
+  {
+    "source": "docs/book_gallery_en/code/07_graphics.py",
+    "packaged": "figures/user_guide/code/07_graphics.py",
+    "bytes": 2038,
+    "sha256": "ef534aef17e83e7ae6631dfc6892c4292540470b540fa62905718d3cf2179bc8"
+  },
+  {
+    "source": "docs/book_gallery_en/code/07_onco.py",
+    "packaged": "figures/user_guide/code/07_onco.py",
+    "bytes": 1917,
+    "sha256": "b5ab486b3f1991815926ad71e6cc65cdccdd6b5e74a43f5c328487653e6d7aa8"
+  },
+  {
+    "source": "docs/book_gallery_en/code/07_ts_align.py",
+    "packaged": "figures/user_guide/code/07_ts_align.py",
+    "bytes": 4480,
+    "sha256": "5682c36fdf891abd63903d07ada69ff166c8b5dc3b19eddd153a82b95eb64e74"
+  },
+  {
+    "source": "docs/book_gallery_en/code/07_ts_background.py",
+    "packaged": "figures/user_guide/code/07_ts_background.py",
+    "bytes": 4361,
+    "sha256": "d34d2151d63f719ae04761c3c52fda7ca005cc4abb5124000a344668b8d7021e"
+  },
+  {
+    "source": "docs/book_gallery_en/code/07_ts_bar_sides.py",
+    "packaged": "figures/user_guide/code/07_ts_bar_sides.py",
+    "bytes": 4411,
+    "sha256": "07b4301fe59b34994d0f9a14c160fdf3713556567a439d0404470c1086e42804"
+  },
+  {
+    "source": "docs/book_gallery_en/code/07_ts_binary.py",
+    "packaged": "figures/user_guide/code/07_ts_binary.py",
+    "bytes": 4371,
+    "sha256": "064049415f9c033a7c848e2fb1265a2c5a5d6e5cf2387324f9a40778aa84a59b"
+  },
+  {
+    "source": "docs/book_gallery_en/code/07_ts_composed_split.py",
+    "packaged": "figures/user_guide/code/07_ts_composed_split.py",
+    "bytes": 4389,
+    "sha256": "2881e4042f5588a56e9854ef7fc33e2f92591dcb212eb0a0cf4883185a0fd866"
+  },
+  {
+    "source": "docs/book_gallery_en/code/07_ts_context.py",
+    "packaged": "figures/user_guide/code/07_ts_context.py",
+    "bytes": 4772,
+    "sha256": "693255274bbc25f0eab7d6e68b3064cc0e5727909f186d1a564456bc676c124e"
+  },
+  {
+    "source": "docs/book_gallery_en/code/07_ts_copy_subset.py",
+    "packaged": "figures/user_guide/code/07_ts_copy_subset.py",
+    "bytes": 4518,
+    "sha256": "38a080cb450bd96bb5f5a16cbd287a61d682e84502046901f902553025ca8205"
+  },
+  {
+    "source": "docs/book_gallery_en/code/07_ts_filter.py",
+    "packaged": "figures/user_guide/code/07_ts_filter.py",
+    "bytes": 4280,
+    "sha256": "88bf4412ed84f78ab01e244abf80864ff0321431fc3670d007c1556af3f8af6a"
+  },
+  {
+    "source": "docs/book_gallery_en/code/07_ts_first.py",
+    "packaged": "figures/user_guide/code/07_ts_first.py",
+    "bytes": 4205,
+    "sha256": "88e6c5fb3b57fa0d8b42f42ce3fdf764d707fc91f20b1b419c8b524006a9681d"
+  },
+  {
+    "source": "docs/book_gallery_en/code/07_ts_fractions.py",
+    "packaged": "figures/user_guide/code/07_ts_fractions.py",
+    "bytes": 4749,
+    "sha256": "be4134e89a0929a693497ffc43f671d5848f5f5b5f748111c9b38581d5637a60"
+  },
+  {
+    "source": "docs/book_gallery_en/code/07_ts_generated.py",
+    "packaged": "figures/user_guide/code/07_ts_generated.py",
+    "bytes": 4118,
+    "sha256": "2341a51fec39ad8772aeb25ea24e01149d8e42c24a0aca264f46f7da9dfff1c7"
+  },
+  {
+    "source": "docs/book_gallery_en/code/07_ts_horizontal.py",
+    "packaged": "figures/user_guide/code/07_ts_horizontal.py",
+    "bytes": 4770,
+    "sha256": "6d7631c4d2d6f99c24fd03f1d9f0a602b62f4846bf7b7804522e79081b422589"
+  },
+  {
+    "source": "docs/book_gallery_en/code/07_ts_indices.py",
+    "packaged": "figures/user_guide/code/07_ts_indices.py",
+    "bytes": 5031,
+    "sha256": "bc8353ab96476992db7243902d353314f4c4b7c53d76d8e831ff15348e816b1d"
+  },
+  {
+    "source": "docs/book_gallery_en/code/07_ts_item_colors.py",
+    "packaged": "figures/user_guide/code/07_ts_item_colors.py",
+    "bytes": 4866,
+    "sha256": "04cb2dc5d8b47d3da3eb0b9a22bbe06c1e283f810b74b83c92970187fc64fe5c"
+  },
+  {
+    "source": "docs/book_gallery_en/code/07_ts_labels.py",
+    "packaged": "figures/user_guide/code/07_ts_labels.py",
+    "bytes": 4251,
+    "sha256": "1a03912911cd70a3f063920ff9069ec84cda7023834e6dc73dbccbe7682b8034"
+  },
+  {
+    "source": "docs/book_gallery_en/code/07_ts_layer_order.py",
+    "packaged": "figures/user_guide/code/07_ts_layer_order.py",
+    "bytes": 4452,
+    "sha256": "973f71894fdfd179dd57f890349f02bb44ad7a97ac9bf1cca97b20c99381a4d2"
+  },
+  {
+    "source": "docs/book_gallery_en/code/07_ts_long_table.py",
+    "packaged": "figures/user_guide/code/07_ts_long_table.py",
+    "bytes": 5782,
+    "sha256": "7b1accb19c76f52fd736447d03b9badeb6649efbdb673211383076ad5d51cd2d"
+  },
+  {
+    "source": "docs/book_gallery_en/code/07_ts_oncoprint.py",
+    "packaged": "figures/user_guide/code/07_ts_oncoprint.py",
+    "bytes": 6629,
+    "sha256": "0557b7d8197c8a48ec65a4df27b015aea54b2b96e0561bef0b9d36e6586e480b"
+  },
+  {
+    "source": "docs/book_gallery_en/code/07_ts_orders.py",
+    "packaged": "figures/user_guide/code/07_ts_orders.py",
+    "bytes": 4352,
+    "sha256": "1d09e609ff79346499343206e80e5c17d98944804ce96c0d313bd113f6d94110"
+  },
+  {
+    "source": "docs/book_gallery_en/code/07_ts_parser.py",
+    "packaged": "figures/user_guide/code/07_ts_parser.py",
+    "bytes": 4530,
+    "sha256": "ba37444fe453a298179babbb45c0d519ff3bcd4a68f83e67cdd3ef303292db30"
+  },
+  {
+    "source": "docs/book_gallery_en/code/07_ts_preview.py",
+    "packaged": "figures/user_guide/code/07_ts_preview.py",
+    "bytes": 4712,
+    "sha256": "39ba8c0693d41137cb712dce5846b2593c4818a50bd30c9ceb0cf1104223c987"
+  },
+  {
+    "source": "docs/book_gallery_en/code/07_ts_recompute.py",
+    "packaged": "figures/user_guide/code/07_ts_recompute.py",
+    "bytes": 4370,
+    "sha256": "22a36fd75035bc9b8fedd4440954f45a26f477452608553f1e880402b41aa062"
+  },
+  {
+    "source": "docs/book_gallery_en/code/07_ts_secondary.py",
+    "packaged": "figures/user_guide/code/07_ts_secondary.py",
+    "bytes": 5435,
+    "sha256": "5ed6ada701aa34914b386f39699eb16fb59b07a28faf2cfc8419077e40fc3aac"
+  },
+  {
+    "source": "docs/book_gallery_en/code/07_ts_selected_bars.py",
+    "packaged": "figures/user_guide/code/07_ts_selected_bars.py",
+    "bytes": 4528,
+    "sha256": "05cda2692e792bc5bed2ce45e147535be029e976d8e4db4b38680cd0cc58c83e"
+  },
+  {
+    "source": "docs/book_gallery_en/code/07_ts_single.py",
+    "packaged": "figures/user_guide/code/07_ts_single.py",
+    "bytes": 4409,
+    "sha256": "3be906cdb1944dd236572c8393c12bdf1d9703fc3dab3606ab7151e2d8b9310a"
+  },
+  {
+    "source": "docs/book_gallery_en/code/07_ts_split.py",
+    "packaged": "figures/user_guide/code/07_ts_split.py",
+    "bytes": 4353,
+    "sha256": "27bcf1b3eb13475934db2cfd11d5ab4ca221cb423a1caa8d4603d77f32df43b4"
+  },
+  {
+    "source": "docs/book_gallery_en/code/07_ts_table_import.py",
+    "packaged": "figures/user_guide/code/07_ts_table_import.py",
+    "bytes": 4443,
+    "sha256": "85d80e7dd9de3b68c6a690f8f10b43fed098c3b4884879bb1aa4be132d1f00ba"
+  },
+  {
+    "source": "docs/book_gallery_en/code/07_ts_vector.py",
+    "packaged": "figures/user_guide/code/07_ts_vector.py",
+    "bytes": 4197,
+    "sha256": "d54a40989c982aa2a41acc53220f2459b769c825c05c228fc82883aec2597519"
+  },
+  {
+    "source": "docs/book_gallery_en/code/07_ts_vertical.py",
+    "packaged": "figures/user_guide/code/07_ts_vertical.py",
+    "bytes": 4795,
+    "sha256": "0dfbe90be08e0b11dd206881d9c781f22cb8ab41bd1960d7fa98be9bd92d7fe8"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_colourful.py",
+    "packaged": "figures/user_guide/code/08_colourful.py",
+    "bytes": 3912,
+    "sha256": "347e3cbce7d8706fd76749b130cde7eeec29aa08baeaf04f8a6747fb2f257219"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_distinct.py",
+    "packaged": "figures/user_guide/code/08_distinct.py",
+    "bytes": 1806,
+    "sha256": "c167b6bb08373a1ac1a1f3f6193cf64d098df324fde1bb9e53b623c423003fcb"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_intersect.py",
+    "packaged": "figures/user_guide/code/08_intersect.py",
+    "bytes": 1810,
+    "sha256": "9946992d1b74d0e53c2ea215491a26c81487843f84ea18c059c91e647020f86b"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_intervals.py",
+    "packaged": "figures/user_guide/code/08_intervals.py",
+    "bytes": 1929,
+    "sha256": "8db50f19a39cfbf1f04b0c266252e3f0991c06bb4ba5ae150fae19ae0c36d7c9"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_movies.py",
+    "packaged": "figures/user_guide/code/08_movies.py",
+    "bytes": 1818,
+    "sha256": "1725dfaed8539db3ede44edc2be74c5aceb0a10b5a702ec8468c577695fe75ce"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_transpose.py",
+    "packaged": "figures/user_guide/code/08_transpose.py",
+    "bytes": 1797,
+    "sha256": "d9a984949935bea336fa55645fc2bc4afd02c7f3b5483f4aa5cc39d87503dd8a"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_ts_bars.py",
+    "packaged": "figures/user_guide/code/08_ts_bars.py",
+    "bytes": 4327,
+    "sha256": "cc3f6b1563d5decbdb11a0d11a717148eb3088a739895aa120e63316c40cf102"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_ts_cohort_counts.py",
+    "packaged": "figures/user_guide/code/08_ts_cohort_counts.py",
+    "bytes": 4465,
+    "sha256": "3e9161afbf7e83f2f11f986f53f88be44c2c49353a1300ce7e3ebb8a589de206"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_ts_cohort_fractions.py",
+    "packaged": "figures/user_guide/code/08_ts_cohort_fractions.py",
+    "bytes": 4543,
+    "sha256": "d3b4d955e977e819969d9564920252125c29b1984455c3fc4f5ca9edc40ba989"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_ts_complement_count.py",
+    "packaged": "figures/user_guide/code/08_ts_complement_count.py",
+    "bytes": 3878,
+    "sha256": "92686ab9c2157873c097da182351b0b8e4c3c52c6227237d219c28a09bd5e55d"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_ts_copy_subset.py",
+    "packaged": "figures/user_guide/code/08_ts_copy_subset.py",
+    "bytes": 4252,
+    "sha256": "3d7296cc07ddbb94a729c5cd804350bc52ec18afafa03e2b3f026baab9471657"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_ts_distributions.py",
+    "packaged": "figures/user_guide/code/08_ts_distributions.py",
+    "bytes": 4450,
+    "sha256": "98b3d9e0ab156bf1c0a59db3501c535b389d04c1902eb7465538070f8f25d6c5"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_ts_empty.py",
+    "packaged": "figures/user_guide/code/08_ts_empty.py",
+    "bytes": 4098,
+    "sha256": "c82cf6728ffee7589880810fea8961adbe03fe37847de6d1280769969ffd5fcb"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_ts_filter.py",
+    "packaged": "figures/user_guide/code/08_ts_filter.py",
+    "bytes": 3819,
+    "sha256": "d0f4d5d89e8f8ac3965dd544e704607345f1fc4e11d637a0b849b0c35597112b"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_ts_first.py",
+    "packaged": "figures/user_guide/code/08_ts_first.py",
+    "bytes": 3728,
+    "sha256": "3c652fa5806664ef965572a626b2d92fbfc4ba5ec580d236352aafb2cc17960f"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_ts_horizontal.py",
+    "packaged": "figures/user_guide/code/08_ts_horizontal.py",
+    "bytes": 4137,
+    "sha256": "9caffb5eada2a3a5b5983d92873fa5a01bbd19d9855575eaf43599aba14b3351"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_ts_inputs.py",
+    "packaged": "figures/user_guide/code/08_ts_inputs.py",
+    "bytes": 3915,
+    "sha256": "a35c9bb2753e632f5b2c5532ee5461c11340c4f9f947966db15f4cfb002c659e"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_ts_inspect.py",
+    "packaged": "figures/user_guide/code/08_ts_inspect.py",
+    "bytes": 4042,
+    "sha256": "c4924337801daaafe203102321e7e16ed5466e4781cd07f320a5632d34d8a453"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_ts_interval_policy.py",
+    "packaged": "figures/user_guide/code/08_ts_interval_policy.py",
+    "bytes": 4154,
+    "sha256": "86fbce45abe8b49858fc47dbc244f89072080ed343035166ac24504492f32a8c"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_ts_interval_tracks.py",
+    "packaged": "figures/user_guide/code/08_ts_interval_tracks.py",
+    "bytes": 4798,
+    "sha256": "fa6891e52598b5727225374147ff03bd0269184db31bf5591234f5d17213cad7"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_ts_interval_universe.py",
+    "packaged": "figures/user_guide/code/08_ts_interval_universe.py",
+    "bytes": 3945,
+    "sha256": "814a51025177c5c617f2f548ccaf25787eb709cda83b1ca32288ca831554926a"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_ts_intervals.py",
+    "packaged": "figures/user_guide/code/08_ts_intervals.py",
+    "bytes": 3844,
+    "sha256": "8b5734f51409e3ea64f2c5cbee7371dc42068d2d1e24f91e392bc7d9276b8053"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_ts_left.py",
+    "packaged": "figures/user_guide/code/08_ts_left.py",
+    "bytes": 3980,
+    "sha256": "e2faf1d5680362715527349b04dfd094408ec4b2a2f3d33e94fad6a3d97ace2f"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_ts_mode_bars.py",
+    "packaged": "figures/user_guide/code/08_ts_mode_bars.py",
+    "bytes": 4653,
+    "sha256": "c410d69632215106d16404aaed487e4962da277e24c7c0b94c7d647b1eb989ae"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_ts_modes.py",
+    "packaged": "figures/user_guide/code/08_ts_modes.py",
+    "bytes": 3892,
+    "sha256": "bfca1fb82cca3c40dd1da418416e0ddca839a784336650a8bfc8054fee711414"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_ts_normalize.py",
+    "packaged": "figures/user_guide/code/08_ts_normalize.py",
+    "bytes": 4559,
+    "sha256": "a00c723379808cfc4e07688990d2e33326395f57842695a754ed34d32b50eee9"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_ts_orders.py",
+    "packaged": "figures/user_guide/code/08_ts_orders.py",
+    "bytes": 3988,
+    "sha256": "1d6cd82fd24faed8ee59a0d5a3398c118b72920c02f637f22a289628bda51a98"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_ts_overlay.py",
+    "packaged": "figures/user_guide/code/08_ts_overlay.py",
+    "bytes": 4172,
+    "sha256": "6e2ac7691c9de8e819d555172f087ffc5eb71700302dda8ec60dba6dc226ef99"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_ts_queries.py",
+    "packaged": "figures/user_guide/code/08_ts_queries.py",
+    "bytes": 4046,
+    "sha256": "d1a7d26a5c18a1e9277c6f7d3c6e910f219271d432fe201a2ddc7d2229af5624"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_ts_set_filter.py",
+    "packaged": "figures/user_guide/code/08_ts_set_filter.py",
+    "bytes": 3956,
+    "sha256": "7e40763d6958b6b7f0fffa41a16e8310d6ee113082849c86ec872431ec1557bf"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_ts_style.py",
+    "packaged": "figures/user_guide/code/08_ts_style.py",
+    "bytes": 4027,
+    "sha256": "2e03d212e8844749e9f723ab6f632cb14809e6985940216bb33e8f60ad8a03be"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_ts_table.py",
+    "packaged": "figures/user_guide/code/08_ts_table.py",
+    "bytes": 3931,
+    "sha256": "4a2fc83526779a83f209c5da7bbde7a09b5e387d94f97a8cb4538a8f9b3e489e"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_ts_tracks.py",
+    "packaged": "figures/user_guide/code/08_ts_tracks.py",
+    "bytes": 4306,
+    "sha256": "14e6fb5cbd26939da72550eb69a53bb8e4311f147c5c2a55c321babb4c6eb967"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_ts_transpose.py",
+    "packaged": "figures/user_guide/code/08_ts_transpose.py",
+    "bytes": 3860,
+    "sha256": "7ad7b635a332d47f2017f3fb102bc5eb162aae921715826a3c929af9f3c38c90"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_ts_universe.py",
+    "packaged": "figures/user_guide/code/08_ts_universe.py",
+    "bytes": 3988,
+    "sha256": "8a974703c581aac8d2b73750fcd02bb009ac23620898ccfa6ba584fdac4fafd6"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_ts_vertical.py",
+    "packaged": "figures/user_guide/code/08_ts_vertical.py",
+    "bytes": 4129,
+    "sha256": "762392a0c620eed56ba49b91e4b992ff9b9d62f0795391d2c0037045e4dfc350"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_ts_weighted.py",
+    "packaged": "figures/user_guide/code/08_ts_weighted.py",
+    "bytes": 4038,
+    "sha256": "318c342e8e265825ed5e05e4de9b49ee1ffe3ca0818afd9cdeee98ab1a4dba0e"
+  },
+  {
+    "source": "docs/book_gallery_en/code/08_union.py",
+    "packaged": "figures/user_guide/code/08_union.py",
+    "bytes": 1794,
+    "sha256": "d849a1b70d7fe356976ea284ef8e36f31429adc17d04066a196ec3338d01f8b7"
+  },
+  {
+    "source": "docs/book_gallery_en/code/10_composition.py",
+    "packaged": "figures/user_guide/code/10_composition.py",
+    "bytes": 1825,
+    "sha256": "c7305e1833caf0df4b95311df6bb0c90818c5f8e51e91aa927f2d14ee58a1d92"
+  },
+  {
+    "source": "docs/book_gallery_en/code/10_pheatmap.py",
+    "packaged": "figures/user_guide/code/10_pheatmap.py",
+    "bytes": 1908,
+    "sha256": "f516fe786fe077180cad8dbcf4f67ccbc44a4fb5eaa3231604f78f26b9dfbf4d"
+  },
+  {
+    "source": "docs/book_gallery_en/code/10_text.py",
+    "packaged": "figures/user_guide/code/10_text.py",
+    "bytes": 1833,
+    "sha256": "9e4554199b4492560620b249a8995c34bde3742544d4a69c3e55ae624a2e08bd"
+  },
+  {
+    "source": "docs/book_gallery_en/code/10_ts_matplotlib.py",
+    "packaged": "figures/user_guide/code/10_ts_matplotlib.py",
+    "bytes": 3332,
+    "sha256": "1fca5f28794f7a05f24cd110cb581c695731599728fa9fda7a0b80f94b9fb900"
+  },
+  {
+    "source": "docs/book_gallery_en/code/10_ts_pheatmap.py",
+    "packaged": "figures/user_guide/code/10_ts_pheatmap.py",
+    "bytes": 1944,
+    "sha256": "794db3b4c2e8586ea6cbd1608f0c007c736257cafb360896989f9dd4d47b8c82"
+  },
+  {
+    "source": "docs/book_gallery_en/code/10_ts_rstudio.R",
+    "packaged": "figures/user_guide/code/10_ts_rstudio.R",
+    "bytes": 991,
+    "sha256": "dd1b749fcf87aa8118f646074f50c9579ea8efc85859d929e01020c8395cc66d"
+  },
+  {
+    "source": "docs/book_gallery_en/code/10_ts_streamlit.py",
+    "packaged": "figures/user_guide/code/10_ts_streamlit.py",
+    "bytes": 1937,
+    "sha256": "40416e1a1a69458036522c2de9b9b3d0e5789ec2479d1ded2135575cba93c01e"
+  },
+  {
+    "source": "docs/book_gallery_en/code/10_ts_text.py",
+    "packaged": "figures/user_guide/code/10_ts_text.py",
+    "bytes": 3261,
+    "sha256": "1893ac14eebe7ad1d772c92632e83f66b9ba532968f4a1c06df3d6fe1b20748c"
+  },
+  {
+    "source": "docs/book_gallery_en/code/11_density.py",
+    "packaged": "figures/user_guide/code/11_density.py",
+    "bytes": 2496,
+    "sha256": "b47514ceaefac4482b509bf238abc87f2eec64787ad1a8d39bfd73425a25267c"
+  },
+  {
+    "source": "docs/book_gallery_en/code/11_summary.py",
+    "packaged": "figures/user_guide/code/11_summary.py",
+    "bytes": 1815,
+    "sha256": "895b6aa8912be96ab7cee60003ed7196d057a461097809c3616ca1451d5e81f5"
+  },
+  {
+    "source": "docs/book_gallery_en/code/11_ts_coverage.py",
+    "packaged": "figures/user_guide/code/11_ts_coverage.py",
+    "bytes": 1743,
+    "sha256": "c118d84971b2f41650911b1dd44de2fba6f2ea1dc14b39a161abc0c49910a85b"
+  },
+  {
+    "source": "docs/book_gallery_en/code/11_ts_density.py",
+    "packaged": "figures/user_guide/code/11_ts_density.py",
+    "bytes": 2883,
+    "sha256": "0d4cc5d52abdc990a8292c336cb485a857cbedacbe734a81d20975d2f013fdee"
+  },
+  {
+    "source": "docs/book_gallery_en/code/11_ts_exceedance.py",
+    "packaged": "figures/user_guide/code/11_ts_exceedance.py",
+    "bytes": 2374,
+    "sha256": "5718c3490bf13205434b426d208583286cce4e047115dc407aec236478a42d33"
+  },
+  {
+    "source": "docs/book_gallery_en/code/11_ts_frequency.py",
+    "packaged": "figures/user_guide/code/11_ts_frequency.py",
+    "bytes": 1932,
+    "sha256": "9adeaa41285e85a56ea97a5c480f1a8fbbac9d1853771ee7b52ada4f7610a14b"
+  },
+  {
+    "source": "docs/book_gallery_en/code/11_ts_inspection.py",
+    "packaged": "figures/user_guide/code/11_ts_inspection.py",
+    "bytes": 2448,
+    "sha256": "93cc86ccb0c1096c00372f143573568508eae15405e2498b1741b97b53fa4fe3"
+  },
+  {
+    "source": "docs/book_gallery_en/code/11_ts_paired.py",
+    "packaged": "figures/user_guide/code/11_ts_paired.py",
+    "bytes": 2225,
+    "sha256": "6d2c225b83c3f80ff71e700a52aa72eb130b97fb11de662125d88690d31ee59a"
+  },
+  {
+    "source": "docs/book_gallery_en/code/11_ts_summary.py",
+    "packaged": "figures/user_guide/code/11_ts_summary.py",
+    "bytes": 3052,
+    "sha256": "f8f752510982f07d5111875c3bb23c0a7020207639c691102d26f2ade8c38f80"
+  },
+  {
+    "source": "docs/book_gallery_en/code/12_3d.py",
+    "packaged": "figures/user_guide/code/12_3d.py",
+    "bytes": 1838,
+    "sha256": "e717cf565b606e3bcbdef3d121eeaf194fe4a99790f916378a3ba859915d8e5e"
+  },
+  {
+    "source": "docs/book_gallery_en/code/12_ts_angles.py",
+    "packaged": "figures/user_guide/code/12_ts_angles.py",
+    "bytes": 3983,
+    "sha256": "7808f6ec391bf4ca762ad8a20f2413954ac8572fa1724d7a9ecbb2ee09dc1898"
+  },
+  {
+    "source": "docs/book_gallery_en/code/12_ts_annotations.py",
+    "packaged": "figures/user_guide/code/12_ts_annotations.py",
+    "bytes": 4452,
+    "sha256": "b8e9d1e1171aa5fbede5e628a07c0fee8150aa94cfa038afcca3e8304e01dc6b"
+  },
+  {
+    "source": "docs/book_gallery_en/code/12_ts_base.py",
+    "packaged": "figures/user_guide/code/12_ts_base.py",
+    "bytes": 4028,
+    "sha256": "8edff164ac13d98cf120a45473a03271009e6c7cb6a799ef233ebf853462ab10"
+  },
+  {
+    "source": "docs/book_gallery_en/code/12_ts_bins.py",
+    "packaged": "figures/user_guide/code/12_ts_bins.py",
+    "bytes": 4520,
+    "sha256": "0c629ca70fa53cb55f30ba164db92b41603d06b89b0d40ac2cbdb7b301175541"
+  },
+  {
+    "source": "docs/book_gallery_en/code/12_ts_budgets.py",
+    "packaged": "figures/user_guide/code/12_ts_budgets.py",
+    "bytes": 4204,
+    "sha256": "64fe42bcaaa209deed2c2ebac03e2c55f56faccc6e33e508e145edbabb13f925"
+  },
+  {
+    "source": "docs/book_gallery_en/code/12_ts_clustering.py",
+    "packaged": "figures/user_guide/code/12_ts_clustering.py",
+    "bytes": 4115,
+    "sha256": "180245bd6a01e93480ff7feebfa1e7708577cb043b87558b0353f9b1935e20a3"
+  },
+  {
+    "source": "docs/book_gallery_en/code/12_ts_copy_subset.py",
+    "packaged": "figures/user_guide/code/12_ts_copy_subset.py",
+    "bytes": 4160,
+    "sha256": "28c1b26954b1c0b1214bb0444491f1acacd31bdf1ff055d71251bc003ed7c696"
+  },
+  {
+    "source": "docs/book_gallery_en/code/12_ts_dimensions.py",
+    "packaged": "figures/user_guide/code/12_ts_dimensions.py",
+    "bytes": 4089,
+    "sha256": "491caa01b8331663cfcee35da3b8e1d8209f6b347e5b53840182fdaf17ebf50b"
+  },
+  {
+    "source": "docs/book_gallery_en/code/12_ts_estimates.py",
+    "packaged": "figures/user_guide/code/12_ts_estimates.py",
+    "bytes": 4450,
+    "sha256": "fbe43a6384f19a3a7cbcce18ac90cc18ef55eae30b50ab11e7eaafc2e583ffb2"
+  },
+  {
+    "source": "docs/book_gallery_en/code/12_ts_first.py",
+    "packaged": "figures/user_guide/code/12_ts_first.py",
+    "bytes": 4015,
+    "sha256": "7bd9da467140324d7444211cac20bc4ee544be8218dabb1db2512c61e052b952"
+  },
+  {
+    "source": "docs/book_gallery_en/code/12_ts_footprint.py",
+    "packaged": "figures/user_guide/code/12_ts_footprint.py",
+    "bytes": 4071,
+    "sha256": "64e724fa4ad46aa91c2dd893a52eea463243c385d9692b4127c0a965081609fb"
+  },
+  {
+    "source": "docs/book_gallery_en/code/12_ts_horizontal.py",
+    "packaged": "figures/user_guide/code/12_ts_horizontal.py",
+    "bytes": 4329,
+    "sha256": "e7fc83d02f677d3c3f7a6386ac024a6592e63a86b2cd203f976f6fa68e754c30"
+  },
+  {
+    "source": "docs/book_gallery_en/code/12_ts_limits.py",
+    "packaged": "figures/user_guide/code/12_ts_limits.py",
+    "bytes": 4254,
+    "sha256": "bcfc2f5a946ec2730ea18a9f077ab5b3d19abadeb43c74730dcefc693a10d619"
+  },
+  {
+    "source": "docs/book_gallery_en/code/12_ts_manual.py",
+    "packaged": "figures/user_guide/code/12_ts_manual.py",
+    "bytes": 4475,
+    "sha256": "8cad4b12e6eb1c3b37fb1b066da22f641bb2a4132b34d1254f13272d0e485a04"
+  },
+  {
+    "source": "docs/book_gallery_en/code/12_ts_overlay.py",
+    "packaged": "figures/user_guide/code/12_ts_overlay.py",
+    "bytes": 4166,
+    "sha256": "b93a7bc66c0555d042fd60c45cc393e21dca4d74dfdaf4814f900995cbbeb917"
+  },
+  {
+    "source": "docs/book_gallery_en/code/12_ts_physical.py",
+    "packaged": "figures/user_guide/code/12_ts_physical.py",
+    "bytes": 4007,
+    "sha256": "59c8f7357b8aab231ad716493370c64c3c4abcba694c6b932ce376d391d2e9b8"
+  },
+  {
+    "source": "docs/book_gallery_en/code/12_ts_primitive.py",
+    "packaged": "figures/user_guide/code/12_ts_primitive.py",
+    "bytes": 4625,
+    "sha256": "115c68996b87c79aa179b632fee7a0d6232879cc75037074d31207cf41f59423"
+  },
+  {
+    "source": "docs/book_gallery_en/code/12_ts_spacing.py",
+    "packaged": "figures/user_guide/code/12_ts_spacing.py",
+    "bytes": 4222,
+    "sha256": "2a1f61ff94fbb79dfac6ee1eee67c89551f3bbbb3cc6c6dec5686c0182f4e808"
+  },
+  {
+    "source": "docs/book_gallery_en/code/12_ts_split.py",
+    "packaged": "figures/user_guide/code/12_ts_split.py",
+    "bytes": 4268,
+    "sha256": "76623048f107e1cbb8dba560948264083d1c8e4d275cc108ae067af57799585a"
+  },
+  {
+    "source": "docs/book_gallery_en/code/12_ts_statistics.py",
+    "packaged": "figures/user_guide/code/12_ts_statistics.py",
+    "bytes": 4090,
+    "sha256": "14b292e7c91ae7ca31e87a6c83ff2a2bc620f98dd60182d29e72c66c1de2f39d"
+  },
+  {
+    "source": "docs/book_gallery_en/code/12_ts_timeline.py",
+    "packaged": "figures/user_guide/code/12_ts_timeline.py",
+    "bytes": 4760,
+    "sha256": "dfdfc63e1edd72c3f7f0c8bd3a7a118438bd40eb8bceae2368ea4d21ba15277c"
+  },
+  {
+    "source": "docs/book_gallery_en/code/12_ts_vertical.py",
+    "packaged": "figures/user_guide/code/12_ts_vertical.py",
+    "bytes": 4093,
+    "sha256": "1dc36cf9042d4be8f849f9440313f571f68d4c7b570731096737bdf8d6067edd"
+  },
+  {
+    "source": "docs/book_gallery_en/code/13_genome.py",
+    "packaged": "figures/user_guide/code/13_genome.py",
+    "bytes": 2441,
+    "sha256": "256de0a2080228a8e965daa594db4f21147c1ffe2c6eaa2b5d42866c8f6af3e0"
+  },
+  {
+    "source": "docs/book_gallery_en/code/13_ts_aggregation.py",
+    "packaged": "figures/user_guide/code/13_ts_aggregation.py",
+    "bytes": 2807,
+    "sha256": "cf26a4f55346c3d1ea012424c399822f6b96cef92af469569605f59f8ecee747"
+  },
+  {
+    "source": "docs/book_gallery_en/code/13_ts_atlas.py",
+    "packaged": "figures/user_guide/code/13_ts_atlas.py",
+    "bytes": 5225,
+    "sha256": "9b8654e749802019cc29f6e7499120ebda269b397173952c47aa6e1ac0504e5f"
+  },
+  {
+    "source": "docs/book_gallery_en/code/13_ts_contrast.py",
+    "packaged": "figures/user_guide/code/13_ts_contrast.py",
+    "bytes": 4304,
+    "sha256": "95e8ac3fa9ad8ba6a0c5ac304320b8c1ade75bfb6edce31b4a990ee941ff265c"
+  },
+  {
+    "source": "docs/book_gallery_en/code/13_ts_methylation.py",
+    "packaged": "figures/user_guide/code/13_ts_methylation.py",
+    "bytes": 6014,
+    "sha256": "cd1c897f257bb6c48e3987ba7db56cbac541b7384e1b2c6fc4b21f27fd08b766"
+  },
+  {
+    "source": "docs/book_gallery_en/code/13_ts_strands.py",
+    "packaged": "figures/user_guide/code/13_ts_strands.py",
+    "bytes": 2606,
+    "sha256": "6876603fd95e4ed3f21eaac78b7d38b78649688c2d71c6cf943346799bfed281"
+  },
+  {
+    "source": "docs/book_gallery_en/code/14_expression.py",
+    "packaged": "figures/user_guide/code/14_expression.py",
+    "bytes": 2124,
+    "sha256": "b12647c7e4d65bf1bc86e4b35ce15aa547f86e52bd51ee3d8b1414d05832b5e2"
+  },
+  {
+    "source": "docs/book_gallery_en/code/14_multi_box.py",
+    "packaged": "figures/user_guide/code/14_multi_box.py",
+    "bytes": 1936,
+    "sha256": "470d4efceed7b775db9618e2c15a8658dc8b232959f761749ced2176927c96e0"
+  },
+  {
+    "source": "docs/book_gallery_en/code/14_multimodal.py",
+    "packaged": "figures/user_guide/code/14_multimodal.py",
+    "bytes": 1981,
+    "sha256": "60cfb577b801e97d1523746e669f9405b05ce57e03b6dcca502d42a89efd7772"
+  },
+  {
+    "source": "docs/book_gallery_en/code/14_profiles.py",
+    "packaged": "figures/user_guide/code/14_profiles.py",
+    "bytes": 2083,
+    "sha256": "6fe059db9a0eed12ae69c119488117c02e8f91dd5984530ec0e2f52ae983d7d7"
+  },
+  {
+    "source": "docs/book_gallery_en/code/14_single_cell.py",
+    "packaged": "figures/user_guide/code/14_single_cell.py",
+    "bytes": 2329,
+    "sha256": "47f95853458e8d6ad34003cf00b8b5fe28a4912e47d307634e110c92e4c4b2de"
+  },
+  {
+    "source": "docs/book_gallery_en/code/14_ts_boxplots.py",
+    "packaged": "figures/user_guide/code/14_ts_boxplots.py",
+    "bytes": 2207,
+    "sha256": "a5d362de12c0881cd586489eb021ff82e5fc638cfce7a5b727776cbae245831e"
+  },
+  {
+    "source": "docs/book_gallery_en/code/14_ts_confusion.py",
+    "packaged": "figures/user_guide/code/14_ts_confusion.py",
+    "bytes": 2572,
+    "sha256": "7b416cafacbf4b9059c851dc76720915efd443f49fd5e1d4f33ed0e892e0a87a"
+  },
+  {
+    "source": "docs/book_gallery_en/code/14_ts_correlations.py",
+    "packaged": "figures/user_guide/code/14_ts_correlations.py",
+    "bytes": 2511,
+    "sha256": "9ef82120ab22a4db749c61be278361bfaca731640ceb42c37ab4a78c9d48b63e"
+  },
+  {
+    "source": "docs/book_gallery_en/code/14_ts_events.py",
+    "packaged": "figures/user_guide/code/14_ts_events.py",
+    "bytes": 3430,
+    "sha256": "6724b6ec10869dda42e6bcecd9bcf64515dcc279d74a418d249fdb47a6b78238"
+  },
+  {
+    "source": "docs/book_gallery_en/code/14_ts_expression.py",
+    "packaged": "figures/user_guide/code/14_ts_expression.py",
+    "bytes": 3644,
+    "sha256": "9e76b2a18f27fedc1aa6ebd8f5a52a315dc83df50987aa326cb146243a529730"
+  },
+  {
+    "source": "docs/book_gallery_en/code/14_ts_multimodal.py",
+    "packaged": "figures/user_guide/code/14_ts_multimodal.py",
+    "bytes": 3312,
+    "sha256": "0a1a8971633e8bb10c06a48349e59715235e2b034cfe4633a402a1d72a20f903"
+  },
+  {
+    "source": "docs/book_gallery_en/code/14_ts_profiles.py",
+    "packaged": "figures/user_guide/code/14_ts_profiles.py",
+    "bytes": 2663,
+    "sha256": "56d4b3fb86c7e2f51fcbb3150cd657ab223ffa0e733d2167f8115aa5d5868ead"
+  },
+  {
+    "source": "docs/book_gallery_en/code/14_ts_single_cell.py",
+    "packaged": "figures/user_guide/code/14_ts_single_cell.py",
+    "bytes": 2709,
+    "sha256": "34a8860320898de84511d2c18a128c723fe4bde50cb7de1bdb97d0a0a7bff650"
+  },
+  {
+    "source": "docs/book_gallery_en/code/14_ts_timeline.py",
+    "packaged": "figures/user_guide/code/14_ts_timeline.py",
+    "bytes": 2680,
+    "sha256": "9ebd91db8ab168e493a0924ae2ea4f49e3443596dc6736e6f4fae263edfaaf27"
+  },
+  {
+    "source": "docs/book_gallery_en/code/14_vaccine.py",
+    "packaged": "figures/user_guide/code/14_vaccine.py",
+    "bytes": 2122,
+    "sha256": "9d65646c14c2cd2c60017c16c0fe8240bda804b6c7b249d3c6e2a742fa0ebeeb"
+  },
+  {
+    "source": "docs/book_gallery_en/code/15_cell_size.py",
+    "packaged": "figures/user_guide/code/15_cell_size.py",
+    "bytes": 1858,
+    "sha256": "21dc64e91f2e57bcc89747f279c5ffedff3a4409595b906170ee717e6a445739"
+  },
+  {
+    "source": "docs/book_gallery_en/code/15_ts_bundle.py",
+    "packaged": "figures/user_guide/code/15_ts_bundle.py",
+    "bytes": 2509,
+    "sha256": "9e90f61632ff6c8a9744790dec90281ed5d27de61659debee55657aa85b20cb4"
+  },
+  {
+    "source": "docs/book_gallery_en/code/15_ts_cell_mask.py",
+    "packaged": "figures/user_guide/code/15_ts_cell_mask.py",
+    "bytes": 2487,
+    "sha256": "478e36d2963278697bc4493ed4f4268d902ddf69ba341625c31e930f02e4421a"
+  },
+  {
+    "source": "docs/book_gallery_en/code/15_ts_cell_size.py",
+    "packaged": "figures/user_guide/code/15_ts_cell_size.py",
+    "bytes": 1968,
+    "sha256": "c7c1423fadd13eefd7868d1f83ed6f2725927d201d6872820677b799c2257276"
+  },
+  {
+    "source": "docs/book_gallery_en/code/15_ts_reference_order.py",
+    "packaged": "figures/user_guide/code/15_ts_reference_order.py",
+    "bytes": 2928,
+    "sha256": "c380ef54727e8fcd85a7333af6042374e99c2e162cddcb5beb6a12a6d8e10108"
+  },
+  {
+    "source": "docs/book_gallery_en/code/15_ts_scale_limits.py",
+    "packaged": "figures/user_guide/code/15_ts_scale_limits.py",
+    "bytes": 2165,
+    "sha256": "b0c5634589f0cddff3b5c2100d16c4dcbf09a6bc6a5b8a6a342c3b9a5552cd16"
+  },
+  {
+    "source": "docs/book_gallery_en/code/16_signal_direction.py",
+    "packaged": "figures/user_guide/code/16_signal_direction.py",
+    "bytes": 2795,
+    "sha256": "654152efd136fc3fb7c284c4f1ce77ded01f959bb8a7b635e54cb049f2643e38"
+  },
+  {
+    "source": "docs/book_gallery_en/code/16_signal_groups.py",
+    "packaged": "figures/user_guide/code/16_signal_groups.py",
+    "bytes": 6962,
+    "sha256": "4966fbef5c7dea5496ac127f82a441eedc34f691ef4803c534fd8d2bc4776fac"
+  },
+  {
+    "source": "docs/book_gallery_en/code/16_signal_kmeans.py",
+    "packaged": "figures/user_guide/code/16_signal_kmeans.py",
+    "bytes": 7637,
+    "sha256": "2e3f84c96973d75df547f03bb2824237fb3d911ed6b1d327731181e9c8a02038"
+  },
+  {
+    "source": "docs/book_gallery_en/code/16_signal_paired_change.py",
+    "packaged": "figures/user_guide/code/16_signal_paired_change.py",
+    "bytes": 2923,
+    "sha256": "dc3ff1aefb5171a1d997e56f096c8a937cf5b00a5ead0c6552fabdfe947f0cfd"
+  },
+  {
+    "source": "docs/book_gallery_en/code/16_signal_peak_order.py",
+    "packaged": "figures/user_guide/code/16_signal_peak_order.py",
+    "bytes": 2565,
+    "sha256": "ea5f1631ae0d00647d738a1f9185acec23042b05ae9eacd547e70f6f90231af0"
+  },
+  {
+    "source": "docs/book_gallery_en/code/16_signal_scales.py",
+    "packaged": "figures/user_guide/code/16_signal_scales.py",
+    "bytes": 8073,
+    "sha256": "8106ea077b98cf656209799f948169b0a21b3eb612ed118ae5916827b280f1f2"
+  },
+  {
+    "source": "docs/book_gallery_en/code/16_signal_single.py",
+    "packaged": "figures/user_guide/code/16_signal_single.py",
+    "bytes": 6741,
+    "sha256": "3447b504480fe7a583b2f5bc644ecd160c7d6088aa033b6087b8db8091cc2d3e"
+  },
+  {
+    "source": "docs/book_gallery_en/code/16_signal_windows.py",
+    "packaged": "figures/user_guide/code/16_signal_windows.py",
+    "bytes": 8076,
+    "sha256": "559caeb270777ec70af5919b94aef3bb52c6f3daaee885491d5230463cf92dd8"
+  },
+  {
+    "source": "docs/book_gallery_en/code/ide_common.py",
+    "packaged": "figures/user_guide/code/ide_common.py",
+    "bytes": 11180,
+    "sha256": "04e4d31ee1cabcf57672585cf5c8729c9ff2fae4c68a4cdd38422d112116dcff"
+  },
+  {
+    "source": "docs/book_gallery_en/code/ide_notebook.ipynb",
+    "packaged": "figures/user_guide/code/ide_notebook.ipynb",
+    "bytes": 2625,
+    "sha256": "0072f5dea9bab25b45451a0da443ff3a86ec24a54c0e7a8d7721b2627fd50e78"
+  },
+  {
+    "source": "docs/book_gallery_en/code/ide_pycharm.py",
+    "packaged": "figures/user_guide/code/ide_pycharm.py",
+    "bytes": 1234,
+    "sha256": "a458bc18be89b6bf79dad0cf511d1ae2bf29eb2326b6179fe783b0caaf63d95f"
+  },
+  {
+    "source": "docs/book_gallery_en/code/ide_rstudio.R",
+    "packaged": "figures/user_guide/code/ide_rstudio.R",
+    "bytes": 2256,
+    "sha256": "71b25dc3537f82073c1fab4a5c6060ff754a49ad0dafc8ee96ed838a53e07341"
+  },
+  {
+    "source": "docs/book_gallery_en/code/render_benchmark_heatmaps.py",
+    "packaged": "figures/user_guide/code/render_benchmark_heatmaps.py",
+    "bytes": 10836,
+    "sha256": "a33263f96e6af90efb47a65ade2e25613d235429ece8353ff954027d190c9c76"
+  },
+  {
+    "source": "docs/book_gallery_en/code/render_capper_heatmap.py",
+    "packaged": "figures/user_guide/code/render_capper_heatmap.py",
+    "bytes": 12761,
+    "sha256": "02d8dda6b10a371e3040740e517816b7c3f59b8cbc287751de5bdede87a99db0"
+  },
+  {
+    "source": "docs/book_gallery_en/code/render_tcga_heatmap.py",
+    "packaged": "figures/user_guide/code/render_tcga_heatmap.py",
+    "bytes": 11157,
+    "sha256": "d174d3a33662cff671ce275933066e5afd0ec796f40c3063fe584452e19fdfed"
+  },
+  {
+    "source": "docs/book_gallery_en/CHAPTER_02_MANIFEST.json",
+    "packaged": "figures/user_guide/CHAPTER_02_MANIFEST.json",
+    "bytes": 9310,
+    "sha256": "bde9dd587dc7a16ba381ff5066fdd9849ca12d3b3d498da5ac7598aafa17a8cf"
+  },
+  {
+    "source": "docs/book_gallery_en/CHAPTER_03_MANIFEST.json",
+    "packaged": "figures/user_guide/CHAPTER_03_MANIFEST.json",
+    "bytes": 7134,
+    "sha256": "828a077105cba820743d44e518887385c5b1a2cf74be77fc01236e323327871f"
+  },
+  {
+    "source": "docs/book_gallery_en/CHAPTER_04_MANIFEST.json",
+    "packaged": "figures/user_guide/CHAPTER_04_MANIFEST.json",
+    "bytes": 5784,
+    "sha256": "d0727a451669b8cb7961283f18fa5394deb2978e09b48c18ac43fa11fe343330"
+  },
+  {
+    "source": "docs/book_gallery_en/CHAPTER_05_MANIFEST.json",
+    "packaged": "figures/user_guide/CHAPTER_05_MANIFEST.json",
+    "bytes": 6270,
+    "sha256": "494a07e36d4d7224acb08d75c1c7a4740b1cd92b76bf6bcb82b9a3ef620c95d6"
+  },
+  {
+    "source": "docs/book_gallery_en/CHAPTER_06_MANIFEST.json",
+    "packaged": "figures/user_guide/CHAPTER_06_MANIFEST.json",
+    "bytes": 4694,
+    "sha256": "0ff5ee8779f11b0b0fd2fcae55014c039b96b3adebfc9510ed2f7209a9671c32"
+  },
+  {
+    "source": "docs/book_gallery_en/CHAPTER_07_MANIFEST.json",
+    "packaged": "figures/user_guide/CHAPTER_07_MANIFEST.json",
+    "bytes": 6983,
+    "sha256": "aafad30ac004ce276cde7e66546b218df1584ac2ba321643dfb66a95b270e3ad"
+  },
+  {
+    "source": "docs/book_gallery_en/CHAPTER_08_MANIFEST.json",
+    "packaged": "figures/user_guide/CHAPTER_08_MANIFEST.json",
+    "bytes": 7579,
+    "sha256": "7c154e5351a2dc397d3ddf8a528a9bef0149a7db882137bf9173627cbab6d900"
+  },
+  {
+    "source": "docs/book_gallery_en/CHAPTER_09_MANIFEST.json",
+    "packaged": "figures/user_guide/CHAPTER_09_MANIFEST.json",
+    "bytes": 1019,
+    "sha256": "01ac9ef345a163268311c61ff23e3bb4993328511d6d655b747e365e024f4a5a"
+  },
+  {
+    "source": "docs/book_gallery_en/CHAPTER_10_MANIFEST.json",
+    "packaged": "figures/user_guide/CHAPTER_10_MANIFEST.json",
+    "bytes": 1539,
+    "sha256": "1ab584ec3d552f009c38ac1b127c71c9d4d78a65fa243ae0473e58fb3b17d025"
+  },
+  {
+    "source": "docs/book_gallery_en/CHAPTER_11_MANIFEST.json",
+    "packaged": "figures/user_guide/CHAPTER_11_MANIFEST.json",
+    "bytes": 5310,
+    "sha256": "2dee869c96ff77612e05627ad2803a8e9e7bbb7180d27a6fbb53c4cfbf6d402e"
+  },
+  {
+    "source": "docs/book_gallery_en/CHAPTER_12_MANIFEST.json",
+    "packaged": "figures/user_guide/CHAPTER_12_MANIFEST.json",
+    "bytes": 1102,
+    "sha256": "0e9bc06874c1ed2fa0f7d8c6429d06a5c539c73cab6c114c21661249b93d9425"
+  },
+  {
+    "source": "docs/book_gallery_en/CHAPTER_13_MANIFEST.json",
+    "packaged": "figures/user_guide/CHAPTER_13_MANIFEST.json",
+    "bytes": 2033,
+    "sha256": "13d1e801b238f0a782010463f4074c177c1f8acc77fefaf9d4a5bfed6dfddb83"
+  },
+  {
+    "source": "docs/book_gallery_en/CHAPTER_14_MANIFEST.json",
+    "packaged": "figures/user_guide/CHAPTER_14_MANIFEST.json",
+    "bytes": 1240,
+    "sha256": "996d31643984a9ebf6523cbd1bf640148f14756f5b22956251791d26a349c038"
+  },
+  {
+    "source": "docs/book_gallery_en/CHAPTER_16_MANIFEST.json",
+    "packaged": "figures/user_guide/CHAPTER_16_MANIFEST.json",
+    "bytes": 4606,
+    "sha256": "db1748a3960db466d57282a9e3071367734de6e51c4cbee516e84ab703e3b7ee"
+  },
+  {
+    "source": "output/manuscript_figure_1_crossnn_2026-11-27/01_preprocess_pancan_methylation_umap_dtc.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_1_crossnn_2026-11-27/01_preprocess_pancan_methylation_umap_dtc.py",
+    "bytes": 18151,
+    "sha256": "9bcb30308ac3bbd3d29af3469a24b212fb51214617b1ea2cf6008bf2742fd5e4"
+  },
+  {
+    "source": "output/manuscript_figure_1_crossnn_2026-11-27/02_run_crossnn_pancan.sh",
+    "packaged": "figures/manuscript/output/manuscript_figure_1_crossnn_2026-11-27/02_run_crossnn_pancan.sh",
+    "bytes": 1481,
+    "sha256": "2dceee53d1c8a736626d537e449c820b75719e507f511bf7f2242a1c12c19e48"
+  },
+  {
+    "source": "output/manuscript_figure_1_crossnn_2026-11-27/02_train_crossnn_pancan_published.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_1_crossnn_2026-11-27/02_train_crossnn_pancan_published.py",
+    "bytes": 14405,
+    "sha256": "253fba22f11fa8e7aa8a4b8b40802270135c777e28bea898298c709158ff7777"
+  },
+  {
+    "source": "output/manuscript_figure_1_crossnn_2026-11-27/03_annotate_model_probes.R",
+    "packaged": "figures/manuscript/output/manuscript_figure_1_crossnn_2026-11-27/03_annotate_model_probes.R",
+    "bytes": 1384,
+    "sha256": "0d8de17c6aaa57488ca1c0ab401574387619d9e3b6441ecf6cb99aa4b02ac210"
+  },
+  {
+    "source": "output/manuscript_figure_1_crossnn_2026-11-27/03_export_crossnn_figure_inputs.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_1_crossnn_2026-11-27/03_export_crossnn_figure_inputs.py",
+    "bytes": 3882,
+    "sha256": "d9dfd94670a49d75f36e3ab44178cbfd7fd8fb4942a08ed8fe8ab3d75eb26ea0"
+  },
+  {
+    "source": "output/manuscript_figure_1_crossnn_2026-11-27/03_extract_marker_betas.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_1_crossnn_2026-11-27/03_extract_marker_betas.py",
+    "bytes": 1925,
+    "sha256": "b925f2331fd337bc4dac48aec6e582ca70edd0aff17957fb1aa37aa569cb26f1"
+  },
+  {
+    "source": "output/manuscript_figure_1_crossnn_2026-11-27/03_prepare_tcga_crosswalk.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_1_crossnn_2026-11-27/03_prepare_tcga_crosswalk.py",
+    "bytes": 5278,
+    "sha256": "ab22227e773d32da94a21d3e5a91f3945edb68f6edf3662c1180da215542d1c7"
+  },
+  {
+    "source": "output/manuscript_figure_1_crossnn_2026-11-27/04_render_crossnn_methylation.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_1_crossnn_2026-11-27/04_render_crossnn_methylation.py",
+    "bytes": 5736,
+    "sha256": "0c95d373bf85464d310e434b1bb8f40d1be9dbf59066ce0c82a6961d7e239d01"
+  },
+  {
+    "source": "output/manuscript_figure_1_crossnn_2026-11-27/04_score_crossnn_cpg_islands.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_1_crossnn_2026-11-27/04_score_crossnn_cpg_islands.py",
+    "bytes": 2973,
+    "sha256": "0726a618e4868dcc0f1b56fc6cda66140c69eb034b6cdb08c0315c314b533f40"
+  },
+  {
+    "source": "output/manuscript_figure_1_crossnn_2026-11-27/05_extract_crossnn_promoter_betas.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_1_crossnn_2026-11-27/05_extract_crossnn_promoter_betas.py",
+    "bytes": 2362,
+    "sha256": "596b41f4b83ad06e3b8539a4536f25e7e92412e0c2831b93b0c4ddbaeb6d8169"
+  },
+  {
+    "source": "output/manuscript_figure_1_crossnn_2026-11-27/05_prepare_crossnn_promoter_rna.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_1_crossnn_2026-11-27/05_prepare_crossnn_promoter_rna.py",
+    "bytes": 8414,
+    "sha256": "310ab59d7d1998f1160cc746c4112df269d5e20eba3086d04dec366f73ee0a96"
+  },
+  {
+    "source": "output/manuscript_figure_1_crossnn_2026-11-27/06_render_figure1_promoter_rna.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_1_crossnn_2026-11-27/06_render_figure1_promoter_rna.py",
+    "bytes": 5570,
+    "sha256": "1da95b38b8ad4a8a7dbe124d7cf18775b2ae4c25100009de158a490913fc971d"
+  },
+  {
+    "source": "output/manuscript_figure_1_crossnn_2026-11-27/final_figure/extract_crossnn_island_betas.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_1_crossnn_2026-11-27/final_figure/extract_crossnn_island_betas.py",
+    "bytes": 3049,
+    "sha256": "6bd00d13299ca95ee9196207eeba79125aec52f226597ef1db57c22e888b5a75"
+  },
+  {
+    "source": "output/manuscript_figure_1_crossnn_2026-11-27/final_figure/prepare_crossnn_island_markers.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_1_crossnn_2026-11-27/final_figure/prepare_crossnn_island_markers.py",
+    "bytes": 4991,
+    "sha256": "7d428adbcb627bc38b7b1fdefe5620296210e8d3b7aff7e08149f739f10676cf"
+  },
+  {
+    "source": "output/manuscript_figure_1_crossnn_2026-11-27/final_figure/prepare_crossnn_train_test.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_1_crossnn_2026-11-27/final_figure/prepare_crossnn_train_test.py",
+    "bytes": 5380,
+    "sha256": "c448012d550ae92520e9a6763a01b39b970cd8d85c7348691b1cfd2d1b1a3fe8"
+  },
+  {
+    "source": "output/manuscript_figure_1_crossnn_2026-11-27/final_figure/prepare_oncoprint_prevalence.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_1_crossnn_2026-11-27/final_figure/prepare_oncoprint_prevalence.py",
+    "bytes": 7081,
+    "sha256": "efec7f5f19ff75e0f0e999d2d2ab597a3b057a8f3b6e9f60603707865cdb3355"
+  },
+  {
+    "source": "output/manuscript_figure_1_crossnn_2026-11-27/final_figure/prepare_tcga_oncoprint.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_1_crossnn_2026-11-27/final_figure/prepare_tcga_oncoprint.py",
+    "bytes": 14459,
+    "sha256": "2f64095060d4c004cd5c1d9ef032d8b1e4ff4c3dc0735f22906b6e772485077c"
+  },
+  {
+    "source": "output/manuscript_figure_1_crossnn_2026-11-27/final_figure/render_crossnn_panel_c.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_1_crossnn_2026-11-27/final_figure/render_crossnn_panel_c.py",
+    "bytes": 7066,
+    "sha256": "8a2443d96a0d6c036527020332be98eb1207c81bb5a723039096d21b75c36aa8"
+  },
+  {
+    "source": "output/manuscript_figure_1_crossnn_2026-11-27/final_figure/render_figure1.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_1_crossnn_2026-11-27/final_figure/render_figure1.py",
+    "bytes": 28125,
+    "sha256": "7b6b24ee0b580d94c2fb03f4c6934a02060669c25fc5e6c4fe8e40b09384d780"
+  },
+  {
+    "source": "output/manuscript_figure_1_crossnn_2026-11-27/README.md",
+    "packaged": "figures/manuscript/output/manuscript_figure_1_crossnn_2026-11-27/README.md",
+    "bytes": 7499,
+    "sha256": "36d61fea331629086ab2846a38903106063283763b8251c8c879c65744653554"
+  },
+  {
+    "source": "output/manuscript_figure_2_epithelial_da_2026-11-26/compose_figure2.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_2_epithelial_da_2026-11-26/compose_figure2.py",
+    "bytes": 5372,
+    "sha256": "07f61f4d9a341ca0a9b12dbb0e21c7174244d555373a6614500b9f58fbc1ea21"
+  },
+  {
+    "source": "output/manuscript_figure_2_epithelial_da_2026-11-26/differential_peaks.R",
+    "packaged": "figures/manuscript/output/manuscript_figure_2_epithelial_da_2026-11-26/differential_peaks.R",
+    "bytes": 5456,
+    "sha256": "e9ab9b2a099ae6f58cda11cad872f705be4d30175d82e6ff21ece6e8497b5eb4"
+  },
+  {
+    "source": "output/manuscript_figure_2_epithelial_da_2026-11-26/peak_data.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_2_epithelial_da_2026-11-26/peak_data.py",
+    "bytes": 15214,
+    "sha256": "c8a56fd51979c2e765393346c140306daac1242b4ee69f390d0319352ba020de"
+  },
+  {
+    "source": "output/manuscript_figure_2_epithelial_da_2026-11-26/render_panel_c.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_2_epithelial_da_2026-11-26/render_panel_c.py",
+    "bytes": 15664,
+    "sha256": "7443cf6a588a3597232c24428caaac7e982ecef84b0b2d040718d79e654abb83"
+  },
+  {
+    "source": "output/manuscript_figure_2_epithelial_da_2026-11-26/signal_profiles.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_2_epithelial_da_2026-11-26/signal_profiles.py",
+    "bytes": 6430,
+    "sha256": "6ad66e33b1de9600da330d1bdfb1c819dce38b87cbe92972c4a6e0da58adba88"
+  },
+  {
+    "source": "output/manuscript_figure_2_epithelial_da_2026-11-26/README.md",
+    "packaged": "figures/manuscript/output/manuscript_figure_2_epithelial_da_2026-11-26/README.md",
+    "bytes": 8066,
+    "sha256": "35580fd4b7dee6155267dcffc79372d59d7a783045a7737a327995ad870fd295"
+  },
+  {
+    "source": "output/manuscript_figure_2_fetal_cell_families_2026-11-26/family_data.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_2_fetal_cell_families_2026-11-26/family_data.py",
+    "bytes": 11448,
+    "sha256": "0478d5b31cab47b02e7833767aaac2b8cdb38e47e3f76c071aa632dfb232541d"
+  },
+  {
+    "source": "output/manuscript_figure_2_fetal_cell_families_2026-11-26/render_families.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_2_fetal_cell_families_2026-11-26/render_families.py",
+    "bytes": 10148,
+    "sha256": "d56cda3e1a98005992a41457af732290075f36c142d6aedc80d872d81d99fc4f"
+  },
+  {
+    "source": "output/manuscript_figure_2_fetal_cell_families_2026-11-26/single_page/render_figure2.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_2_fetal_cell_families_2026-11-26/single_page/render_figure2.py",
+    "bytes": 23568,
+    "sha256": "e7706760047eac477be67442fbae0804895e5e02f678a400edc966aeea2a95fa"
+  },
+  {
+    "source": "output/manuscript_figure_2_fetal_cell_families_2026-11-26/verify_families.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_2_fetal_cell_families_2026-11-26/verify_families.py",
+    "bytes": 5615,
+    "sha256": "6b30fd961d9045b7c6ace8566bd56237dbf80d17ac36293c3ea0f0877ca6a6e1"
+  },
+  {
+    "source": "output/manuscript_figure_2_fetal_cell_families_2026-11-26/README.md",
+    "packaged": "figures/manuscript/output/manuscript_figure_2_fetal_cell_families_2026-11-26/README.md",
+    "bytes": 4270,
+    "sha256": "920cd31a7ba936d4af62222462183e05f3f651e00af7af5c3a34ba2c64062aaa"
+  },
+  {
+    "source": "output/manuscript_figure_2_fetal_promoter_profiles_2026-11-26/prepare_promoters.R",
+    "packaged": "figures/manuscript/output/manuscript_figure_2_fetal_promoter_profiles_2026-11-26/prepare_promoters.R",
+    "bytes": 2285,
+    "sha256": "205d084378bc832c21785da7b27140b1d686f458098d1126e04d181ca3c9a12f"
+  },
+  {
+    "source": "output/manuscript_figure_2_fetal_promoter_profiles_2026-11-26/profile_data.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_2_fetal_promoter_profiles_2026-11-26/profile_data.py",
+    "bytes": 19747,
+    "sha256": "18939607ef902cd5a44962a3b50b21b50d4ac2eb1317f9fcbd89aeeb9f65f66d"
+  },
+  {
+    "source": "output/manuscript_figure_2_fetal_promoter_profiles_2026-11-26/render_profiles.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_2_fetal_promoter_profiles_2026-11-26/render_profiles.py",
+    "bytes": 7115,
+    "sha256": "6d3f08197758bf9315bd12e607fad854d4f40941a8db98ba853baa91da2211af"
+  },
+  {
+    "source": "output/manuscript_figure_2_fetal_promoter_profiles_2026-11-26/verify_profiles.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_2_fetal_promoter_profiles_2026-11-26/verify_profiles.py",
+    "bytes": 6855,
+    "sha256": "816a7f371ba7b35a7f048168f8554f720a4b038c80163ff625454f229bde9986"
+  },
+  {
+    "source": "output/manuscript_figure_2_fetal_promoter_profiles_2026-11-26/README.md",
+    "packaged": "figures/manuscript/output/manuscript_figure_2_fetal_promoter_profiles_2026-11-26/README.md",
+    "bytes": 4780,
+    "sha256": "6b5d0a20a124ccfbe2293729c34d286b9787c8a1d33068381bcaa561bc739d7c"
+  },
+  {
+    "source": "output/manuscript_figure_3_benchmark_2026-11-27/benchmark_bigwig.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_3_benchmark_2026-11-27/benchmark_bigwig.py",
+    "bytes": 5573,
+    "sha256": "10fe24f7fdb648fc8490e65b3aa0157e8a72b379ccb85f74b98dcce4061ba87f"
+  },
+  {
+    "source": "output/manuscript_figure_3_benchmark_2026-11-27/benchmark_genescore.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_3_benchmark_2026-11-27/benchmark_genescore.py",
+    "bytes": 9544,
+    "sha256": "05f2bb6a132e007d0787432207342849bae919d330fd8e9c7ac2f861bb4bca8e"
+  },
+  {
+    "source": "output/manuscript_figure_3_benchmark_2026-11-27/guide_benchmark_data.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_3_benchmark_2026-11-27/guide_benchmark_data.py",
+    "bytes": 9363,
+    "sha256": "ec524c8c4f1f28539c9587f1c8a117eaa77bba51f7af31850f39101a5574e858"
+  },
+  {
+    "source": "output/manuscript_figure_3_benchmark_2026-11-27/ready_real_split.R",
+    "packaged": "figures/manuscript/output/manuscript_figure_3_benchmark_2026-11-27/ready_real_split.R",
+    "bytes": 621,
+    "sha256": "e6bdc4e00b0bbe1bea0ca1f53d1365a78cc395492996a3513fffd69d4a3ffa39"
+  },
+  {
+    "source": "output/manuscript_figure_3_benchmark_2026-11-27/render_benchmark_figures.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_3_benchmark_2026-11-27/render_benchmark_figures.py",
+    "bytes": 13589,
+    "sha256": "b33d95978c8c4c6afaf7a7e3629254ab2d6223b65b816324453ac1a23b9b72a2"
+  },
+  {
+    "source": "output/manuscript_figure_3_benchmark_2026-11-27/render_guide_selection.py",
+    "packaged": "figures/manuscript/output/manuscript_figure_3_benchmark_2026-11-27/render_guide_selection.py",
+    "bytes": 32694,
+    "sha256": "bbc85557d7abdd130feab30cdbab48e3ee8aeaba3d34dfa780eff5d150f8df44"
+  },
+  {
+    "source": "output/manuscript_figure_3_benchmark_2026-11-27/README.md",
+    "packaged": "figures/manuscript/output/manuscript_figure_3_benchmark_2026-11-27/README.md",
+    "bytes": 5782,
+    "sha256": "8f63095bd93981eba543eb98dca307b49d9fc84a9c373b87b0e2990c44abf5d2"
+  },
+  {
+    "source": "output/manuscript_figure_3_benchmark_2026-11-27/synthetic_config.json",
+    "packaged": "figures/manuscript/output/manuscript_figure_3_benchmark_2026-11-27/synthetic_config.json",
+    "bytes": 1091,
+    "sha256": "ecbdf59f80ee9978d4f2e533cde3a42115215896b7adec12421aa38bf60e8293"
+  },
+  {
+    "source": "output/manuscript_graphical_abstract/render_concept.py",
+    "packaged": "figures/manuscript/output/manuscript_graphical_abstract/render_concept.py",
+    "bytes": 10431,
+    "sha256": "8b8bdc9a97530017973d5ae42757ad9dca101e131d8905f25307ec1910d4a7fc"
+  },
+  {
+    "source": "output/manuscript_supplementary/arial_pdf.py",
+    "packaged": "figures/manuscript/output/manuscript_supplementary/arial_pdf.py",
+    "bytes": 7278,
+    "sha256": "c1dc522ec7811ffb772932932726890df1e026ed2ff5ab72c96a51a07caf7553"
+  },
+  {
+    "source": "output/manuscript_supplementary/assemble_supplement.py",
+    "packaged": "figures/manuscript/output/manuscript_supplementary/assemble_supplement.py",
+    "bytes": 3435,
+    "sha256": "3144a94db53ac0bf010d0befa1e667e641cdbfead7ab2a6f5967918ef571fabb"
+  },
+  {
+    "source": "output/manuscript_supplementary/export_arial_bundle.py",
+    "packaged": "figures/manuscript/output/manuscript_supplementary/export_arial_bundle.py",
+    "bytes": 15664,
+    "sha256": "5e21fe73c789dd126267b2c6512303036357e0566e4824d81e0baf1faf8bc99a"
+  },
+  {
+    "source": "output/manuscript_supplementary/figures/render_s1_capper.py",
+    "packaged": "figures/manuscript/output/manuscript_supplementary/figures/render_s1_capper.py",
+    "bytes": 11768,
+    "sha256": "2f875edbf1aa91d45a3a8d8d94e8d49b0f56bf825778ad937a24fd5435f4b7c3"
+  },
+  {
+    "source": "output/manuscript_supplementary/figures/render_s2.py",
+    "packaged": "figures/manuscript/output/manuscript_supplementary/figures/render_s2.py",
+    "bytes": 8004,
+    "sha256": "9a80c89644eb8cb4cea1e8da2587d03fdb1de4d024001d0df92683654b246df8"
+  },
+  {
+    "source": "output/manuscript_supplementary/figures/render_s3.py",
+    "packaged": "figures/manuscript/output/manuscript_supplementary/figures/render_s3.py",
+    "bytes": 4895,
+    "sha256": "52fb8b2ff3e47f71d482486ca52b112b9e2c7be7df067dcad3ab1ab793667d89"
+  },
+  {
+    "source": "output/manuscript_supplementary/main/annotate_figure1a.py",
+    "packaged": "figures/manuscript/output/manuscript_supplementary/main/annotate_figure1a.py",
+    "bytes": 5377,
+    "sha256": "81b0791dfb3ec4ca992517c345231adc60af693c05ac779b6a1243ef7af3e160"
+  },
+  {
+    "source": "output/manuscript_supplementary/main/annotate_loaded_png.py",
+    "packaged": "figures/manuscript/output/manuscript_supplementary/main/annotate_loaded_png.py",
+    "bytes": 2777,
+    "sha256": "05613c24dcae993128ec13b8bb922b2df4db4eff16191de6782b92b07524d171"
+  },
+  {
+    "source": "output/manuscript_supplementary/main/mark_figure1a_driver_genes.py",
+    "packaged": "figures/manuscript/output/manuscript_supplementary/main/mark_figure1a_driver_genes.py",
+    "bytes": 6518,
+    "sha256": "a6f915d06e8cf8fde45fa4907adf160fc92a9106a33732e183d6fc5234d772c6"
+  },
+  {
+    "source": "output/manuscript_supplementary/main/measure_loaded_png.py",
+    "packaged": "figures/manuscript/output/manuscript_supplementary/main/measure_loaded_png.py",
+    "bytes": 9815,
+    "sha256": "6ffd2da4b0d2e373e24d6f5394bb4a09943b765a4a855a36d3813f6a6098dbff"
+  },
+  {
+    "source": "output/manuscript_supplementary/main/render_figure1_compact.py",
+    "packaged": "figures/manuscript/output/manuscript_supplementary/main/render_figure1_compact.py",
+    "bytes": 14704,
+    "sha256": "10f2b08a0dac8893e6ce7bed82d62d4b219aa0f350863965101dfa26b442ed82"
+  },
+  {
+    "source": "output/manuscript_supplementary/main/render_figure1a_tcga.py",
+    "packaged": "figures/manuscript/output/manuscript_supplementary/main/render_figure1a_tcga.py",
+    "bytes": 1951,
+    "sha256": "08a6fcd58626a1f460f12c5e1a5444760053585a43a7d852bb5510ed15308d2c"
+  },
+  {
+    "source": "output/manuscript_supplementary/main/render_figure2_compact.py",
+    "packaged": "figures/manuscript/output/manuscript_supplementary/main/render_figure2_compact.py",
+    "bytes": 11516,
+    "sha256": "279417c9b345e183163035e6b5e35e050cd9217172d20586872cbda062dc8c2d"
+  },
+  {
+    "source": "output/manuscript_supplementary/main/replace_figure1a.py",
+    "packaged": "figures/manuscript/output/manuscript_supplementary/main/replace_figure1a.py",
+    "bytes": 3831,
+    "sha256": "86a3e56bd60f4cd3d7b8f511afd3ef0549f9b4df3b28d455ff1373f44d318970"
+  },
+  {
+    "source": "output/manuscript_supplementary/main/revise_figure1b.py",
+    "packaged": "figures/manuscript/output/manuscript_supplementary/main/revise_figure1b.py",
+    "bytes": 5217,
+    "sha256": "86745de5d453526a3494891a5e24336b8147fac7ef0a0f8340397308691c561d"
+  },
+  {
+    "source": "output/manuscript_supplementary/main/revise_figure2_labels.py",
+    "packaged": "figures/manuscript/output/manuscript_supplementary/main/revise_figure2_labels.py",
+    "bytes": 5697,
+    "sha256": "ff52a42e9f6cc87ed51e1f3a5ffbf3ae82e3e81891949ed252341122493a7740"
+  },
+  {
+    "source": "output/manuscript_supplementary/render_tables.py",
+    "packaged": "figures/manuscript/output/manuscript_supplementary/render_tables.py",
+    "bytes": 3431,
+    "sha256": "b34388a2c065c0fff9a74ecf889222d51c75514f31363383c3b5893ddf5a1b13"
+  },
+  {
+    "source": "docs/book_gallery_en/synthetic_benchmark/benchmark_runs.csv",
+    "packaged": "figures/manuscript/docs/book_gallery_en/synthetic_benchmark/benchmark_runs.csv",
+    "bytes": 87222,
+    "sha256": "1ae7ebc895823ae3082c5188733a29ae2e28c2b3208bf99117922268b97e6a1f"
+  },
+  {
+    "source": "docs/book_gallery_en/benchmark/real_data_ordering.csv",
+    "packaged": "figures/manuscript/docs/book_gallery_en/benchmark/real_data_ordering.csv",
+    "bytes": 1661,
+    "sha256": "4eab142816468b8785fed776784f2871de7768c5d6051fcf20cca2f62ed1b417"
+  },
+  {
+    "source": "validation/raster_exports_loaded_2026-11-30/benchmark_runs.csv",
+    "packaged": "figures/manuscript/validation/raster_exports_loaded_2026-11-30/benchmark_runs.csv",
+    "bytes": 3028,
+    "sha256": "558ccf3b090203276eac574f36e614d49296bf38c5553cb33e67fabe89544d9d"
+  },
+  {
+    "source": "validation/raster_exports_loaded_2026-11-30/manifest.json",
+    "packaged": "figures/manuscript/validation/raster_exports_loaded_2026-11-30/manifest.json",
+    "bytes": 18921,
+    "sha256": "8e861e54a96637e26812f7387d1e2f7b5aad0f43af48e5cdaedb98eaa4e6a0ce"
+  },
+  {
+    "source": "validation/fetal_rna_loaded_png_2026-11-30/official_rep1.csv",
+    "packaged": "figures/manuscript/validation/fetal_rna_loaded_png_2026-11-30/official_rep1.csv",
+    "bytes": 13203,
+    "sha256": "2f9e25cb154445450c0a7501075ceb0cda00ae59de8854152befc181e52d056a"
+  },
+  {
+    "source": "validation/fetal_rna_loaded_png_2026-11-30/results/manifest.json",
+    "packaged": "figures/manuscript/validation/fetal_rna_loaded_png_2026-11-30/results/manifest.json",
+    "bytes": 1413,
+    "sha256": "b7cd9fc77b5c74258902b03fbb0e64d75275101d9f27f7f9a9a73f4a339a610f"
+  },
+  {
+    "source": "validation/fetal_rna_loaded_png_2026-11-30/verification_rep1.json",
+    "packaged": "figures/manuscript/validation/fetal_rna_loaded_png_2026-11-30/verification_rep1.json",
+    "bytes": 812,
+    "sha256": "1b34f419bb69eaf439ddaf972fc1ea6e8a6a72246129bccf5b15f1cbceaa93a1"
+  },
+  {
+    "source": "output/vector_export_10000/native_streaming/results.json",
+    "packaged": "figures/manuscript/output/vector_export_10000/native_streaming/results.json",
+    "bytes": 5567,
+    "sha256": "13d5a1573f35743c263e0f74d240f5118f644dfa62286a209d994d821e23c522"
+  },
+  {
+    "source": "output/vector_export_10000/native_svg_streaming/results.json",
+    "packaged": "figures/manuscript/output/vector_export_10000/native_svg_streaming/results.json",
+    "bytes": 4065,
+    "sha256": "8a0b514e5905809240d2794dae0d84bda83654c6dc723f946aec4611e354d85e"
+  },
+  {
+    "source": "output/vector_export_10000/results.json",
+    "packaged": "figures/manuscript/output/vector_export_10000/results.json",
+    "bytes": 38274,
+    "sha256": "b3eddf9051fef22b561c39e297c3e8b26a7e99e2635f07b81b643bbab57c71c0"
+  },
+  {
+    "source": "output/manuscript_figure_3_benchmark_2026-11-27/final_figure/source_sha256.json",
+    "packaged": "figures/manuscript/output/manuscript_figure_3_benchmark_2026-11-27/final_figure/source_sha256.json",
+    "bytes": 1971,
+    "sha256": "b3b9f2dfdcc5b738e8106a7d482104eb814df3fc44e3742a290665752e8d2c8f"
+  },
+  {
+    "source": "output/manuscript_figure_3_benchmark_2026-11-27/guide_selection/source_sha256.json",
+    "packaged": "figures/manuscript/output/manuscript_figure_3_benchmark_2026-11-27/guide_selection/source_sha256.json",
+    "bytes": 1971,
+    "sha256": "b3b9f2dfdcc5b738e8106a7d482104eb814df3fc44e3742a290665752e8d2c8f"
+  },
+  {
+    "source": "output/manuscript_figure_3_benchmark_2026-11-27/guide_selection/table_data.json",
+    "packaged": "figures/manuscript/output/manuscript_figure_3_benchmark_2026-11-27/guide_selection/table_data.json",
+    "bytes": 27350,
+    "sha256": "c5c6766e5a8bff0cbba01b1bc3515a0c0395bbb5c6dfb93ea7bc99e2b3dd3808"
+  },
+  {
+    "source": "docs/book_gallery_en/code/bulk_geo_fpkm.R",
+    "packaged": "figures/user_guide/code/bulk_geo_fpkm.R",
+    "bytes": 29312,
+    "sha256": "4d73e6d7cf85cdc5d91acb200f1cba09f64145b734de9cf3736cad599d752f40"
+  },
+  {
+    "source": "docs/book_gallery_en/code/seurat_pbmc3k.R",
+    "packaged": "figures/user_guide/code/seurat_pbmc3k.R",
+    "bytes": 31798,
+    "sha256": "0cc257ddb00fc315fe6a106bc814b8dcf94b7049df90f824bd666100521471cf"
+  },
+  {
+    "source": "docs/book_gallery_en/assets/02_ts_automatic_ordering__four_cases.png",
+    "packaged": "figures/user_guide/previews/02_ts_automatic_ordering__four_cases.png",
+    "bytes": 3280383,
+    "sha256": "8edc374411dc52eadfc7c5ec77ee742a27491bcd98d410607adf26637645c02f"
+  },
+  {
+    "source": "docs/book_gallery_en/assets/02_ts_continuous_palettes__overview.png",
+    "packaged": "figures/user_guide/previews/02_ts_continuous_palettes__overview.png",
+    "bytes": 4227456,
+    "sha256": "80276d4af77a14df3974d5a1c7795467c02c76609d47ca8ffee5a9f31d7a0dd3"
+  },
+  {
+    "source": "docs/book_gallery_en/assets/02_ts_within_block_order__records.json",
+    "packaged": "figures/user_guide/previews/02_ts_within_block_order__records.json",
+    "bytes": 16460,
+    "sha256": "d142ff71222fcbee20a6e5f67aa6a795c1461f44aa10cf99cc67617661e95061"
+  },
+  {
+    "source": "docs/book_gallery_en/assets/02_ts_within_block_order_comparison.png",
+    "packaged": "figures/user_guide/previews/02_ts_within_block_order_comparison.png",
+    "bytes": 28260,
+    "sha256": "59852043b1d445ec12ea738a11b3ed2bd80c6318723004f9d9d26fa5f89dca8f"
+  },
+  {
+    "source": "output/manuscript_benchmark_3runs_2026-12-03/render_results.py",
+    "packaged": "figures/manuscript/output/manuscript_benchmark_3runs_2026-12-03/render_results.py",
+    "bytes": 34089,
+    "sha256": "69bb555605c9aafec7b4f464084eb66f75ad3479be27f7ac0b983b3875cd9674"
+  },
+  {
+    "source": "output/manuscript_benchmark_3runs_2026-12-03/verify_final_data.py",
+    "packaged": "figures/manuscript/output/manuscript_benchmark_3runs_2026-12-03/verify_final_data.py",
+    "bytes": 20436,
+    "sha256": "daa36f5a30d8442e2d4edfc26da244c1ca04c3af96e926a2a32ec1aec6fc181a"
+  },
+  {
+    "source": "output/manuscript_benchmark_3runs_2026-12-03/workbook_adapter.mjs",
+    "packaged": "figures/manuscript/output/manuscript_benchmark_3runs_2026-12-03/workbook_adapter.mjs",
+    "bytes": 2269,
+    "sha256": "dde937416168fe967de9f50c0d412664d090a8fbaf8ab7ce3761510ad376c2c3"
+  },
+  {
+    "source": "output/manuscript_benchmark_3runs_2026-12-03/data/all_runs.json",
+    "packaged": "figures/manuscript/output/manuscript_benchmark_3runs_2026-12-03/data/all_runs.json",
+    "bytes": 72461,
+    "sha256": "93c4a04bed69587a3e076fb7dfa5bfcbc7570831fc7b3670111198af309afe38"
+  },
+  {
+    "source": "output/manuscript_benchmark_3runs_2026-12-03/BENCHMARK_METHODS_3RUNS.md",
+    "packaged": "figures/manuscript/output/manuscript_benchmark_3runs_2026-12-03/BENCHMARK_METHODS_3RUNS.md",
+    "bytes": 13853,
+    "sha256": "e40340ed01ec162569205a3fb4f07fb94672a13bb9f52afc0b8ab42d82cf4f7d"
+  },
+  {
+    "source": "output/manuscript_benchmark_3runs_2026-12-03/final/summary.json",
+    "packaged": "figures/manuscript/output/manuscript_benchmark_3runs_2026-12-03/final/summary.json",
+    "bytes": 36124,
+    "sha256": "78e08242c99043e91355cc310596f4027e453055888e6413406e3138c3f7edeb"
+  },
+  {
+    "source": "validation/synthetic_rerun_2026-11-25/benchmark_runs.csv",
+    "packaged": "figures/manuscript/validation/synthetic_rerun_2026-11-25/benchmark_runs.csv",
+    "bytes": 35770,
+    "sha256": "03830e7b4a4941255aecf20daf17d32291aed3a9568ff631eae14c64b1e489fe"
+  },
+  {
+    "source": "examples/book_gallery/refresh_benchmark_medians.py",
+    "packaged": "figures/manuscript/examples/book_gallery/refresh_benchmark_medians.py",
+    "bytes": 15115,
+    "sha256": "c98c6d8aef4c871e9b114cf26f3e9d7d87a67c57dd4fd32939ac4446f7b8a852"
+  },
+  {
+    "source": "examples/book_gallery/benchmark_medians_methods.md",
+    "packaged": "figures/manuscript/examples/book_gallery/benchmark_medians_methods.md",
+    "bytes": 3707,
+    "sha256": "349957ce76e8b225014d16090188f3c03eab6dc35277cf305bb2efef7db572d8"
+  },
+  {
+    "source": "docs/book_gallery_en/synthetic_benchmark/benchmark_config.json",
+    "packaged": "figures/manuscript/docs/book_gallery_en/synthetic_benchmark/benchmark_config.json",
+    "bytes": 1093,
+    "sha256": "5384a34594679c83fdcb9b6929aaf9600b869e4c32158f846a0476217ea32a87"
+  },
+  {
+    "source": "docs/book_gallery_en/synthetic_benchmark/benchmark_summary.csv",
+    "packaged": "figures/manuscript/docs/book_gallery_en/synthetic_benchmark/benchmark_summary.csv",
+    "bytes": 10771,
+    "sha256": "005cc4b156dd4eeeb569a17de4b6c2aa64f5a6b591cb82e2aba3b1df61c3027a"
+  },
+  {
+    "source": "docs/book_gallery_en/synthetic_benchmark/benchmark_speedups.csv",
+    "packaged": "figures/manuscript/docs/book_gallery_en/synthetic_benchmark/benchmark_speedups.csv",
+    "bytes": 2602,
+    "sha256": "85df211f39807624f3fb2e24734d7d450bca4ab81fdbdeeed1c20b7e31338943"
+  },
+  {
+    "source": "docs/book_gallery_en/synthetic_benchmark/report.json",
+    "packaged": "figures/manuscript/docs/book_gallery_en/synthetic_benchmark/report.json",
+    "bytes": 51953,
+    "sha256": "cb5449fbf537e1569610f54815acf970b3e254f235170e8a494a38c6532c790f"
+  },
+  {
+    "source": "docs/book_gallery_en/synthetic_benchmark/raster_exports/export_summary.csv",
+    "packaged": "figures/manuscript/docs/book_gallery_en/synthetic_benchmark/raster_exports/export_summary.csv",
+    "bytes": 1234,
+    "sha256": "df8872bfb65144eb11e950e7b6cdb4b3415314c3aee0414c674a2a175ab2f448"
+  },
+  {
+    "source": "docs/book_gallery_en/fetal_rna_benchmark/summary.csv",
+    "packaged": "figures/manuscript/docs/book_gallery_en/fetal_rna_benchmark/summary.csv",
+    "bytes": 1183,
+    "sha256": "f2e8f84242495efc0c6a14f217c43fbe852ed4f9565541e3761b8df1e6441864"
+  }
+]

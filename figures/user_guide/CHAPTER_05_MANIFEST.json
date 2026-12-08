@@ -1,0 +1,244 @@
+[
+  {
+    "id": "05_ts_first_keys",
+    "title": "Build a key from the same mapping as the cells",
+    "figures": [
+      "05_ts_first_keys__numeric_and_categorical"
+    ],
+    "code": "code/05_ts_first_keys.py",
+    "synthetic": true
+  },
+  {
+    "id": "05_ts_breaks",
+    "title": "Distinguish colour anchors from printed ticks",
+    "figures": [
+      "05_ts_breaks__tick_choices"
+    ],
+    "code": "code/05_ts_breaks.py",
+    "synthetic": true
+  },
+  {
+    "id": "05_ts_dimensions",
+    "title": "Size the scale body independently of its text",
+    "figures": [
+      "05_ts_dimensions__horizontal_body",
+      "05_ts_dimensions__vertical_bodies"
+    ],
+    "code": "code/05_ts_dimensions.py",
+    "synthetic": true
+  },
+  {
+    "id": "05_ts_text",
+    "title": "Style complete labels and use meaningful Unicode",
+    "figures": [
+      "05_ts_text__emphasise_baseline",
+      "05_ts_text__rotated_title"
+    ],
+    "code": "code/05_ts_text.py",
+    "synthetic": true
+  },
+  {
+    "id": "05_ts_crowding",
+    "title": "Keep crowded labels at their true numeric coordinates",
+    "figures": [
+      "05_ts_crowding__horizontal_lanes",
+      "05_ts_crowding__vertical_lanes"
+    ],
+    "code": "code/05_ts_crowding.py",
+    "synthetic": true
+  },
+  {
+    "id": "05_ts_reverse",
+    "title": "Reverse a scale without reversing the data",
+    "figures": [
+      "05_ts_reverse__horizontal_reverse",
+      "05_ts_reverse__vertical_reverse"
+    ],
+    "code": "code/05_ts_reverse.py",
+    "synthetic": true
+  },
+  {
+    "id": "05_ts_distance",
+    "title": "Allocate visual space to unequal numeric intervals",
+    "figures": [
+      "05_ts_distance__interval_budgets"
+    ],
+    "code": "code/05_ts_distance.py",
+    "synthetic": true
+  },
+  {
+    "id": "05_ts_transition",
+    "title": "Show an abrupt colour transition explicitly",
+    "figures": [
+      "05_ts_transition__threshold_numeric",
+      "05_ts_transition__threshold_piecewise"
+    ],
+    "code": "code/05_ts_transition.py",
+    "synthetic": true
+  },
+  {
+    "id": "05_ts_tick_style",
+    "title": "Set tick bands and numeric precision explicitly",
+    "figures": [
+      "05_ts_tick_style__point_width",
+      "05_ts_tick_style__relative_ticks"
+    ],
+    "code": "code/05_ts_tick_style.py",
+    "synthetic": true
+  },
+  {
+    "id": "05_ts_categories",
+    "title": "Set category order and include a missing-value key",
+    "figures": [
+      "05_ts_categories__ordered_categories"
+    ],
+    "code": "code/05_ts_categories.py",
+    "synthetic": true
+  },
+  {
+    "id": "05_ts_sampled",
+    "title": "Sample discrete keys from a continuous mapping",
+    "figures": [
+      "05_ts_sampled__gradient_and_samples"
+    ],
+    "code": "code/05_ts_sampled.py",
+    "synthetic": true
+  },
+  {
+    "id": "05_ts_grids",
+    "title": "Choose how categories fill rows and columns",
+    "figures": [
+      "05_ts_grids__column_major",
+      "05_ts_grids__one_row",
+      "05_ts_grids__row_major"
+    ],
+    "code": "code/05_ts_grids.py",
+    "synthetic": true
+  },
+  {
+    "id": "05_ts_multiline",
+    "title": "Reserve room for multiline category descriptions",
+    "figures": [
+      "05_ts_multiline__multiline_labels"
+    ],
+    "code": "code/05_ts_multiline.py",
+    "synthetic": true
+  },
+  {
+    "id": "05_ts_symbols",
+    "title": "Use point, line and schematic distribution keys",
+    "figures": [
+      "05_ts_symbols__three_key_types"
+    ],
+    "code": "code/05_ts_symbols.py",
+    "synthetic": true
+  },
+  {
+    "id": "05_ts_callbacks",
+    "title": "Draw custom keys in their allotted boxes",
+    "figures": [
+      "05_ts_callbacks__custom_processing_keys"
+    ],
+    "code": "code/05_ts_callbacks.py",
+    "synthetic": true
+  },
+  {
+    "id": "05_ts_packing",
+    "title": "Wrap a set of keys to a physical budget",
+    "figures": [
+      "05_ts_packing__wrapped_columns",
+      "05_ts_packing__wrapped_rows"
+    ],
+    "code": "code/05_ts_packing.py",
+    "synthetic": true
+  },
+  {
+    "id": "05_ts_measure",
+    "title": "Measure the key, its body and the exported pack",
+    "figures": [
+      "05_ts_measure__measured_pack"
+    ],
+    "code": "code/05_ts_measure.py",
+    "synthetic": true
+  },
+  {
+    "id": "05_ts_automatic",
+    "title": "Configure numeric and categorical annotation keys",
+    "figures": [
+      "05_ts_automatic__automatic_keys"
+    ],
+    "code": "code/05_ts_automatic.py",
+    "synthetic": true
+  },
+  {
+    "id": "05_ts_visibility",
+    "title": "Hide explanations independently of the plotted tracks",
+    "figures": [
+      "05_ts_visibility__matrix_and_state",
+      "05_ts_visibility__state_only"
+    ],
+    "code": "code/05_ts_visibility.py",
+    "synthetic": true
+  },
+  {
+    "id": "05_ts_automatic_samples",
+    "title": "Change only an automatic legend to swatches",
+    "figures": [
+      "05_ts_automatic_samples__continuous_key",
+      "05_ts_automatic_samples__discrete_key"
+    ],
+    "code": "code/05_ts_automatic_samples.py",
+    "synthetic": true
+  },
+  {
+    "id": "05_ts_sides",
+    "title": "Place numeric and annotation keys on independent sides",
+    "figures": [
+      "05_ts_sides__bottom",
+      "05_ts_sides__left",
+      "05_ts_sides__right",
+      "05_ts_sides__top"
+    ],
+    "code": "code/05_ts_sides.py",
+    "synthetic": true
+  },
+  {
+    "id": "05_ts_manual",
+    "title": "Attach explicit keys for complex annotation marks",
+    "figures": [
+      "05_ts_manual__explicit_track_keys"
+    ],
+    "code": "code/05_ts_manual.py",
+    "synthetic": true
+  },
+  {
+    "id": "05_ts_merge",
+    "title": "Group explanations while retaining their mark types",
+    "figures": [
+      "05_ts_merge__merged",
+      "05_ts_merge__separate"
+    ],
+    "code": "code/05_ts_merge.py",
+    "synthetic": true
+  },
+  {
+    "id": "05_ts_composition",
+    "title": "Share identical keys across aligned panels",
+    "figures": [
+      "05_ts_composition__distinct_domains",
+      "05_ts_composition__shared_mapping"
+    ],
+    "code": "code/05_ts_composition.py",
+    "synthetic": true
+  },
+  {
+    "id": "05_ts_extract",
+    "title": "Export automatic explanations as independent native figures",
+    "figures": [
+      "05_ts_extract__matrix_keys",
+      "05_ts_extract__track_keys"
+    ],
+    "code": "code/05_ts_extract.py",
+    "synthetic": true
+  }
+]

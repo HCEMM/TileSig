@@ -1,0 +1,19 @@
+{
+  "Set A": [
+    "Gene01",
+    "Gene02",
+    "Gene03",
+    "Gene04"
+  ],
+  "Set B": [
+    "Gene03",
+    "Gene04",
+    "Gene05"
+  ],
+  "Set C": [
+    "Gene01",
+    "Gene04",
+    "Gene06",
+    "Gene07"
+  ]
+}

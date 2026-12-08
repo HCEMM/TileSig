@@ -1,0 +1,1462 @@
+[
+  {
+    "title": "Main table",
+    "subtitle": "Representative benchmarks from the TileSig User Guide",
+    "headers": [
+      "Workload",
+      "Measure",
+      "TileSig",
+      "PyComplexHeatmap",
+      "R ComplexHeatmap"
+    ],
+    "rows": [
+      [
+        "Synthetic PNG",
+        "10,000 × 10,000 · full input · one run per package",
+        null,
+        null,
+        null
+      ],
+      [
+        "PNG · full matrix",
+        "Loaded to PNG (s)",
+        "1.036",
+        "20.385",
+        "87.707"
+      ],
+      [
+        "",
+        "Peak RAM (GiB)",
+        "0.69",
+        "10.22",
+        "14.98"
+      ],
+      [
+        "",
+        "File size (MiB)",
+        "9.57",
+        "11.28",
+        "9.96"
+      ],
+      [
+        "PDF and SVG export",
+        "10,000 × 10,000 · loaded matrix",
+        null,
+        null,
+        null
+      ],
+      [
+        "PDF · BlockMean",
+        "Loaded to file (s)",
+        "1.61",
+        "1.77",
+        "5.50"
+      ],
+      [
+        "",
+        "Peak RAM (GiB)",
+        "1.53",
+        "1.45",
+        "2.10"
+      ],
+      [
+        "",
+        "File size (MiB)",
+        "5.33",
+        "3.51",
+        "6.45"
+      ],
+      [
+        "SVG · BlockMean",
+        "Loaded to file (s)",
+        "0.81",
+        "2.86",
+        "6.19"
+      ],
+      [
+        "",
+        "Peak RAM (GiB)",
+        "1.53",
+        "1.45",
+        "2.10"
+      ],
+      [
+        "",
+        "File size (MiB)",
+        "18.77",
+        "10.17",
+        "10.41"
+      ],
+      [
+        "PDF · full vector",
+        "Loaded to file (s)",
+        "50.95",
+        "Stopped†",
+        "133.70"
+      ],
+      [
+        "SVG · full vector",
+        "Loaded to file (s)",
+        "5.98",
+        "Stopped†",
+        "Stopped†"
+      ],
+      [
+        "Fetal lung RNA",
+        "10,000 × 71,752 · individual cells",
+        null,
+        null,
+        null
+      ],
+      [
+        "PNG · Ward order",
+        "Loaded to PNG (s)",
+        "6.25",
+        "342.16",
+        "579.73"
+      ],
+      [
+        "",
+        "Ward and reorder (s)",
+        "0.42",
+        "0.41",
+        "2.24"
+      ],
+      [
+        "",
+        "Peak RAM (GiB)",
+        "13.74",
+        "45.45",
+        "15.79"
+      ],
+      [
+        "",
+        "Completed / planned",
+        "1/1",
+        "1/1",
+        "1/1"
+      ]
+    ],
+    "widths": [
+      248,
+      260,
+      100,
+      153,
+      153
+    ],
+    "digits": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "groups": [
+      0,
+      4,
+      13
+    ]
+  },
+  {
+    "title": "Synthetic PNG",
+    "subtitle": "Six square float32 normal matrices. One seed and one run per size and package.",
+    "headers": [
+      "Matrix",
+      "Package",
+      "Seed",
+      "Loaded to PNG (s)",
+      "Peak RSS (GiB)",
+      "PNG size (MiB)",
+      "Completed",
+      "Planned"
+    ],
+    "rows": [
+      [
+        "10 × 10",
+        "TileSig",
+        1001,
+        0.261515446999965,
+        0.303119659423828,
+        0.067972183227539,
+        1,
+        1
+      ],
+      [
+        "10 × 10",
+        "PyComplexHeatmap",
+        1001,
+        0.104697262999707,
+        0.196311950683594,
+        0.025506019592285,
+        1,
+        1
+      ],
+      [
+        "10 × 10",
+        "R ComplexHeatmap",
+        1001,
+        1.221,
+        0.510219573974609,
+        0.025180816650391,
+        1,
+        1
+      ],
+      [
+        "100 × 100",
+        "TileSig",
+        1001,
+        0.311005241000203,
+        0.303363800048828,
+        0.126200675964355,
+        1,
+        1
+      ],
+      [
+        "100 × 100",
+        "PyComplexHeatmap",
+        1001,
+        0.154665513000054,
+        0.197200775146484,
+        0.082626342773438,
+        1,
+        1
+      ],
+      [
+        "100 × 100",
+        "R ComplexHeatmap",
+        1001,
+        1.1,
+        0.5103759765625,
+        0.076125144958496,
+        1,
+        1
+      ],
+      [
+        "1,000 × 1,000",
+        "TileSig",
+        1001,
+        0.344666154999686,
+        0.307205200195312,
+        3.183271408081055,
+        1,
+        1
+      ],
+      [
+        "1,000 × 1,000",
+        "PyComplexHeatmap",
+        1001,
+        0.688829731000169,
+        0.281528472900391,
+        3.198185920715332,
+        1,
+        1
+      ],
+      [
+        "1,000 × 1,000",
+        "R ComplexHeatmap",
+        1001,
+        2.915,
+        0.557273864746094,
+        3.107085227966309,
+        1,
+        1
+      ],
+      [
+        "2,500 × 2,500",
+        "TileSig",
+        1001,
+        0.639092367000103,
+        0.334915161132812,
+        9.844030380249023,
+        1,
+        1
+      ],
+      [
+        "2,500 × 2,500",
+        "PyComplexHeatmap",
+        1001,
+        2.46715807999999,
+        0.800144195556641,
+        11.676164627075195,
+        1,
+        1
+      ],
+      [
+        "2,500 × 2,500",
+        "R ComplexHeatmap",
+        1001,
+        7.470000000000001,
+        1.216537475585938,
+        10.350542068481445,
+        1,
+        1
+      ],
+      [
+        "5,000 × 5,000",
+        "TileSig",
+        1001,
+        0.651323640999635,
+        0.407951354980469,
+        9.741884231567383,
+        1,
+        1
+      ],
+      [
+        "5,000 × 5,000",
+        "PyComplexHeatmap",
+        1001,
+        5.866054988000087,
+        2.716625213623047,
+        11.521342277526855,
+        1,
+        1
+      ],
+      [
+        "5,000 × 5,000",
+        "R ComplexHeatmap",
+        1001,
+        24.148000000000003,
+        3.501171112060547,
+        10.23764705657959,
+        1,
+        1
+      ],
+      [
+        "10,000 × 10,000",
+        "TileSig",
+        1001,
+        1.035692488000223,
+        0.688243865966797,
+        9.567008018493652,
+        1,
+        1
+      ],
+      [
+        "10,000 × 10,000",
+        "PyComplexHeatmap",
+        1001,
+        20.38489913400008,
+        10.216796875,
+        11.275521278381348,
+        1,
+        1
+      ],
+      [
+        "10,000 × 10,000",
+        "R ComplexHeatmap",
+        1001,
+        87.707,
+        14.97854995727539,
+        9.960006713867188,
+        1,
+        1
+      ]
+    ],
+    "widths": [
+      133,
+      156,
+      66,
+      119,
+      112,
+      118,
+      91,
+      76
+    ],
+    "digits": [
+      null,
+      null,
+      0,
+      3,
+      3,
+      3,
+      0,
+      0
+    ],
+    "groups": null
+  },
+  {
+    "title": "PDF SVG",
+    "subtitle": "PDF/SVG: one run per setting, except TileSig full vector (three: median time, highest RSS).",
+    "headers": [
+      "Format",
+      "Package",
+      "Heatmap body",
+      "Export (s)",
+      "Stop elapsed (s)",
+      "Peak RAM (GiB)",
+      "File size (MiB)",
+      "Completed",
+      "Planned",
+      "Status",
+      "DPI",
+      "Destination"
+    ],
+    "rows": [
+      [
+        "PDF",
+        "TileSig",
+        "Raster · BlockMean",
+        1.611365486001887,
+        null,
+        1.525966644287109,
+        5.325848579406738,
+        1,
+        1,
+        "Completed",
+        72,
+        "Local disk"
+      ],
+      [
+        "PDF",
+        "PyComplexHeatmap",
+        "Raster · BlockMean",
+        1.76718731100118,
+        null,
+        1.447505950927734,
+        3.507230758666992,
+        1,
+        1,
+        "Completed",
+        72,
+        "Local disk"
+      ],
+      [
+        "PDF",
+        "R ComplexHeatmap",
+        "Raster · BlockMean",
+        5.499000000000001,
+        null,
+        2.096443176269531,
+        6.450966835021973,
+        1,
+        1,
+        "Completed",
+        72,
+        "Local disk"
+      ],
+      [
+        "PDF",
+        "TileSig",
+        "Full vector",
+        50.94675741699939,
+        null,
+        2.879703521728516,
+        386.97176456451416,
+        3,
+        3,
+        "Completed",
+        72,
+        "RAM-backed file"
+      ],
+      [
+        "PDF",
+        "PyComplexHeatmap",
+        "Full vector",
+        null,
+        922.2491566539993,
+        50.731815338134766,
+        null,
+        0,
+        1,
+        "55 GB guard stop",
+        72,
+        "RAM-backed file"
+      ],
+      [
+        "PDF",
+        "R ComplexHeatmap",
+        "Full vector",
+        133.702,
+        null,
+        14.68198013305664,
+        128.87443733215332,
+        1,
+        1,
+        "Completed",
+        72,
+        "RAM-backed file"
+      ],
+      [
+        "SVG",
+        "TileSig",
+        "Raster · BlockMean",
+        0.813715709999087,
+        null,
+        1.526302337646484,
+        18.774500846862793,
+        1,
+        1,
+        "Completed",
+        72,
+        "Local disk"
+      ],
+      [
+        "SVG",
+        "PyComplexHeatmap",
+        "Raster · BlockMean",
+        2.860664309002459,
+        null,
+        1.447372436523438,
+        10.170035362243652,
+        1,
+        1,
+        "Completed",
+        72,
+        "Local disk"
+      ],
+      [
+        "SVG",
+        "R ComplexHeatmap",
+        "Raster · BlockMean",
+        6.192,
+        null,
+        2.097957611083984,
+        10.410400390625,
+        1,
+        1,
+        "Completed",
+        72,
+        "Local disk"
+      ],
+      [
+        "SVG",
+        "TileSig",
+        "Full vector",
+        5.976206806999471,
+        null,
+        2.879901885986328,
+        3421.868613243103,
+        3,
+        3,
+        "Completed",
+        72,
+        "RAM-backed file"
+      ],
+      [
+        "SVG",
+        "PyComplexHeatmap",
+        "Full vector",
+        null,
+        552.4546301359997,
+        49.33017349243164,
+        null,
+        0,
+        1,
+        "55 GB guard stop",
+        72,
+        "RAM-backed file"
+      ],
+      [
+        "SVG",
+        "R ComplexHeatmap",
+        "Full vector",
+        null,
+        81.97314337099942,
+        51.27900695800781,
+        null,
+        0,
+        1,
+        "55 GB guard stop",
+        72,
+        "RAM-backed file"
+      ]
+    ],
+    "widths": [
+      65,
+      154,
+      184,
+      95,
+      126,
+      119,
+      119,
+      86,
+      74,
+      144,
+      62,
+      135
+    ],
+    "digits": [
+      null,
+      null,
+      null,
+      3,
+      3,
+      3,
+      3,
+      0,
+      0,
+      null,
+      0,
+      null
+    ],
+    "groups": null
+  },
+  {
+    "title": "Real RNA summary",
+    "subtitle": "Fetal lung RNA · one loaded-to-PNG run per size and setting",
+    "headers": [
+      "Input columns",
+      "Package / backend",
+      "Completed",
+      "Planned",
+      "Loaded to PNG (s)",
+      "Ward and reorder (s)",
+      "RSS (GiB)",
+      "VRAM (GiB)"
+    ],
+    "rows": [
+      [
+        2400,
+        "TileSig",
+        1,
+        1,
+        0.814473900994926,
+        0.057667142995342,
+        0.765438079833984,
+        null
+      ],
+      [
+        2400,
+        "PyComplexHeatmap",
+        1,
+        1,
+        16.710051916998054,
+        0.057067877998634,
+        1.861309051513672,
+        null
+      ],
+      [
+        2400,
+        "R ComplexHeatmap",
+        1,
+        1,
+        23.549,
+        0.238,
+        0.812503814697266,
+        null
+      ],
+      [
+        2400,
+        "TileSig · original CPU",
+        1,
+        1,
+        1.151587139996991,
+        0.060054839996155,
+        1.195960998535156,
+        null
+      ],
+      [
+        2400,
+        "TileSig · CUDA cold",
+        1,
+        1,
+        1.356460590999632,
+        0.052486569999019,
+        1.113384246826172,
+        0.234375
+      ],
+      [
+        2400,
+        "TileSig · CUDA warm",
+        1,
+        1,
+        1.061320591004915,
+        0.053837791005208,
+        1.112110137939453,
+        0.234375
+      ],
+      [
+        10000,
+        "TileSig",
+        1,
+        1,
+        1.202965734999452,
+        0.102032144000987,
+        2.191585540771484,
+        null
+      ],
+      [
+        10000,
+        "PyComplexHeatmap",
+        1,
+        1,
+        50.91206963600416,
+        0.107884665005258,
+        6.658638000488281,
+        null
+      ],
+      [
+        10000,
+        "R ComplexHeatmap",
+        1,
+        1,
+        90.2,
+        0.454,
+        2.475894927978516,
+        null
+      ],
+      [
+        10000,
+        "TileSig · original CPU",
+        1,
+        1,
+        2.419865279996884,
+        0.091279845000827,
+        4.029060363769531,
+        null
+      ],
+      [
+        10000,
+        "TileSig · CUDA cold",
+        1,
+        1,
+        1.547149179998087,
+        0.091572698001983,
+        2.542236328125,
+        0.234375
+      ],
+      [
+        10000,
+        "TileSig · CUDA warm",
+        1,
+        1,
+        1.491672180003661,
+        0.090577946000849,
+        2.538227081298828,
+        0.234375
+      ],
+      [
+        50000,
+        "TileSig",
+        1,
+        1,
+        4.508388623995415,
+        0.308865410996077,
+        9.681297302246094,
+        null
+      ],
+      [
+        50000,
+        "PyComplexHeatmap",
+        1,
+        1,
+        247.0390072520022,
+        0.29992209100601,
+        31.76827621459961,
+        null
+      ],
+      [
+        50000,
+        "R ComplexHeatmap",
+        1,
+        1,
+        425.49,
+        1.812,
+        10.931838989257812,
+        null
+      ],
+      [
+        50000,
+        "TileSig · original CPU",
+        1,
+        1,
+        9.887350502001937,
+        0.300988656003028,
+        19.02715301513672,
+        null
+      ],
+      [
+        50000,
+        "TileSig · CUDA cold",
+        1,
+        1,
+        4.585156291999738,
+        0.298347429998103,
+        10.028648376464844,
+        0.234375
+      ],
+      [
+        50000,
+        "TileSig · CUDA warm",
+        1,
+        1,
+        4.359319704999507,
+        0.301950932996988,
+        10.0277099609375,
+        0.234375
+      ],
+      [
+        71752,
+        "TileSig",
+        1,
+        1,
+        6.247764015999564,
+        0.41648276700289,
+        13.744632720947266,
+        null
+      ],
+      [
+        71752,
+        "PyComplexHeatmap",
+        1,
+        1,
+        342.1635105890018,
+        0.414293027002714,
+        45.45402145385742,
+        null
+      ],
+      [
+        71752,
+        "R ComplexHeatmap",
+        1,
+        1,
+        579.727,
+        2.243,
+        15.785900115966797,
+        null
+      ],
+      [
+        71752,
+        "TileSig · original CPU",
+        1,
+        1,
+        13.995301987000857,
+        0.409703026001807,
+        27.174816131591797,
+        null
+      ],
+      [
+        71752,
+        "TileSig · CUDA cold",
+        1,
+        1,
+        6.371120565003366,
+        0.410027647005336,
+        14.094409942626953,
+        0.234375
+      ],
+      [
+        71752,
+        "TileSig · CUDA warm",
+        1,
+        1,
+        5.996742437993817,
+        0.433186830996419,
+        14.093727111816406,
+        0.234375
+      ]
+    ],
+    "widths": [
+      112,
+      184,
+      88,
+      74,
+      120,
+      138,
+      102,
+      105
+    ],
+    "digits": [
+      0,
+      null,
+      0,
+      0,
+      3,
+      3,
+      3,
+      3
+    ],
+    "groups": null
+  },
+  {
+    "title": "Real RNA runs",
+    "subtitle": "Fetal lung RNA · reported runs and validation outcomes",
+    "headers": [
+      "Input columns",
+      "Package / backend",
+      "Repeat",
+      "Status",
+      "Loaded to PNG (s)",
+      "Ward and reorder (s)",
+      "Peak RSS (GiB)",
+      "PNG (MiB)",
+      "Order verified",
+      "Values verified"
+    ],
+    "rows": [
+      [
+        2400,
+        "TileSig",
+        1,
+        "complete",
+        0.814473900994926,
+        0.057667142995342,
+        0.765438079833984,
+        5.136279106140137,
+        true,
+        true
+      ],
+      [
+        2400,
+        "PyComplexHeatmap",
+        1,
+        "complete",
+        16.710051916998054,
+        0.057067877998634,
+        1.861309051513672,
+        6.535562515258789,
+        true,
+        true
+      ],
+      [
+        2400,
+        "R ComplexHeatmap",
+        1,
+        "complete",
+        23.549,
+        0.238,
+        0.812503814697266,
+        5.712069511413574,
+        true,
+        true
+      ],
+      [
+        2400,
+        "TileSig · original CPU",
+        1,
+        "complete",
+        1.151587139996991,
+        0.060054839996155,
+        1.195960998535156,
+        5.136279106140137,
+        true,
+        true
+      ],
+      [
+        2400,
+        "TileSig · CUDA cold",
+        1,
+        "complete",
+        1.356460590999632,
+        0.052486569999019,
+        1.113384246826172,
+        5.136279106140137,
+        true,
+        true
+      ],
+      [
+        2400,
+        "TileSig · CUDA warm",
+        1,
+        "complete",
+        1.061320591004915,
+        0.053837791005208,
+        1.112110137939453,
+        5.136279106140137,
+        true,
+        true
+      ],
+      [
+        10000,
+        "TileSig",
+        1,
+        "complete",
+        1.202965734999452,
+        0.102032144000987,
+        2.191585540771484,
+        4.793229103088379,
+        true,
+        true
+      ],
+      [
+        10000,
+        "PyComplexHeatmap",
+        1,
+        "complete",
+        50.91206963600416,
+        0.107884665005258,
+        6.658638000488281,
+        6.031826019287109,
+        true,
+        true
+      ],
+      [
+        10000,
+        "R ComplexHeatmap",
+        1,
+        "complete",
+        90.2,
+        0.454,
+        2.475894927978516,
+        5.381474494934082,
+        true,
+        true
+      ],
+      [
+        10000,
+        "TileSig · original CPU",
+        1,
+        "complete",
+        2.419865279996884,
+        0.091279845000827,
+        4.029060363769531,
+        4.793229103088379,
+        true,
+        true
+      ],
+      [
+        10000,
+        "TileSig · CUDA cold",
+        1,
+        "complete",
+        1.547149179998087,
+        0.091572698001983,
+        2.542236328125,
+        4.793229103088379,
+        true,
+        true
+      ],
+      [
+        10000,
+        "TileSig · CUDA warm",
+        1,
+        "complete",
+        1.491672180003661,
+        0.090577946000849,
+        2.538227081298828,
+        4.793229103088379,
+        true,
+        true
+      ],
+      [
+        50000,
+        "TileSig",
+        1,
+        "complete",
+        4.508388623995415,
+        0.308865410996077,
+        9.681297302246094,
+        2.968794822692871,
+        true,
+        true
+      ],
+      [
+        50000,
+        "PyComplexHeatmap",
+        1,
+        "complete",
+        247.0390072520022,
+        0.29992209100601,
+        31.76827621459961,
+        3.596222877502441,
+        true,
+        true
+      ],
+      [
+        50000,
+        "R ComplexHeatmap",
+        1,
+        "complete",
+        425.49,
+        1.812,
+        10.931838989257812,
+        3.450973510742188,
+        true,
+        true
+      ],
+      [
+        50000,
+        "TileSig · original CPU",
+        1,
+        "complete",
+        9.887350502001937,
+        0.300988656003028,
+        19.02715301513672,
+        2.968794822692871,
+        true,
+        true
+      ],
+      [
+        50000,
+        "TileSig · CUDA cold",
+        1,
+        "complete",
+        4.585156291999738,
+        0.298347429998103,
+        10.028648376464844,
+        2.968794822692871,
+        true,
+        true
+      ],
+      [
+        50000,
+        "TileSig · CUDA warm",
+        1,
+        "complete",
+        4.359319704999507,
+        0.301950932996988,
+        10.0277099609375,
+        2.968794822692871,
+        true,
+        true
+      ],
+      [
+        71752,
+        "TileSig",
+        1,
+        "complete",
+        6.247764015999564,
+        0.41648276700289,
+        13.744632720947266,
+        2.499536514282227,
+        true,
+        true
+      ],
+      [
+        71752,
+        "PyComplexHeatmap",
+        1,
+        "complete",
+        342.1635105890018,
+        0.414293027002714,
+        45.45402145385742,
+        2.956887245178223,
+        true,
+        true
+      ],
+      [
+        71752,
+        "R ComplexHeatmap",
+        1,
+        "complete",
+        579.727,
+        2.243,
+        15.785900115966797,
+        2.926352500915527,
+        true,
+        true
+      ],
+      [
+        71752,
+        "TileSig · original CPU",
+        1,
+        "complete",
+        13.995301987000857,
+        0.409703026001807,
+        27.174816131591797,
+        2.499536514282227,
+        true,
+        true
+      ],
+      [
+        71752,
+        "TileSig · CUDA cold",
+        1,
+        "complete",
+        6.371120565003366,
+        0.410027647005336,
+        14.094409942626953,
+        2.499536514282227,
+        true,
+        true
+      ],
+      [
+        71752,
+        "TileSig · CUDA warm",
+        1,
+        "complete",
+        5.996742437993817,
+        0.433186830996419,
+        14.093727111816406,
+        2.499536514282227,
+        true,
+        true
+      ]
+    ],
+    "widths": [
+      113,
+      184,
+      74,
+      182,
+      123,
+      138,
+      115,
+      100,
+      110,
+      121
+    ],
+    "digits": [
+      0,
+      null,
+      0,
+      null,
+      3,
+      3,
+      3,
+      3,
+      null,
+      null
+    ],
+    "groups": null
+  },
+  {
+    "title": "Real ordering",
+    "subtitle": "One observation per dataset and mode. From loaded matrices to PNG includes ordering and BlockMean.",
+    "headers": [
+      "Dataset",
+      "Input dimensions",
+      "Order",
+      "Ordering (s)",
+      "BlockMean (s)",
+      "PNG draw (s)",
+      "Loaded to PNG (s)",
+      "Peak RSS (GiB)"
+    ],
+    "rows": [
+      [
+        "Fetal lung · reference means",
+        "9,786 × 3,677 per assay",
+        "Saved",
+        8.5963001766e-05,
+        0.582336113991914,
+        1.214707929000724,
+        1.798742396997113,
+        0.780208587646484
+      ],
+      [
+        "Fetal lung · reference means",
+        "9,786 × 3,677 per assay",
+        "Automatic",
+        0.222792912005389,
+        0.62138528298965,
+        1.301085915998556,
+        2.146423484002298,
+        0.787761688232422
+      ],
+      [
+        "TCGA RNA-seq",
+        "10,000 × 10,205",
+        "Saved",
+        3.581000783e-06,
+        0.59931129799952,
+        1.026675499997509,
+        1.627203384996392,
+        0.746307373046875
+      ],
+      [
+        "TCGA RNA-seq",
+        "10,000 × 10,205",
+        "Automatic",
+        0.365059832001862,
+        0.858849166994332,
+        0.872044101000938,
+        2.096611984998162,
+        1.030105590820312
+      ],
+      [
+        "Capper methylation",
+        "100,000 × 2,801",
+        "Saved",
+        4.692003131e-06,
+        1.869049314002041,
+        0.75932532799925,
+        2.634418071000255,
+        1.464103698730469
+      ],
+      [
+        "Capper methylation",
+        "100,000 × 2,801",
+        "Automatic",
+        1.138674786998308,
+        1.628236895994632,
+        0.625555127000553,
+        3.395476078003412,
+        2.365154266357422
+      ],
+      [
+        "Fetal lung · all cells",
+        "9,820 × (71,752 + 100,940)",
+        "Saved",
+        0.023079842998413,
+        7.283835925001767,
+        0.930318787002761,
+        8.246720554001513,
+        6.764522552490234
+      ],
+      [
+        "Fetal lung · all cells",
+        "9,820 × (71,752 + 100,940)",
+        "Automatic",
+        0.348705265001627,
+        7.420500037995225,
+        1.299762372000259,
+        9.074745632002305,
+        6.747714996337891
+      ],
+      [
+        "NSCLC multiome",
+        "9,450 × 114,107 per assay",
+        "Saved",
+        0.000821047004138,
+        10.226953644996684,
+        0.818228718002501,
+        11.060312087000057,
+        8.503520965576172
+      ],
+      [
+        "NSCLC multiome",
+        "9,450 × 114,107 per assay",
+        "Automatic",
+        0.513357347001147,
+        9.287104272996658,
+        1.070933538998361,
+        10.87590085699776,
+        8.514915466308594
+      ]
+    ],
+    "widths": [
+      219,
+      192,
+      104,
+      107,
+      110,
+      108,
+      122,
+      117
+    ],
+    "digits": [
+      null,
+      null,
+      null,
+      6,
+      3,
+      3,
+      3,
+      3
+    ],
+    "groups": null
+  },
+  {
+    "title": "Sources and notes",
+    "subtitle": "Measurement definitions and original records",
+    "headers": [
+      "Topic",
+      "Definition or source"
+    ],
+    "rows": [
+      [
+        "Synthetic",
+        "Six square float32 normal matrices. One seed and one run per size and package."
+      ],
+      [
+        "Synthetic RAM",
+        "Peak process-tree RSS sampled every 20 ms during the PNG rendering phase."
+      ],
+      [
+        "Export",
+        "PDF/SVG: one run per setting, except TileSig full vector (three: median time, highest RSS)."
+      ],
+      [
+        "Export settings",
+        "Raster uses matched BlockMean, 72 dpi and disk. Full vector used 72 dpi and RAM-backed output."
+      ],
+      [
+        "Export stops",
+        "Crosses show RSS at the 55 GB full-vector guard, which also counted the temporary output."
+      ],
+      [
+        "Real RNA",
+        "The first three inputs used mean-bin columns. The 71,752-column input used individual cells."
+      ],
+      [
+        "Real RNA timing",
+        "Ward ordering, reindexing, annotations, drawing and PNG encoding are timed. No additional BlockMean was used."
+      ],
+      [
+        "Ordering time",
+        "One observation per dataset and mode. From loaded matrices to PNG includes ordering and BlockMean."
+      ],
+      [
+        "Ordering RAM",
+        "Peak process-tree RSS is sampled during the PNG measurement window."
+      ],
+      [
+        "Missing values",
+        "Blank numeric cells indicate stopped exports or measurements outside that variant's scope."
+      ],
+      [
+        "Runs",
+        "Successful / planned observations. Fetal lung RNA reports one run per size and setting."
+      ],
+      [
+        "Source file",
+        "docs/book_gallery_en/synthetic_benchmark/benchmark_runs.csv"
+      ],
+      [
+        "Source file",
+        "validation/fetal_rna_loaded_png_2026-11-30/official_rep1.csv"
+      ],
+      [
+        "Source file",
+        "validation/fetal_rna_loaded_png_2026-11-30/verification_rep1.json"
+      ],
+      [
+        "Source file",
+        "validation/fetal_rna_loaded_png_2026-11-30/results/manifest.json"
+      ],
+      [
+        "Source file",
+        "docs/book_gallery_en/benchmark/real_data_ordering.csv"
+      ],
+      [
+        "Source file",
+        "validation/raster_exports_loaded_2026-11-30/benchmark_runs.csv"
+      ],
+      [
+        "Source file",
+        "validation/raster_exports_loaded_2026-11-30/manifest.json"
+      ],
+      [
+        "Source file",
+        "output/vector_export_10000/results.json"
+      ],
+      [
+        "Source file",
+        "output/vector_export_10000/native_streaming/results.json"
+      ],
+      [
+        "Source file",
+        "output/vector_export_10000/native_svg_streaming/results.json"
+      ],
+      [
+        "Source file",
+        "docs/book_gallery_en/rna_genescore/ordering_benchmark.json"
+      ],
+      [
+        "Source file",
+        "docs/book_gallery_en/tcga/ordering_benchmark.json"
+      ],
+      [
+        "Source file",
+        "docs/book_gallery_en/capper/ordering_benchmark.json"
+      ],
+      [
+        "Source file",
+        "docs/book_gallery_en/fetal_full_population/ordering_benchmark.json"
+      ],
+      [
+        "Source file",
+        "docs/book_gallery_en/nsclc_multiome/ordering_benchmark.json"
+      ]
+    ],
+    "widths": [
+      160,
+      960
+    ],
+    "digits": [
+      null,
+      null
+    ],
+    "groups": null
+  }
+]

@@ -1,0 +1,213 @@
+[
+  {
+    "id": "12_ts_first",
+    "title": "Compare a flat field with projected prisms",
+    "figures": [
+      "12_ts_first__flat_readout",
+      "12_ts_first__projected_readout"
+    ],
+    "code": "code/12_ts_first.py",
+    "synthetic": true
+  },
+  {
+    "id": "12_ts_base",
+    "title": "Choose a neutral or value-coloured base",
+    "figures": [
+      "12_ts_base__coloured_cells",
+      "12_ts_base__white_base"
+    ],
+    "code": "code/12_ts_base.py",
+    "synthetic": true
+  },
+  {
+    "id": "12_ts_footprint",
+    "title": "Set the front width and maximum relative height",
+    "figures": [
+      "12_ts_footprint__narrow_low",
+      "12_ts_footprint__wide_tall"
+    ],
+    "code": "code/12_ts_footprint.py",
+    "synthetic": true
+  },
+  {
+    "id": "12_ts_angles",
+    "title": "Change the projection angle without changing values",
+    "figures": [
+      "12_ts_angles__angle_20",
+      "12_ts_angles__angle_50",
+      "12_ts_angles__angle_80"
+    ],
+    "code": "code/12_ts_angles.py",
+    "synthetic": true
+  },
+  {
+    "id": "12_ts_physical",
+    "title": "Specify the maximum front height in millimetres",
+    "figures": [
+      "12_ts_physical__maximum_4_mm",
+      "12_ts_physical__maximum_7_mm"
+    ],
+    "code": "code/12_ts_physical.py",
+    "synthetic": true
+  },
+  {
+    "id": "12_ts_limits",
+    "title": "Make colour-limit saturation explicit",
+    "figures": [
+      "12_ts_limits__full_value_range",
+      "12_ts_limits__saturated_at_5"
+    ],
+    "code": "code/12_ts_limits.py",
+    "synthetic": true
+  },
+  {
+    "id": "12_ts_dimensions",
+    "title": "Keep physical dimensions separate from cell fractions",
+    "figures": [
+      "12_ts_dimensions__compact",
+      "12_ts_dimensions__roomier"
+    ],
+    "code": "code/12_ts_dimensions.py",
+    "synthetic": true
+  },
+  {
+    "id": "12_ts_clustering",
+    "title": "Distinguish clustering from dendrogram visibility",
+    "figures": [
+      "12_ts_clustering__hidden_trees",
+      "12_ts_clustering__visible_trees"
+    ],
+    "code": "code/12_ts_clustering.py",
+    "synthetic": true
+  },
+  {
+    "id": "12_ts_split",
+    "title": "Place prisms inside unequal slice gaps",
+    "figures": [
+      "12_ts_split__unequal_slice_gaps"
+    ],
+    "code": "code/12_ts_split.py",
+    "synthetic": true
+  },
+  {
+    "id": "12_ts_annotations",
+    "title": "Keep context on the margins",
+    "figures": [
+      "12_ts_annotations__prisms_with_context"
+    ],
+    "code": "code/12_ts_annotations.py",
+    "synthetic": true
+  },
+  {
+    "id": "12_ts_spacing",
+    "title": "Reserve room for titles and legends",
+    "figures": [
+      "12_ts_spacing__titles_and_bottom_key"
+    ],
+    "code": "code/12_ts_spacing.py",
+    "synthetic": true
+  },
+  {
+    "id": "12_ts_overlay",
+    "title": "Add an explanation after the native faces",
+    "figures": [
+      "12_ts_overlay__faces_and_overlay"
+    ],
+    "code": "code/12_ts_overlay.py",
+    "synthetic": true
+  },
+  {
+    "id": "12_ts_horizontal",
+    "title": "Align a projected field with a numeric companion",
+    "figures": [
+      "12_ts_horizontal__sensor_companion"
+    ],
+    "code": "code/12_ts_horizontal.py",
+    "synthetic": true
+  },
+  {
+    "id": "12_ts_vertical",
+    "title": "Stack a flat and projected view with common columns",
+    "figures": [
+      "12_ts_vertical__flat_and_projected"
+    ],
+    "code": "code/12_ts_vertical.py",
+    "synthetic": true
+  },
+  {
+    "id": "12_ts_copy_subset",
+    "title": "Copy, subset and rename the projected view",
+    "figures": [
+      "12_ts_copy_subset__copied_selection"
+    ],
+    "code": "code/12_ts_copy_subset.py",
+    "synthetic": true
+  },
+  {
+    "id": "12_ts_estimates",
+    "title": "Compare smoothed density and binned counts",
+    "figures": [
+      "12_ts_estimates__flat_bin_counts",
+      "12_ts_estimates__smooth_density"
+    ],
+    "code": "code/12_ts_estimates.py",
+    "synthetic": true
+  },
+  {
+    "id": "12_ts_statistics",
+    "title": "Project counts, proportions and densities",
+    "figures": [
+      "12_ts_statistics__count",
+      "12_ts_statistics__density",
+      "12_ts_statistics__proportion"
+    ],
+    "code": "code/12_ts_statistics.py",
+    "synthetic": true
+  },
+  {
+    "id": "12_ts_bins",
+    "title": "Declare unequal bins and edge membership",
+    "figures": [
+      "12_ts_bins__left_closed",
+      "12_ts_bins__right_closed"
+    ],
+    "code": "code/12_ts_bins.py",
+    "synthetic": true
+  },
+  {
+    "id": "12_ts_primitive",
+    "title": "Draw individual prisms with explicit pixel geometry",
+    "figures": [
+      "12_ts_primitive__pixel_geometry"
+    ],
+    "code": "code/12_ts_primitive.py",
+    "synthetic": true
+  },
+  {
+    "id": "12_ts_manual",
+    "title": "Use the prism primitive inside a cell callback",
+    "figures": [
+      "12_ts_manual__custom_cell_prisms"
+    ],
+    "code": "code/12_ts_manual.py",
+    "synthetic": true
+  },
+  {
+    "id": "12_ts_timeline",
+    "title": "Keep a time-like axis in its supplied order",
+    "figures": [
+      "12_ts_timeline__ordered_sessions"
+    ],
+    "code": "code/12_ts_timeline.py",
+    "synthetic": true
+  },
+  {
+    "id": "12_ts_budgets",
+    "title": "Check input limits before exporting a dense scene",
+    "figures": [
+      "12_ts_budgets__within_budget"
+    ],
+    "code": "code/12_ts_budgets.py",
+    "synthetic": true
+  }
+]

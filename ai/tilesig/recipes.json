@@ -1,0 +1,156 @@
+{
+  "package": {
+    "module_count": 89,
+    "name": "tilesig",
+    "source_sha256": "15e2fcbd744d8c9419578ffaaed6af7660a74be892cb5d306fd8de09962721fe",
+    "version": "0.1.3"
+  },
+  "recipes": [
+    {
+      "checks": [
+        "Named axes retain source order.",
+        "Z-scoring is disabled and the display range is 0 to 8."
+      ],
+      "id": "basic_numeric",
+      "outputs": [
+        "numeric.png",
+        "numeric.svg",
+        "numeric.pdf",
+        "report.json"
+      ],
+      "path": "recipes/basic_numeric.py",
+      "requires": [],
+      "summary": "Render a numeric DataFrame on its raw value scale with native PNG, SVG and PDF output."
+    },
+    {
+      "checks": [
+        "Manual group labels align by source ID in the requested order on both axes.",
+        "SVG branch tips land at the centers of three row blocks and two column blocks.",
+        "Scientific item linkages are absent."
+      ],
+      "id": "split_groups",
+      "outputs": [
+        "group-trees.svg",
+        "report.json"
+      ],
+      "path": "recipes/split_groups.py",
+      "requires": [],
+      "summary": "Apply manual row and column splits from indexed labels and draw the default compact group dendrograms."
+    },
+    {
+      "checks": [
+        "A 101 by 99 matrix shows the automatic item tree on columns only.",
+        "An explicit row item tree leaves both source-position orders unchanged.",
+        "Display trees add no scientific item linkages."
+      ],
+      "id": "item_dendrograms",
+      "outputs": [
+        "auto.svg",
+        "items.svg",
+        "report.json"
+      ],
+      "path": "recipes/item_dendrograms.py",
+      "requires": [],
+      "summary": "Compare the per-axis automatic item dendrogram limit with an explicit order-preserving row display."
+    },
+    {
+      "checks": [
+        "Two-row means change from 5 and 6 to 0.5 and 10.5 after reordering.",
+        "A single whole-axis block retains mean 5.5.",
+        "Counts and half-open bounds match the fixed grid."
+      ],
+      "id": "fixed_summary",
+      "outputs": [
+        "before.svg",
+        "after.svg",
+        "report.json"
+      ],
+      "path": "recipes/fixed_summary.py",
+      "requires": [],
+      "summary": "Show the effect of order on fixed-bin means and strict exceedance shares."
+    },
+    {
+      "checks": [
+        "Both panels and the annotation share displayed row IDs.",
+        "The second panel maps those IDs to its own source positions.",
+        "Rendered annotation colors match the source-indexed labels."
+      ],
+      "id": "annotations_composition",
+      "outputs": [
+        "composition.svg",
+        "composition.zip",
+        "report.json"
+      ],
+      "path": "recipes/annotations_composition.py",
+      "requires": [],
+      "summary": "Compose two named heatmaps and an indexed row annotation with different source storage orders."
+    },
+    {
+      "checks": [
+        "The read budget rejects whole-source materialization before any data read.",
+        "Native exports use the bounded source path and stay within 64 cells per read.",
+        "The caller can read after rendering and closes the source on context exit."
+      ],
+      "id": "bounded_sparse",
+      "outputs": [
+        "bounded.png",
+        "bounded.svg",
+        "bounded.pdf",
+        "report.json"
+      ],
+      "path": "recipes/bounded_sparse.py",
+      "requires": [],
+      "summary": "Render a CSR matrix through the bounded SourceHeatmap path with a caller-owned MatrixSource."
+    },
+    {
+      "checks": [
+        "The external result aligns to a different heatmap input ID order.",
+        "The actual plotted source positions and labels match the bound result."
+      ],
+      "id": "external_algorithm",
+      "outputs": [
+        "external.svg",
+        "report.json"
+      ],
+      "path": "recipes/external_algorithm.py",
+      "requires": [],
+      "summary": "Bind an externally computed order and labels with explicit source identifiers."
+    },
+    {
+      "checks": [
+        "Both views retain the same order and differ in rendered appearance.",
+        "A scientific option is rejected as a visual override.",
+        "The bundle verifies and records the native formats, display IDs, omitted arrays, and reconstruction requirements."
+      ],
+      "id": "prepared_bundle",
+      "outputs": [
+        "viridis.png",
+        "magma.png",
+        "reproduction.zip",
+        "report.json"
+      ],
+      "path": "recipes/prepared_bundle.py",
+      "requires": [],
+      "summary": "Reuse prepared numeric state for palette views and verify a passive reproduction bundle."
+    },
+    {
+      "checks": [
+        "Requested genes and cells remain in the supplied order.",
+        "Six selected values confirm the genes by cells orientation.",
+        "The backed owner closes after rendering and subsequent source reads fail."
+      ],
+      "id": "backed_h5ad",
+      "outputs": [
+        "synthetic.h5ad",
+        "h5ad.svg",
+        "report.json"
+      ],
+      "path": "recipes/backed_h5ad.py",
+      "requires": [
+        "h5ad"
+      ],
+      "summary": "Write a synthetic H5AD, select IDs in backed mode, and render the resulting genes by cells view."
+    }
+  ],
+  "schema_version": 1
+}

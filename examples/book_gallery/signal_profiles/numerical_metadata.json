@@ -1,0 +1,522 @@
+[
+  {
+    "bin_spacing_bp": 100,
+    "figures": [
+      {
+        "color_limits": {
+          "Pooled signal": [
+            0.0,
+            4.0
+          ]
+        },
+        "formats": [
+          "png",
+          "svg",
+          "pdf"
+        ],
+        "profile_limits": {
+          "Pooled signal": [
+            0.0,
+            3.5
+          ]
+        },
+        "stem": "16_signal_single__single"
+      }
+    ],
+    "group_counts": {
+      "All": 240
+    },
+    "group_source": "one pooled group; synthetic pattern labels omitted",
+    "id": "16_signal_single",
+    "input_id_sha256": "33f4338520d940584242cb2816d82b32e9d2a66e7f714e41de2f94bac6139988",
+    "matrix_sha256": {
+      "Pooled signal": "6bad6a3daa3c12935971fb873712f08436e1904ded5b67fed7ce377ab905d63b"
+    },
+    "n_bins": 101,
+    "n_regions": 240,
+    "ordering": "decreasing region arithmetic bin mean",
+    "panel_count": 1,
+    "position_unit": "kb",
+    "profile_sha256": {
+      "Pooled signal": "fbabd598d9f663c34dad2d879291492ce72796420a82bb866d0a3c69afa17833"
+    },
+    "row_order_sha256": "6d496b93bfd231c0ee360e1fa2cf30e18fe89a16ba23ae3d2555ff8a7443a0d5",
+    "scaling": "explicit original-unit color and profile limits",
+    "seed": 20261117,
+    "title": "One signal and a pooled mean profile",
+    "window_bp": [
+      -5000,
+      5000
+    ],
+    "signal_unit": "arbitrary units",
+    "n_seeds": 1,
+    "source": "deterministic nonnegative synthetic region-by-position signals",
+    "profile_statistic": "arithmetic mean across group regions at each bin",
+    "uncertainty": "not estimated; illustrative data, no inferential claim",
+    "code": "16_signal_single.py",
+    "code_sha256": "fe0424e5072e4ef5323750c0e0d56ac4b3e0bdf2bcbb5383fc57be501b050c72"
+  },
+  {
+    "bin_spacing_bp": 100,
+    "figures": [
+      {
+        "color_limits": {
+          "Signal A": [
+            0.0,
+            4.0
+          ],
+          "Signal B": [
+            0.0,
+            4.0
+          ],
+          "Signal C": [
+            0.0,
+            4.0
+          ]
+        },
+        "formats": [
+          "png",
+          "svg",
+          "pdf"
+        ],
+        "profile_limits": {
+          "Signal A": [
+            0.0,
+            3.5
+          ],
+          "Signal B": [
+            0.0,
+            3.5
+          ],
+          "Signal C": [
+            0.0,
+            3.5
+          ]
+        },
+        "stem": "16_signal_groups__shared"
+      }
+    ],
+    "group_colors": {
+      "Broad": "#457DA8",
+      "Narrow": "#145A55",
+      "Paired": "#B59038"
+    },
+    "group_counts": {
+      "Broad": 80,
+      "Narrow": 80,
+      "Paired": 80
+    },
+    "group_source": "generated labels; 80 regions per pattern",
+    "id": "16_signal_groups",
+    "input_id_sha256": "33f4338520d940584242cb2816d82b32e9d2a66e7f714e41de2f94bac6139988",
+    "matrix_sha256": {
+      "Signal A": "6bad6a3daa3c12935971fb873712f08436e1904ded5b67fed7ce377ab905d63b",
+      "Signal B": "499f85895d14da39880984f7015e7e104f95e3374c51c82bc36f95c02f1285fb",
+      "Signal C": "e4fa0afa0fd2301f4c8364f7e391a9a582eabc61c225ee7b3c9cccdde1d1a942"
+    },
+    "n_bins": 101,
+    "n_regions": 240,
+    "ordering": "within-group mean across panel bin means",
+    "panel_count": 3,
+    "position_unit": "kb",
+    "profile_sha256": {
+      "Signal A": "3217e59141bb4b8db91bcf0ee03f3e6b8ad4dc5a1a8d22b4a7bdad4950894933",
+      "Signal B": "fb10aad0173782509caebcf531ae6d0b394c5e5e5ff4082698b8ad2c36467b08",
+      "Signal C": "54d4ada7ee33fbe356dcd78ff85d0e81e550249ddfbd09ea7c77d7cc5811fe2c"
+    },
+    "row_order_sha256": "a1608e8ce50a2bd7bba242bebb3b1a117c584899316ab2f3d8193e556f95f09f",
+    "scaling": "shared color 0..4; shared profiles 0..3.5, original units",
+    "seed": 20261117,
+    "title": "Known groups across three aligned signals",
+    "window_bp": [
+      -5000,
+      5000
+    ],
+    "signal_unit": "arbitrary units",
+    "n_seeds": 1,
+    "source": "deterministic nonnegative synthetic region-by-position signals",
+    "profile_statistic": "arithmetic mean across group regions at each bin",
+    "uncertainty": "not estimated; illustrative data, no inferential claim",
+    "code": "16_signal_groups.py",
+    "code_sha256": "f3f41dc1f714928cd76e51f32fdf587312e7d49b1c7b2f6bf8a905da8dbf742e"
+  },
+  {
+    "bin_spacing_bp": 100,
+    "crop_proofs": {
+      "Signal A": {
+        "byte_identical": true,
+        "cropped_sha256": "918cdda61f9ab4dc4ee214e2f453fab0604beb3b480e72567a6b94f7f9f96c7b",
+        "parent_subset_sha256": "918cdda61f9ab4dc4ee214e2f453fab0604beb3b480e72567a6b94f7f9f96c7b"
+      },
+      "Signal B": {
+        "byte_identical": true,
+        "cropped_sha256": "b6049a420463f168bd9d065a0ecb8cb3104ad462371d07bbf7ed37f9645808c2",
+        "parent_subset_sha256": "b6049a420463f168bd9d065a0ecb8cb3104ad462371d07bbf7ed37f9645808c2"
+      }
+    },
+    "figures": [
+      {
+        "color_limits": {
+          "Signal A": [
+            0.0,
+            4.0
+          ],
+          "Signal B": [
+            0.0,
+            4.0
+          ]
+        },
+        "formats": [
+          "png",
+          "svg",
+          "pdf"
+        ],
+        "group_counts": {
+          "Broad": 80,
+          "Narrow": 80,
+          "Paired": 80
+        },
+        "input_id_sha256": "33f4338520d940584242cb2816d82b32e9d2a66e7f714e41de2f94bac6139988",
+        "matrix_sha256": {
+          "Signal A": "f2545c6b3a26be040269b889a682c58aeb54598de2c032becc7828dfa328a46b",
+          "Signal B": "3b9e3a83c2b8bfe1f16918df5cf132e6d8d6947f5d3e304872d5235031ab051d"
+        },
+        "n_bins": 301,
+        "profile_limits": {
+          "Signal A": [
+            0.0,
+            3.5
+          ],
+          "Signal B": [
+            0.0,
+            3.5
+          ]
+        },
+        "profile_sha256": {
+          "Signal A": "b1f1762a30530b3671c9816374cf2ca7399fffa3d436d2571b5a93c02c907f14",
+          "Signal B": "d403cd03f7f8058dcb06f1c2b6a83369ac94ada8b7ecb7c1e05dc521998cd3bb"
+        },
+        "row_order_sha256": "a16b4460703a620ab4c7aa60a5ed8cd1b39128ad0f341a75b1d9a00ad5ae092c",
+        "stem": "16_signal_windows__wide",
+        "window_bp": [
+          -15000,
+          15000
+        ]
+      },
+      {
+        "color_limits": {
+          "Signal A": [
+            0.0,
+            4.0
+          ],
+          "Signal B": [
+            0.0,
+            4.0
+          ]
+        },
+        "formats": [
+          "png",
+          "svg",
+          "pdf"
+        ],
+        "group_counts": {
+          "Broad": 80,
+          "Narrow": 80,
+          "Paired": 80
+        },
+        "input_id_sha256": "33f4338520d940584242cb2816d82b32e9d2a66e7f714e41de2f94bac6139988",
+        "matrix_sha256": {
+          "Signal A": "918cdda61f9ab4dc4ee214e2f453fab0604beb3b480e72567a6b94f7f9f96c7b",
+          "Signal B": "b6049a420463f168bd9d065a0ecb8cb3104ad462371d07bbf7ed37f9645808c2"
+        },
+        "n_bins": 61,
+        "profile_limits": {
+          "Signal A": [
+            0.0,
+            3.5
+          ],
+          "Signal B": [
+            0.0,
+            3.5
+          ]
+        },
+        "profile_sha256": {
+          "Signal A": "20dbf70aa75a9068b5c9fce1ae8f8897ea03948f5253321972fe8300aec84f75",
+          "Signal B": "14a44c5ebbc18e1b7ca22611a947b93d138026fac2ea4e193f007bfb064f8106"
+        },
+        "row_order_sha256": "a16b4460703a620ab4c7aa60a5ed8cd1b39128ad0f341a75b1d9a00ad5ae092c",
+        "stem": "16_signal_windows__narrow",
+        "window_bp": [
+          -3000,
+          3000
+        ]
+      }
+    ],
+    "group_colors": {
+      "Broad": "#457DA8",
+      "Narrow": "#145A55",
+      "Paired": "#B59038"
+    },
+    "group_counts": {
+      "Broad": 80,
+      "Narrow": 80,
+      "Paired": 80
+    },
+    "group_source": "generated labels; retained during crop",
+    "id": "16_signal_windows",
+    "input_id_sha256": "33f4338520d940584242cb2816d82b32e9d2a66e7f714e41de2f94bac6139988",
+    "matrix_sha256": {
+      "Signal A": "f2545c6b3a26be040269b889a682c58aeb54598de2c032becc7828dfa328a46b",
+      "Signal B": "3b9e3a83c2b8bfe1f16918df5cf132e6d8d6947f5d3e304872d5235031ab051d"
+    },
+    "n_bins": {
+      "narrow": 61,
+      "wide": 301
+    },
+    "n_regions": 240,
+    "ordering": "wide-window mean sort retained exactly in narrow view",
+    "panel_count": 2,
+    "position_unit": "kb",
+    "profile_sha256": {
+      "Signal A": "b1f1762a30530b3671c9816374cf2ca7399fffa3d436d2571b5a93c02c907f14",
+      "Signal B": "d403cd03f7f8058dcb06f1c2b6a83369ac94ada8b7ecb7c1e05dc521998cd3bb"
+    },
+    "row_order_sha256": "a16b4460703a620ab4c7aa60a5ed8cd1b39128ad0f341a75b1d9a00ad5ae092c",
+    "scaling": "fixed common color 0..4; profile 0..3.5 in both views",
+    "seed": 20261117,
+    "title": "Wide parent matrix and exact centre crop",
+    "window_bp": {
+      "narrow": [
+        -3000,
+        3000
+      ],
+      "wide": [
+        -15000,
+        15000
+      ]
+    },
+    "signal_unit": "arbitrary units",
+    "n_seeds": 1,
+    "source": "deterministic nonnegative synthetic region-by-position signals",
+    "profile_statistic": "arithmetic mean across group regions at each bin",
+    "uncertainty": "not estimated; illustrative data, no inferential claim",
+    "code": "16_signal_windows.py",
+    "code_sha256": "103228492667bb6c00b4da0328c12697a922b6bf13a42c51bb445180e9942b9e"
+  },
+  {
+    "bin_spacing_bp": 100,
+    "cluster_random_state": 17,
+    "clustering_representation": "region-by-panel arithmetic bin means",
+    "figures": [
+      {
+        "color_limits": {
+          "Signal A": [
+            0.0,
+            4.0
+          ],
+          "Signal B": [
+            0.0,
+            4.0
+          ],
+          "Signal C": [
+            0.0,
+            4.0
+          ]
+        },
+        "formats": [
+          "png",
+          "svg",
+          "pdf"
+        ],
+        "profile_limits": {
+          "Signal A": [
+            0.0,
+            3.5
+          ],
+          "Signal B": [
+            0.0,
+            3.5
+          ],
+          "Signal C": [
+            0.0,
+            3.5
+          ]
+        },
+        "stem": "16_signal_kmeans__clusters"
+      }
+    ],
+    "group_colors": {
+      "Cluster 1": "#145A55",
+      "Cluster 2": "#457DA8",
+      "Cluster 3": "#B59038"
+    },
+    "group_counts": {
+      "Cluster 1": 80,
+      "Cluster 2": 80,
+      "Cluster 3": 80
+    },
+    "group_source": "kmeans; generated labels never supplied",
+    "id": "16_signal_kmeans",
+    "input_id_sha256": "f630b7a12fbb7d4de573cf62151480fa4b6437d0554b66c7cc852dd3876661c5",
+    "matrix_sha256": {
+      "Signal A": "47a391877c53e24246ca6af5389c605294ed311de25bfd0c0c4cc8bdfcc2b8bf",
+      "Signal B": "b29832d31915fb58b9b5d7973023c162bdf61199c2cf96d121bc0a10c6a09d31",
+      "Signal C": "aa436d369713ad4fbeb4560bc167ae53450a357f135c2658ce1c38de9a31bef0"
+    },
+    "n_bins": 101,
+    "n_regions": 240,
+    "ordering": "native cluster intensity ranking and within-cluster intensity sort",
+    "panel_count": 3,
+    "position_unit": "kb",
+    "profile_sha256": {
+      "Signal A": "224f24e380a73ad2823d6294498d64af82dbe0f016031e52b56be6592a2a937a",
+      "Signal B": "d96d67c228099267f62e4cee073309c6cb4466a3fb5124d0897316a24710852e",
+      "Signal C": "6d6e05f626b621db081ab8f5a2aa06c1ef0d1c13125050e362eb59ca6d46712c"
+    },
+    "row_order_sha256": "45964c2504ca59f080d057221ec4978f6d8e6e4d9d5420e9c1e587513f7bf177",
+    "scaling": "shared original-unit color 0..4 and profiles 0..3.5",
+    "seed": 20261117,
+    "shuffled_input": true,
+    "standardization": "population z-score of panel summary columns only",
+    "title": "K-means groups from panel means",
+    "window_bp": [
+      -5000,
+      5000
+    ],
+    "signal_unit": "arbitrary units",
+    "n_seeds": 1,
+    "source": "deterministic nonnegative synthetic region-by-position signals",
+    "profile_statistic": "arithmetic mean across group regions at each bin",
+    "uncertainty": "not estimated; illustrative data, no inferential claim",
+    "code": "16_signal_kmeans.py",
+    "code_sha256": "17523d7b929e715dfcad50098de61cd395d8e1b4019ea7d84e7096c0c587be1d"
+  },
+  {
+    "bin_spacing_bp": 100,
+    "figures": [
+      {
+        "color_limits": {
+          "Gain 0.45": [
+            0.0,
+            1.6
+          ],
+          "Gain 1.00": [
+            0.0,
+            3.6
+          ],
+          "Gain 2.40": [
+            0.0,
+            8.5
+          ]
+        },
+        "formats": [
+          "png",
+          "svg",
+          "pdf"
+        ],
+        "profile_limits": {
+          "Gain 0.45": [
+            0.0,
+            1.4
+          ],
+          "Gain 1.00": [
+            0.0,
+            3.0
+          ],
+          "Gain 2.40": [
+            0.0,
+            7.1
+          ]
+        },
+        "stem": "16_signal_scales__separate"
+      },
+      {
+        "color_limits": {
+          "Gain 0.45": [
+            0.0,
+            8.5
+          ],
+          "Gain 1.00": [
+            0.0,
+            8.5
+          ],
+          "Gain 2.40": [
+            0.0,
+            8.5
+          ]
+        },
+        "formats": [
+          "png",
+          "svg",
+          "pdf"
+        ],
+        "profile_limits": {
+          "Gain 0.45": [
+            0.0,
+            7.1
+          ],
+          "Gain 1.00": [
+            0.0,
+            7.1
+          ],
+          "Gain 2.40": [
+            0.0,
+            7.1
+          ]
+        },
+        "stem": "16_signal_scales__shared"
+      }
+    ],
+    "group_colors": {
+      "Broad": "#457DA8",
+      "Narrow": "#145A55",
+      "Paired": "#B59038"
+    },
+    "group_counts": {
+      "Broad": 80,
+      "Narrow": 80,
+      "Paired": 80
+    },
+    "group_source": "generated labels; 80 regions per pattern",
+    "id": "16_signal_scales",
+    "input_id_sha256": "33f4338520d940584242cb2816d82b32e9d2a66e7f714e41de2f94bac6139988",
+    "matrices_profiles_and_order_identical": true,
+    "matrix_sha256": {
+      "Gain 0.45": "3359ef5b47cdaa1177adebcf4869f4b789f506912bc4efa022c907b6acf5db98",
+      "Gain 1.00": "6bad6a3daa3c12935971fb873712f08436e1904ded5b67fed7ce377ab905d63b",
+      "Gain 2.40": "6e079ec3aaba293d6dcacd8fc3d48ee3138fcbe5056ef3afe5d12ceddff6bea7"
+    },
+    "n_bins": 101,
+    "n_regions": 240,
+    "ordering": "decreasing Gain 1.00 mean within known groups",
+    "panel_count": 3,
+    "panel_gains": [
+      0.45,
+      1.0,
+      2.4
+    ],
+    "position_unit": "kb",
+    "preparation_count": 1,
+    "profile_sha256": {
+      "Gain 0.45": "3ab8a701150a65f7867ee6a915fcb9b9c4c88e87db24fb900510decd798521ae",
+      "Gain 1.00": "3217e59141bb4b8db91bcf0ee03f3e6b8ad4dc5a1a8d22b4a7bdad4950894933",
+      "Gain 2.40": "e25ce6f610e3ec122541ed836bf89c456f9811c2af17da59499e854cf6db9f76"
+    },
+    "row_order_sha256": "ae2148c9dbd7aa5ed62a933d3e1992d9f05496345491b7b33f6bb360971bdb2c",
+    "same_prepared_object": true,
+    "scaling": "separate panel domains versus their shared unions; no data transformation",
+    "seed": 20261117,
+    "title": "Separate and shared scales on identical prepared data",
+    "window_bp": [
+      -5000,
+      5000
+    ],
+    "signal_unit": "arbitrary units",
+    "n_seeds": 1,
+    "source": "deterministic nonnegative synthetic region-by-position signals",
+    "profile_statistic": "arithmetic mean across group regions at each bin",
+    "uncertainty": "not estimated; illustrative data, no inferential claim",
+    "code": "16_signal_scales.py",
+    "code_sha256": "9558b2614c2eb2cdf6fba7a42bac40148d938d650c20a439301f9d80f535cee4"
+  }
+]

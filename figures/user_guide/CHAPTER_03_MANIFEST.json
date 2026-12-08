@@ -1,0 +1,298 @@
+[
+  {
+    "id": "03_ts_placement",
+    "title": "Attach context to the axis it describes",
+    "figures": [
+      "03_ts_placement__bottom_right",
+      "03_ts_placement__top_left"
+    ],
+    "code": "code/03_ts_placement.py",
+    "synthetic": true
+  },
+  {
+    "id": "03_ts_simple",
+    "title": "Map metadata to explicit colours",
+    "figures": [
+      "03_ts_simple__metadata",
+      "03_ts_simple__reordered"
+    ],
+    "code": "code/03_ts_simple.py",
+    "synthetic": true
+  },
+  {
+    "id": "03_ts_matrix",
+    "title": "Share a colour scale across related metadata columns",
+    "figures": [
+      "03_ts_matrix__matrix"
+    ],
+    "code": "code/03_ts_matrix.py",
+    "synthetic": true
+  },
+  {
+    "id": "03_ts_symbols",
+    "title": "Overlay symbols on a simple track",
+    "figures": [
+      "03_ts_symbols__symbols"
+    ],
+    "code": "code/03_ts_symbols.py",
+    "synthetic": true
+  },
+  {
+    "id": "03_ts_empty",
+    "title": "Reserve space before adding a drawing rule",
+    "figures": [
+      "03_ts_empty__reserved",
+      "03_ts_empty__zoom"
+    ],
+    "code": "code/03_ts_empty.py",
+    "synthetic": true
+  },
+  {
+    "id": "03_ts_block_labels",
+    "title": "Name groups in their own band",
+    "figures": [
+      "03_ts_block_labels__automatic",
+      "03_ts_block_labels__named"
+    ],
+    "code": "code/03_ts_block_labels.py",
+    "synthetic": true
+  },
+  {
+    "id": "03_ts_block_panels",
+    "title": "Use group blocks as plotting regions",
+    "figures": [
+      "03_ts_block_panels__panels"
+    ],
+    "code": "code/03_ts_block_panels.py",
+    "synthetic": true
+  },
+  {
+    "id": "03_ts_images",
+    "title": "Put small local images beside observations",
+    "figures": [
+      "03_ts_images__objects",
+      "03_ts_images__paths"
+    ],
+    "code": "code/03_ts_images.py",
+    "synthetic": true
+  },
+  {
+    "id": "03_ts_points",
+    "title": "Compare measurements with point tracks",
+    "figures": [
+      "03_ts_points__series",
+      "03_ts_points__single"
+    ],
+    "code": "code/03_ts_points.py",
+    "synthetic": true
+  },
+  {
+    "id": "03_ts_lines",
+    "title": "Show trends while respecting breaks and missing runs",
+    "figures": [
+      "03_ts_lines__segments",
+      "03_ts_lines__smooth"
+    ],
+    "code": "code/03_ts_lines.py",
+    "synthetic": true
+  },
+  {
+    "id": "03_ts_bars",
+    "title": "Separate totals, components and side-by-side bars",
+    "figures": [
+      "03_ts_bars__beside",
+      "03_ts_bars__proportions",
+      "03_ts_bars__signed",
+      "03_ts_bars__stacked"
+    ],
+    "code": "code/03_ts_bars.py",
+    "synthetic": true
+  },
+  {
+    "id": "03_ts_boxes",
+    "title": "Keep replicate distributions visible",
+    "figures": [
+      "03_ts_boxes__column_matrix",
+      "03_ts_boxes__samples",
+      "03_ts_boxes__summary"
+    ],
+    "code": "code/03_ts_boxes.py",
+    "synthetic": true
+  },
+  {
+    "id": "03_ts_histograms",
+    "title": "Use explicit binning for comparable distributions",
+    "figures": [
+      "03_ts_histograms__bins"
+    ],
+    "code": "code/03_ts_histograms.py",
+    "synthetic": true
+  },
+  {
+    "id": "03_ts_densities",
+    "title": "Choose lines, violins or density colours",
+    "figures": [
+      "03_ts_densities__outline",
+      "03_ts_densities__strip",
+      "03_ts_densities__violin"
+    ],
+    "code": "code/03_ts_densities.py",
+    "synthetic": true
+  },
+  {
+    "id": "03_ts_ridges",
+    "title": "Layer distribution profiles within group boundaries",
+    "figures": [
+      "03_ts_ridges__compact",
+      "03_ts_ridges__overlap"
+    ],
+    "code": "code/03_ts_ridges.py",
+    "synthetic": true
+  },
+  {
+    "id": "03_ts_horizons",
+    "title": "Fold signed profiles into compact bands",
+    "figures": [
+      "03_ts_horizons__normalised",
+      "03_ts_horizons__shared"
+    ],
+    "code": "code/03_ts_horizons.py",
+    "synthetic": true
+  },
+  {
+    "id": "03_ts_text",
+    "title": "Position readable item labels deliberately",
+    "figures": [
+      "03_ts_text__columns",
+      "03_ts_text__rows"
+    ],
+    "code": "code/03_ts_text.py",
+    "synthetic": true
+  },
+  {
+    "id": "03_ts_numeric",
+    "title": "Combine numbers with a measured bar scale",
+    "figures": [
+      "03_ts_numeric__percent",
+      "03_ts_numeric__signed"
+    ],
+    "code": "code/03_ts_numeric.py",
+    "synthetic": true
+  },
+  {
+    "id": "03_ts_custom",
+    "title": "Define category-specific native graphics",
+    "figures": [
+      "03_ts_custom__graphics"
+    ],
+    "code": "code/03_ts_custom.py",
+    "synthetic": true
+  },
+  {
+    "id": "03_ts_marks",
+    "title": "Label only selected observations",
+    "figures": [
+      "03_ts_marks__original",
+      "03_ts_marks__reverse"
+    ],
+    "code": "code/03_ts_marks.py",
+    "synthetic": true
+  },
+  {
+    "id": "03_ts_links",
+    "title": "Connect selected items to group panels",
+    "figures": [
+      "03_ts_links__panels"
+    ],
+    "code": "code/03_ts_links.py",
+    "synthetic": true
+  },
+  {
+    "id": "03_ts_textboxes",
+    "title": "Construct a measured native text box",
+    "figures": [
+      "03_ts_textboxes__box"
+    ],
+    "code": "code/03_ts_textboxes.py",
+    "synthetic": true
+  },
+  {
+    "id": "03_ts_group_text",
+    "title": "Attach notes to row groups",
+    "figures": [
+      "03_ts_group_text__centred",
+      "03_ts_group_text__linked"
+    ],
+    "code": "code/03_ts_group_text.py",
+    "synthetic": true
+  },
+  {
+    "id": "03_ts_summaries",
+    "title": "Summarise exactly the groups being shown",
+    "figures": [
+      "03_ts_summaries__categorical",
+      "03_ts_summaries__items",
+      "03_ts_summaries__numeric"
+    ],
+    "code": "code/03_ts_summaries.py",
+    "synthetic": true
+  },
+  {
+    "id": "03_ts_collections",
+    "title": "Assemble a small dashboard of aligned tracks",
+    "figures": [
+      "03_ts_collections__dashboard"
+    ],
+    "code": "code/03_ts_collections.py",
+    "synthetic": true
+  },
+  {
+    "id": "03_ts_sizes",
+    "title": "Distinguish band thickness from total canvas size",
+    "figures": [
+      "03_ts_sizes__individual",
+      "03_ts_sizes__total"
+    ],
+    "code": "code/03_ts_sizes.py",
+    "synthetic": true
+  },
+  {
+    "id": "03_ts_labels",
+    "title": "Separate annotation names from printed headings",
+    "figures": [
+      "03_ts_labels__names"
+    ],
+    "code": "code/03_ts_labels.py",
+    "synthetic": true
+  },
+  {
+    "id": "03_ts_operations",
+    "title": "Inspect, select, rename and reuse annotations",
+    "figures": [
+      "03_ts_operations__attached",
+      "03_ts_operations__legend",
+      "03_ts_operations__resized",
+      "03_ts_operations__standalone"
+    ],
+    "code": "code/03_ts_operations.py",
+    "synthetic": true
+  },
+  {
+    "id": "03_ts_factories",
+    "title": "Package an annotation rule as an ordinary Python function",
+    "figures": [
+      "03_ts_factories__factory"
+    ],
+    "code": "code/03_ts_factories.py",
+    "synthetic": true
+  },
+  {
+    "id": "03_ts_item_callback",
+    "title": "Draw one item at a time with explicit geometry",
+    "figures": [
+      "03_ts_item_callback__gauges"
+    ],
+    "code": "code/03_ts_item_callback.py",
+    "synthetic": true
+  }
+]

@@ -1,0 +1,227 @@
+# =============================================================================
+# ClusterMapPlotter – Example Configuration File
+# =============================================================================
+# Usage:
+#   from tilesig import HeatmapConfig
+#   cfg = HeatmapConfig.from_yaml("config.example.yaml")
+#   cm = ClusterMapPlotter(df=df, config=cfg, annotations=[...])
+#
+# Any parameter can be overridden with an explicit keyword argument:
+#   cm = ClusterMapPlotter(df=df, config=cfg, z_score=True)
+# This is an explicit demonstration preset, NOT the numerical default config.
+# Use HeatmapConfig() for defaults. YAML uses native field names; selected
+# R aliases (cluster_rows, use_raster, ...) belong to Heatmap(...), not YAML.
+# =============================================================================
+
+# Physical ComplexHeatmap-inspired appearance. Explicit pixel sizing below is
+# retained for this preset; set output_width: null and width_mm: 180 for mm sizing.
+style: complexheatmap
+dpi: 300
+width_mm: null
+
+# ---------------------------------------------------------------------------
+# CLUSTERING
+# ---------------------------------------------------------------------------
+
+# Number of column clusters (null retains native behavior, 1 = full dendrogram)
+col_split: 5
+
+# Number of row clusters (same native convention)
+row_split: 5
+
+# Enable row clustering
+row_cluster: true
+
+# Enable column clustering
+col_cluster: true
+
+# Clustering algorithm:
+#   auto           – Ward (≤3000 rows) or PCA+KMeans (>3000 rows)
+#   ward           – Ward + maxclust
+#   average        – UPGMA + maxclust
+#   complete       – Complete linkage + maxclust
+#   single         – Single linkage + maxclust
+#   kmeans         – MiniBatchKMeans
+#   pca_kmeans     – PCA(50) + MiniBatchKMeans (fast, large data)
+#   pca_ward       – PCA(50) + Ward linkage (fast, dendrogram ordering)
+#   ward_dynamic   – Ward + dynamic tree cut
+#   average_dynamic– Average + dynamic tree cut
+#   single_dynamic – Single + dynamic tree cut
+cluster_method: pca_ward
+
+# Between-block ordering:
+#   None / dendrogram          – natural dendrogram order
+#   cluster_between_groups     – hierarchical clustering of block means
+#   avg / avg_desc             – sort by mean (ascending / descending)
+#   median / median_desc       – sort by median
+cluster_order: cluster_between_groups
+
+# Show the automatic between-block dendrogram. With the retained low-level
+# ordering path this also gates its legacy within-block tree work. Explicit
+# within_block_order below is independent of drawing visibility.
+cluster_dendrogram: true
+
+# Legacy within-block ordering method:
+#   hierarchical      – fastcluster.linkage on full block
+#   pca_hierarchical  – PCA(50) + linkage (faster for wide blocks)
+#   avg               – sort by mean
+#   median            – sort by median
+#   mean              – alias for avg
+dendrogram_mode: mean
+
+# New within-block policy: null retains the entry point's default policy.
+# Public Heatmap(ordering="auto") selects local SVD on eligible numeric splits;
+# low-level ClusterMapPlotter retains its legacy policy when this is null.
+# Explicit choices: auto, input (source order), svd, hierarchical.
+# Axis-specific values override the common setting.
+within_block_order: null
+row_within_block_order: null
+column_within_block_order: null
+
+# KMeans initializations ('auto' = 1, or int)
+kmeans_n_init: 1
+
+# Random seed for reproducibility
+random_state: 42
+
+# Use sparse matrix internally (None = auto-detect >50% zeros)
+use_sparse: null
+
+# MiniBatchKMeans batch size (None = auto: 4096 rows / 1024 cols)
+kmeans_batch_size: null
+
+# Use the WSL GPU bridge for exact Ward/complete distances
+# (None = auto; the GPU path also requires a large matrix, see below)
+use_gpu: null
+
+# Minimum item count before the GPU path is attempted
+gpu_min_items: 5000
+
+# Minimum n*n*d before the GPU path is attempted (CPU distances below this
+# are already cheap enough that the GPU startup overhead would not pay off)
+gpu_min_work: 3.0e10
+
+# ---------------------------------------------------------------------------
+# LAYOUT / DISPLAY
+# ---------------------------------------------------------------------------
+
+# Canvas width in pixels
+output_width: 3000
+
+# Aspect ratio (float or string, e.g. '3:4', '16:9', 'portrait', 'landscape')
+aspect_ratio: '3:4'
+
+# Gap multiplier between column clusters
+col_split_gap: 0.5
+
+# Gap multiplier between row clusters (0.5 = same as the column/annotation gap)
+row_split_gap: 0.5
+
+# Show row dendrogram
+row_dendro: false
+
+# Show column dendrogram
+col_dendro: false
+
+# Independently select the row/column representation: auto, none, groups, items.
+# The row_dendro/col_dendro switches above can hide either selected tree.
+row_dendrogram: auto
+column_dendrogram: auto
+split_dendrogram: groups
+
+# Automatic item trees use this inclusive retained-source-item limit separately
+# for each unsplit axis. Zero disables them; split axes still default to groups.
+auto_dendrogram_max_items: 100
+
+# Item tree relationship to the selected order: auto, preserve, tree.
+item_dendrogram_order: auto
+row_item_dendrogram_order: null
+column_item_dendrogram_order: null
+
+# Native physical tree-band sizes in millimetres (not Heatmap's R-style aliases).
+row_dend_width_mm: 6
+column_dend_height_mm: 6
+
+# Dendrogram height power transform (0–1, 1 = linear)
+dendro_power: 1.0
+
+# Display row labels
+show_rownames: false
+
+# Display column labels
+show_colnames: false
+
+# Show rotated cluster names above annotations
+show_cluster_labels: true
+
+# Cluster label font size (None = auto-scale from the rendered heatmap)
+cluster_label_fontsize: null
+
+# Column name used for filtering
+label: values
+
+# ---------------------------------------------------------------------------
+# COLOURING
+# ---------------------------------------------------------------------------
+
+# Matplotlib colormap name (e.g. 'seismic', 'RdBu_r', 'vlag', 'coolwarm') or custom Matplotlib colormap
+cmap: seismic
+
+# Apply row-wise z-score normalisation
+z_score: false
+
+# Symmetric color range around zero
+symmetric: false
+
+# Fixed color scale minimum (None = auto)
+vmin: null
+
+# Fixed color scale maximum (None = auto)
+vmax: null
+
+# Percentile clipping for z-score outlier handling (0 = no clipping)
+z_clip_percentile: 1.0
+
+# ---------------------------------------------------------------------------
+# BORDERS / RASTERISATION
+# ---------------------------------------------------------------------------
+
+# Per-cell border lines
+heatmap_element_border: false
+
+# Cell border color
+heatmap_element_border_color: '#000000'
+
+# Cell border width
+heatmap_element_border_width: 0.5
+
+# Cluster block border width (0 = none)
+cluster_border_width: 1
+
+# Embed PNG blocks instead of vector rects (smaller file, better for large data)
+rasterized: true
+
+# PNG compression level (0–9, None = auto)
+png_compression: null
+
+# ---------------------------------------------------------------------------
+# COMPRESSION (downsampling large matrices)
+# ---------------------------------------------------------------------------
+
+# Row compression factor (1 = no compression)
+row_compression: 1
+
+# Column compression factor
+col_compression: 1
+
+# ---------------------------------------------------------------------------
+# FONT SIZES (None = automatic scaling)
+# ---------------------------------------------------------------------------
+# Every text element auto-scales with the rendered heatmap size unless an
+# explicit value is given here (or on the annotation). Explicit sizes are used
+# verbatim and are never rescaled.
+
+row_fontsize: null
+col_fontsize: null
+legend_fontsize: null
+scoring_fontsize: null

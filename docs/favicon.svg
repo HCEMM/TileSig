@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="90mm"
+   height="90mm"
+   viewBox="0 0 90 90"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="new_favicon_tilesig.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.1411827"
+     inkscape:cx="396.51847"
+     inkscape:cy="421.05442"
+     inkscape:window-width="2560"
+     inkscape:window-height="1531"
+     inkscape:window-x="3440"
+     inkscape:window-y="77"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="g7"
+       transform="matrix(3.7287287,0,0,3.7287287,-243.74851,-413.25785)">
+      <rect
+         style="fill:#cb5c03;fill-opacity:1;stroke-width:0.110596;stroke-dasharray:0.110596, 0.221192"
+         id="rect6"
+         width="10.656281"
+         height="10.656281"
+         x="78.364655"
+         y="111.31715"
+         rx="1"
+         ry="1" />
+      <rect
+         style="fill:#7973f7;fill-opacity:1;stroke-width:0.110596;stroke-dasharray:0.110596, 0.221192"
+         id="rect6-3"
+         width="10.656281"
+         height="10.656281"
+         x="78.364655"
+         y="123.82501"
+         rx="1"
+         ry="1" />
+      <g
+         id="g6"
+         transform="translate(-43.513069)">
+        <rect
+           style="fill:#1b0b5a;fill-opacity:1;stroke-width:0.110596;stroke-dasharray:0.110596, 0.221192"
+           id="rect6-5"
+           width="10.656281"
+           height="10.656281"
+           x="109.36986"
+           y="123.82501"
+           rx="1"
+           ry="1" />
+        <rect
+           style="fill:#c7a4f9;fill-opacity:1;stroke-width:0.110596;stroke-dasharray:0.110596, 0.221192"
+           id="rect6-30"
+           width="10.656281"
+           height="10.656281"
+           x="109.36986"
+           y="111.31715"
+           rx="1"
+           ry="1" />
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,4 @@
+interface:
+  display_name: "TileSig"
+  short_description: "Write and verify native TileSig heatmap code"
+  default_prompt: "Use $tilesig to build a native heatmap from my matrix and metadata."

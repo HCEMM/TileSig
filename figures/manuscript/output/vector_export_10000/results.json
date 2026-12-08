@@ -1,0 +1,1606 @@
+{
+  "matrix_sha256": "e0379646bb2aee6a08e05e04edcaec422b29a9a86d29e7a25a4a0d364ac0918c",
+  "timing": "Setup and export through file close after loading the matrix. All outputs were native, seekable files backed by memory with no outer compression.",
+  "format_settings": {
+    "R": "grDevices pdf and svg, use_raster toggled, raster_by_magick=FALSE, raster_resize_mat=FALSE",
+    "SignalMap": "Heatmap, native save, rasterized toggled",
+    "PyComplexHeatmap": "ClusterMapPlotter, Matplotlib savefig, rasterized toggled"
+  },
+  "cases_10000": {
+    "py_pdf_raster": {
+      "engine": "py",
+      "engine_label": "PyComplexHeatmap",
+      "format": "pdf",
+      "rasterized": true,
+      "matrix_shape": [
+        10000,
+        10000
+      ],
+      "body_px": [
+        2048,
+        2048
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": 278,
+      "output_budget_bytes": 28991029248,
+      "worker_wall_s": 21.420266615999935,
+      "peak_rss_mib": 10507.24609375,
+      "total_s": 20.26759341700017,
+      "save_s": 13.89407444599965,
+      "package_version": "1.8.5",
+      "runtime_version": "3.12.3",
+      "effective_dtype": "float32",
+      "exact_unclustered_order": true,
+      "status": "success",
+      "file_bytes": 4023077
+    },
+    "py_pdf_vector": {
+      "engine": "py",
+      "engine_label": "PyComplexHeatmap",
+      "format": "pdf",
+      "rasterized": false,
+      "matrix_shape": [
+        10000,
+        10000
+      ],
+      "body_px": [
+        2048,
+        2048
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": null,
+      "memory_budget_bytes": 55000000000,
+      "worker_wall_s": 922.2491566539993,
+      "observed_rss_peak_bytes": 54472871936,
+      "observed_worker_and_output_peak_bytes": 55000227840,
+      "status": "memory_limit",
+      "returncode": -9,
+      "unclosed_output_bytes": 527354774,
+      "log_tail": ""
+    },
+    "py_svg_raster": {
+      "engine": "py",
+      "engine_label": "PyComplexHeatmap",
+      "format": "svg",
+      "rasterized": true,
+      "matrix_shape": [
+        10000,
+        10000
+      ],
+      "body_px": [
+        2048,
+        2048
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": 278,
+      "output_budget_bytes": 28991029248,
+      "worker_wall_s": 21.772166093000124,
+      "peak_rss_mib": 10507.55859375,
+      "total_s": 20.426839308000126,
+      "save_s": 14.21677442300006,
+      "package_version": "1.8.5",
+      "runtime_version": "3.12.3",
+      "effective_dtype": "float32",
+      "exact_unclustered_order": true,
+      "status": "success",
+      "file_bytes": 17620591
+    },
+    "py_svg_vector": {
+      "engine": "py",
+      "engine_label": "PyComplexHeatmap",
+      "format": "svg",
+      "rasterized": false,
+      "matrix_shape": [
+        10000,
+        10000
+      ],
+      "body_px": [
+        2048,
+        2048
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": null,
+      "memory_budget_bytes": 55000000000,
+      "worker_wall_s": 552.4546301359997,
+      "observed_rss_peak_bytes": 52967870464,
+      "observed_worker_and_output_peak_bytes": 55000743936,
+      "status": "memory_limit",
+      "returncode": -9,
+      "unclosed_output_bytes": 2032872313,
+      "log_tail": ""
+    },
+    "r_pdf_raster": {
+      "engine": "r",
+      "engine_label": "R ComplexHeatmap",
+      "format": "pdf",
+      "rasterized": true,
+      "matrix_shape": [
+        10000,
+        10000
+      ],
+      "body_px": [
+        2048,
+        2048
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": 278,
+      "output_budget_bytes": 28991029248,
+      "worker_wall_s": 92.74398680799914,
+      "peak_rss_mib": 15040.60546875,
+      "total_s": 89.139,
+      "save_s": 89.105,
+      "package_version": "2.25.3",
+      "runtime_version": "4.3.3",
+      "effective_dtype": "float64",
+      "exact_unclustered_order": true,
+      "status": "success",
+      "file_bytes": 8246330
+    },
+    "r_pdf_vector": {
+      "engine": "r",
+      "engine_label": "R ComplexHeatmap",
+      "format": "pdf",
+      "rasterized": false,
+      "matrix_shape": [
+        10000,
+        10000
+      ],
+      "body_px": [
+        2048,
+        2048
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": 278,
+      "output_budget_bytes": 28991029248,
+      "worker_wall_s": 137.25222249699982,
+      "peak_rss_mib": 15034.34765625,
+      "total_s": 133.702,
+      "save_s": 133.669,
+      "package_version": "2.25.3",
+      "runtime_version": "4.3.3",
+      "effective_dtype": "float64",
+      "exact_unclustered_order": true,
+      "status": "success",
+      "file_bytes": 135134642
+    },
+    "r_svg_raster": {
+      "engine": "r",
+      "engine_label": "R ComplexHeatmap",
+      "format": "svg",
+      "rasterized": true,
+      "matrix_shape": [
+        10000,
+        10000
+      ],
+      "body_px": [
+        2048,
+        2048
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": 278,
+      "output_budget_bytes": 28991029248,
+      "worker_wall_s": 90.59296061700024,
+      "peak_rss_mib": 15044.9609375,
+      "total_s": 86.883,
+      "save_s": 86.844,
+      "package_version": "2.25.3",
+      "runtime_version": "4.3.3",
+      "effective_dtype": "float64",
+      "exact_unclustered_order": true,
+      "status": "success",
+      "file_bytes": 15693434
+    },
+    "r_svg_vector": {
+      "engine": "r",
+      "engine_label": "R ComplexHeatmap",
+      "format": "svg",
+      "rasterized": false,
+      "matrix_shape": [
+        10000,
+        10000
+      ],
+      "body_px": [
+        2048,
+        2048
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": null,
+      "memory_budget_bytes": 55000000000,
+      "worker_wall_s": 81.97314337099942,
+      "observed_rss_peak_bytes": 55060414464,
+      "observed_worker_and_output_peak_bytes": 55060414464,
+      "status": "memory_limit",
+      "returncode": -9,
+      "unclosed_output_bytes": 0,
+      "log_tail": ""
+    },
+    "signalmap_pdf_raster": {
+      "engine": "signalmap",
+      "engine_label": "SignalMap",
+      "format": "pdf",
+      "rasterized": true,
+      "matrix_shape": [
+        10000,
+        10000
+      ],
+      "body_px": [
+        2048,
+        2048
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": 278,
+      "output_budget_bytes": 28991029248,
+      "worker_wall_s": 3.416144014000565,
+      "peak_rss_mib": 1865.08203125,
+      "total_s": 2.127514490000067,
+      "save_s": 1.9421568080006182,
+      "package_version": "0.1.0.dev0",
+      "runtime_version": "3.12.3",
+      "effective_dtype": "float32",
+      "exact_unclustered_order": true,
+      "status": "success",
+      "file_bytes": 8019467
+    },
+    "signalmap_pdf_vector": {
+      "engine": "signalmap",
+      "engine_label": "SignalMap",
+      "format": "pdf",
+      "rasterized": false,
+      "matrix_shape": [
+        10000,
+        10000
+      ],
+      "body_px": [
+        2048,
+        2048
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": null,
+      "memory_budget_bytes": 55000000000,
+      "worker_wall_s": 1561.6940159779997,
+      "observed_rss_peak_bytes": 55002800128,
+      "observed_worker_and_output_peak_bytes": 55002800128,
+      "status": "memory_limit",
+      "returncode": -9,
+      "unclosed_output_bytes": 0,
+      "log_tail": ""
+    },
+    "signalmap_svg_raster": {
+      "engine": "signalmap",
+      "engine_label": "SignalMap",
+      "format": "svg",
+      "rasterized": true,
+      "matrix_shape": [
+        10000,
+        10000
+      ],
+      "body_px": [
+        2048,
+        2048
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": 278,
+      "output_budget_bytes": 28991029248,
+      "worker_wall_s": 2.2652627159995973,
+      "peak_rss_mib": 1858.04296875,
+      "total_s": 0.9894398520000323,
+      "save_s": 0.8118162920000032,
+      "package_version": "0.1.0.dev0",
+      "runtime_version": "3.12.3",
+      "effective_dtype": "float32",
+      "exact_unclustered_order": true,
+      "status": "success",
+      "file_bytes": 27922395
+    },
+    "signalmap_svg_vector": {
+      "engine": "signalmap",
+      "engine_label": "SignalMap",
+      "format": "svg",
+      "rasterized": false,
+      "matrix_shape": [
+        10000,
+        10000
+      ],
+      "body_px": [
+        2048,
+        2048
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": 1200,
+      "output_budget_bytes": 28991029248,
+      "worker_wall_s": 518.4568450380002,
+      "peak_rss_mib": 20859.8046875,
+      "total_s": 516.8091694999994,
+      "save_s": 516.6231455949992,
+      "package_version": "0.1.0.dev0",
+      "runtime_version": "3.12.3",
+      "effective_dtype": "float32",
+      "exact_unclustered_order": true,
+      "status": "success",
+      "file_bytes": 9791580303
+    }
+  },
+  "attempts_10000": [
+    {
+      "engine": "py",
+      "engine_label": "PyComplexHeatmap",
+      "format": "pdf",
+      "rasterized": true,
+      "matrix_shape": [
+        10000,
+        10000
+      ],
+      "body_px": [
+        2048,
+        2048
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": 278,
+      "output_budget_bytes": 28991029248,
+      "worker_wall_s": 21.420266615999935,
+      "peak_rss_mib": 10507.24609375,
+      "total_s": 20.26759341700017,
+      "save_s": 13.89407444599965,
+      "package_version": "1.8.5",
+      "runtime_version": "3.12.3",
+      "effective_dtype": "float32",
+      "exact_unclustered_order": true,
+      "status": "success",
+      "file_bytes": 4023077,
+      "record": "runs/py_pdf_raster.json"
+    },
+    {
+      "engine": "py",
+      "engine_label": "PyComplexHeatmap",
+      "format": "pdf",
+      "rasterized": false,
+      "matrix_shape": [
+        10000,
+        10000
+      ],
+      "body_px": [
+        2048,
+        2048
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": 278,
+      "output_budget_bytes": 28991029248,
+      "worker_wall_s": 278.0768890009995,
+      "status": "time_limit",
+      "returncode": -9,
+      "unclosed_output_bytes": 46221051,
+      "log_tail": "",
+      "record": "runs/py_pdf_vector.json"
+    },
+    {
+      "engine": "py",
+      "engine_label": "PyComplexHeatmap",
+      "format": "svg",
+      "rasterized": true,
+      "matrix_shape": [
+        10000,
+        10000
+      ],
+      "body_px": [
+        2048,
+        2048
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": 278,
+      "output_budget_bytes": 28991029248,
+      "worker_wall_s": 21.772166093000124,
+      "peak_rss_mib": 10507.55859375,
+      "total_s": 20.426839308000126,
+      "save_s": 14.21677442300006,
+      "package_version": "1.8.5",
+      "runtime_version": "3.12.3",
+      "effective_dtype": "float32",
+      "exact_unclustered_order": true,
+      "status": "success",
+      "file_bytes": 17620591,
+      "record": "runs/py_svg_raster.json"
+    },
+    {
+      "engine": "py",
+      "engine_label": "PyComplexHeatmap",
+      "format": "svg",
+      "rasterized": false,
+      "matrix_shape": [
+        10000,
+        10000
+      ],
+      "body_px": [
+        2048,
+        2048
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": 278,
+      "output_budget_bytes": 28991029248,
+      "worker_wall_s": 183.054226708,
+      "status": "memory_guard",
+      "returncode": -9,
+      "unclosed_output_bytes": 0,
+      "log_tail": "",
+      "record": "runs/py_svg_vector.json"
+    },
+    {
+      "engine": "r",
+      "engine_label": "R ComplexHeatmap",
+      "format": "pdf",
+      "rasterized": true,
+      "matrix_shape": [
+        10000,
+        10000
+      ],
+      "body_px": [
+        2048,
+        2048
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": 278,
+      "output_budget_bytes": 28991029248,
+      "worker_wall_s": 92.74398680799914,
+      "peak_rss_mib": 15040.60546875,
+      "total_s": 89.139,
+      "save_s": 89.105,
+      "package_version": "2.25.3",
+      "runtime_version": "4.3.3",
+      "effective_dtype": "float64",
+      "exact_unclustered_order": true,
+      "status": "success",
+      "file_bytes": 8246330,
+      "record": "runs/r_pdf_raster.json"
+    },
+    {
+      "engine": "r",
+      "engine_label": "R ComplexHeatmap",
+      "format": "pdf",
+      "rasterized": false,
+      "matrix_shape": [
+        10000,
+        10000
+      ],
+      "body_px": [
+        2048,
+        2048
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": 278,
+      "output_budget_bytes": 28991029248,
+      "worker_wall_s": 137.25222249699982,
+      "peak_rss_mib": 15034.34765625,
+      "total_s": 133.702,
+      "save_s": 133.669,
+      "package_version": "2.25.3",
+      "runtime_version": "4.3.3",
+      "effective_dtype": "float64",
+      "exact_unclustered_order": true,
+      "status": "success",
+      "file_bytes": 135134642,
+      "record": "runs/r_pdf_vector.json"
+    },
+    {
+      "engine": "r",
+      "engine_label": "R ComplexHeatmap",
+      "format": "svg",
+      "rasterized": true,
+      "matrix_shape": [
+        10000,
+        10000
+      ],
+      "body_px": [
+        2048,
+        2048
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": 278,
+      "output_budget_bytes": 28991029248,
+      "worker_wall_s": 90.59296061700024,
+      "peak_rss_mib": 15044.9609375,
+      "total_s": 86.883,
+      "save_s": 86.844,
+      "package_version": "2.25.3",
+      "runtime_version": "4.3.3",
+      "effective_dtype": "float64",
+      "exact_unclustered_order": true,
+      "status": "success",
+      "file_bytes": 15693434,
+      "record": "runs/r_svg_raster.json"
+    },
+    {
+      "engine": "r",
+      "engine_label": "R ComplexHeatmap",
+      "format": "svg",
+      "rasterized": false,
+      "matrix_shape": [
+        10000,
+        10000
+      ],
+      "body_px": [
+        2048,
+        2048
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": 278,
+      "output_budget_bytes": 28991029248,
+      "worker_wall_s": 69.03314513799978,
+      "status": "memory_guard",
+      "returncode": -9,
+      "unclosed_output_bytes": 0,
+      "log_tail": "",
+      "record": "runs/r_svg_vector.json"
+    },
+    {
+      "engine": "signalmap",
+      "engine_label": "SignalMap",
+      "format": "pdf",
+      "rasterized": true,
+      "matrix_shape": [
+        10000,
+        10000
+      ],
+      "body_px": [
+        2048,
+        2048
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": 278,
+      "output_budget_bytes": 28991029248,
+      "worker_wall_s": 3.416144014000565,
+      "peak_rss_mib": 1865.08203125,
+      "total_s": 2.127514490000067,
+      "save_s": 1.9421568080006182,
+      "package_version": "0.1.0.dev0",
+      "runtime_version": "3.12.3",
+      "effective_dtype": "float32",
+      "exact_unclustered_order": true,
+      "status": "success",
+      "file_bytes": 8019467,
+      "record": "runs/signalmap_pdf_raster.json"
+    },
+    {
+      "engine": "signalmap",
+      "engine_label": "SignalMap",
+      "format": "pdf",
+      "rasterized": false,
+      "matrix_shape": [
+        10000,
+        10000
+      ],
+      "body_px": [
+        2048,
+        2048
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": 278,
+      "output_budget_bytes": 28991029248,
+      "worker_wall_s": 278.0738445240004,
+      "status": "time_limit",
+      "returncode": -9,
+      "unclosed_output_bytes": 0,
+      "log_tail": "",
+      "record": "runs/signalmap_pdf_vector.json"
+    },
+    {
+      "engine": "signalmap",
+      "engine_label": "SignalMap",
+      "format": "svg",
+      "rasterized": true,
+      "matrix_shape": [
+        10000,
+        10000
+      ],
+      "body_px": [
+        2048,
+        2048
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": 278,
+      "output_budget_bytes": 28991029248,
+      "worker_wall_s": 2.2652627159995973,
+      "peak_rss_mib": 1858.04296875,
+      "total_s": 0.9894398520000323,
+      "save_s": 0.8118162920000032,
+      "package_version": "0.1.0.dev0",
+      "runtime_version": "3.12.3",
+      "effective_dtype": "float32",
+      "exact_unclustered_order": true,
+      "status": "success",
+      "file_bytes": 27922395,
+      "record": "runs/signalmap_svg_raster.json"
+    },
+    {
+      "engine": "signalmap",
+      "engine_label": "SignalMap",
+      "format": "svg",
+      "rasterized": false,
+      "matrix_shape": [
+        10000,
+        10000
+      ],
+      "body_px": [
+        2048,
+        2048
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": 278,
+      "output_budget_bytes": 28991029248,
+      "worker_wall_s": 278.08150813999964,
+      "status": "time_limit",
+      "returncode": -9,
+      "unclosed_output_bytes": 0,
+      "log_tail": "",
+      "record": "runs/signalmap_svg_vector.json"
+    },
+    {
+      "engine": "signalmap",
+      "engine_label": "SignalMap",
+      "format": "svg",
+      "rasterized": false,
+      "matrix_shape": [
+        10000,
+        10000
+      ],
+      "body_px": [
+        2048,
+        2048
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": 1200,
+      "output_budget_bytes": 28991029248,
+      "worker_wall_s": 518.4568450380002,
+      "peak_rss_mib": 20859.8046875,
+      "total_s": 516.8091694999994,
+      "save_s": 516.6231455949992,
+      "package_version": "0.1.0.dev0",
+      "runtime_version": "3.12.3",
+      "effective_dtype": "float32",
+      "exact_unclustered_order": true,
+      "status": "success",
+      "file_bytes": 9791580303,
+      "record": "retry/signalmap_svg_vector.json"
+    },
+    {
+      "engine": "py",
+      "engine_label": "PyComplexHeatmap",
+      "format": "pdf",
+      "rasterized": false,
+      "matrix_shape": [
+        10000,
+        10000
+      ],
+      "body_px": [
+        2048,
+        2048
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": null,
+      "memory_budget_bytes": 55000000000,
+      "worker_wall_s": 922.2491566539993,
+      "observed_rss_peak_bytes": 54472871936,
+      "observed_worker_and_output_peak_bytes": 55000227840,
+      "status": "memory_limit",
+      "returncode": -9,
+      "unclosed_output_bytes": 527354774,
+      "log_tail": "",
+      "record": "retry55/py_pdf_vector.json"
+    },
+    {
+      "engine": "py",
+      "engine_label": "PyComplexHeatmap",
+      "format": "svg",
+      "rasterized": false,
+      "matrix_shape": [
+        10000,
+        10000
+      ],
+      "body_px": [
+        2048,
+        2048
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": null,
+      "memory_budget_bytes": 55000000000,
+      "worker_wall_s": 552.4546301359997,
+      "observed_rss_peak_bytes": 52967870464,
+      "observed_worker_and_output_peak_bytes": 55000743936,
+      "status": "memory_limit",
+      "returncode": -9,
+      "unclosed_output_bytes": 2032872313,
+      "log_tail": "",
+      "record": "retry55/py_svg_vector.json"
+    },
+    {
+      "engine": "r",
+      "engine_label": "R ComplexHeatmap",
+      "format": "svg",
+      "rasterized": false,
+      "matrix_shape": [
+        10000,
+        10000
+      ],
+      "body_px": [
+        2048,
+        2048
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": null,
+      "memory_budget_bytes": 55000000000,
+      "worker_wall_s": 81.97314337099942,
+      "observed_rss_peak_bytes": 55060414464,
+      "observed_worker_and_output_peak_bytes": 55060414464,
+      "status": "memory_limit",
+      "returncode": -9,
+      "unclosed_output_bytes": 0,
+      "log_tail": "",
+      "record": "retry55/r_svg_vector.json"
+    },
+    {
+      "engine": "signalmap",
+      "engine_label": "SignalMap",
+      "format": "pdf",
+      "rasterized": false,
+      "matrix_shape": [
+        10000,
+        10000
+      ],
+      "body_px": [
+        2048,
+        2048
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": null,
+      "memory_budget_bytes": 55000000000,
+      "worker_wall_s": 1561.6940159779997,
+      "observed_rss_peak_bytes": 55002800128,
+      "observed_worker_and_output_peak_bytes": 55002800128,
+      "status": "memory_limit",
+      "returncode": -9,
+      "unclosed_output_bytes": 0,
+      "log_tail": "",
+      "record": "retry55/signalmap_pdf_vector.json"
+    }
+  ],
+  "cases_1024": {
+    "signalmap_svg_raster": {
+      "engine": "signalmap",
+      "engine_label": "SignalMap",
+      "format": "svg",
+      "rasterized": true,
+      "matrix_shape": [
+        1024,
+        1024
+      ],
+      "body_px": [
+        210,
+        210
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": null,
+      "memory_budget_bytes": 55000000000,
+      "worker_wall_s": 1.3277899279983103,
+      "observed_rss_peak_bytes": 301879296,
+      "observed_worker_and_output_peak_bytes": 301879296,
+      "peak_rss_mib": 291.07421875,
+      "total_s": 0.12821892900137755,
+      "save_s": 0.1033357310006977,
+      "package_version": "0.1.0.dev0",
+      "runtime_version": "3.12.3",
+      "effective_dtype": "float32",
+      "exact_unclustered_order": true,
+      "status": "success",
+      "file_bytes": 300267
+    },
+    "r_svg_vector": {
+      "engine": "r",
+      "engine_label": "R ComplexHeatmap",
+      "format": "svg",
+      "rasterized": false,
+      "matrix_shape": [
+        1024,
+        1024
+      ],
+      "body_px": [
+        210,
+        210
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": null,
+      "memory_budget_bytes": 55000000000,
+      "worker_wall_s": 5.837416176000261,
+      "observed_rss_peak_bytes": 1646088192,
+      "observed_worker_and_output_peak_bytes": 1646088192,
+      "peak_rss_mib": 1571.63671875,
+      "total_s": 4.111,
+      "save_s": 4.075,
+      "package_version": "2.25.3",
+      "runtime_version": "4.3.3",
+      "effective_dtype": "float64",
+      "exact_unclustered_order": true,
+      "status": "success",
+      "file_bytes": 219966903
+    },
+    "py_pdf_raster": {
+      "engine": "py",
+      "engine_label": "PyComplexHeatmap",
+      "format": "pdf",
+      "rasterized": true,
+      "matrix_shape": [
+        1024,
+        1024
+      ],
+      "body_px": [
+        210,
+        210
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": null,
+      "memory_budget_bytes": 55000000000,
+      "worker_wall_s": 1.5112576259998605,
+      "observed_rss_peak_bytes": 318246912,
+      "observed_worker_and_output_peak_bytes": 318246912,
+      "peak_rss_mib": 314.6484375,
+      "total_s": 0.32005808200119645,
+      "save_s": 0.1972662219995982,
+      "package_version": "1.8.5",
+      "runtime_version": "3.12.3",
+      "effective_dtype": "float32",
+      "exact_unclustered_order": true,
+      "status": "success",
+      "file_bytes": 45128
+    },
+    "py_svg_vector": {
+      "engine": "py",
+      "engine_label": "PyComplexHeatmap",
+      "format": "svg",
+      "rasterized": false,
+      "matrix_shape": [
+        1024,
+        1024
+      ],
+      "body_px": [
+        210,
+        210
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": null,
+      "memory_budget_bytes": 55000000000,
+      "worker_wall_s": 32.219573963000585,
+      "observed_rss_peak_bytes": 903524352,
+      "observed_worker_and_output_peak_bytes": 1099583488,
+      "peak_rss_mib": 859.55078125,
+      "total_s": 31.14829075600028,
+      "save_s": 31.029106267000316,
+      "package_version": "1.8.5",
+      "runtime_version": "3.12.3",
+      "effective_dtype": "float32",
+      "exact_unclustered_order": true,
+      "status": "success",
+      "file_bytes": 196624010
+    },
+    "r_pdf_vector": {
+      "engine": "r",
+      "engine_label": "R ComplexHeatmap",
+      "format": "pdf",
+      "rasterized": false,
+      "matrix_shape": [
+        1024,
+        1024
+      ],
+      "body_px": [
+        210,
+        210
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": null,
+      "memory_budget_bytes": 55000000000,
+      "worker_wall_s": 3.725079324000035,
+      "observed_rss_peak_bytes": 516247552,
+      "observed_worker_and_output_peak_bytes": 516247552,
+      "peak_rss_mib": 490.9453125,
+      "total_s": 2.32,
+      "save_s": 2.286,
+      "package_version": "2.25.3",
+      "runtime_version": "4.3.3",
+      "effective_dtype": "float64",
+      "exact_unclustered_order": true,
+      "status": "success",
+      "file_bytes": 7629634
+    },
+    "signalmap_pdf_raster": {
+      "engine": "signalmap",
+      "engine_label": "SignalMap",
+      "format": "pdf",
+      "rasterized": true,
+      "matrix_shape": [
+        1024,
+        1024
+      ],
+      "body_px": [
+        210,
+        210
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": null,
+      "memory_budget_bytes": 55000000000,
+      "worker_wall_s": 1.7176335000003746,
+      "observed_rss_peak_bytes": 318046208,
+      "observed_worker_and_output_peak_bytes": 318046208,
+      "peak_rss_mib": 301.1015625,
+      "total_s": 0.3684810089998791,
+      "save_s": 0.3408970540003793,
+      "package_version": "0.1.0.dev0",
+      "runtime_version": "3.12.3",
+      "effective_dtype": "float32",
+      "exact_unclustered_order": true,
+      "status": "success",
+      "file_bytes": 89103
+    },
+    "py_pdf_vector": {
+      "engine": "py",
+      "engine_label": "PyComplexHeatmap",
+      "format": "pdf",
+      "rasterized": false,
+      "matrix_shape": [
+        1024,
+        1024
+      ],
+      "body_px": [
+        210,
+        210
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": null,
+      "memory_budget_bytes": 55000000000,
+      "worker_wall_s": 37.41479695599992,
+      "observed_rss_peak_bytes": 927944704,
+      "observed_worker_and_output_peak_bytes": 956698624,
+      "peak_rss_mib": 882.48828125,
+      "total_s": 36.25783206900087,
+      "save_s": 36.155634665001344,
+      "package_version": "1.8.5",
+      "runtime_version": "3.12.3",
+      "effective_dtype": "float32",
+      "exact_unclustered_order": true,
+      "status": "success",
+      "file_bytes": 28784753
+    },
+    "signalmap_svg_vector": {
+      "engine": "signalmap",
+      "engine_label": "SignalMap",
+      "format": "svg",
+      "rasterized": false,
+      "matrix_shape": [
+        1024,
+        1024
+      ],
+      "body_px": [
+        210,
+        210
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": null,
+      "memory_budget_bytes": 55000000000,
+      "worker_wall_s": 6.2114831899998535,
+      "observed_rss_peak_bytes": 499593216,
+      "observed_worker_and_output_peak_bytes": 613339136,
+      "peak_rss_mib": 514.22265625,
+      "total_s": 5.008198364999771,
+      "save_s": 4.982602131998647,
+      "package_version": "0.1.0.dev0",
+      "runtime_version": "3.12.3",
+      "effective_dtype": "float32",
+      "exact_unclustered_order": true,
+      "status": "success",
+      "file_bytes": 113745195
+    },
+    "r_svg_raster": {
+      "engine": "r",
+      "engine_label": "R ComplexHeatmap",
+      "format": "svg",
+      "rasterized": true,
+      "matrix_shape": [
+        1024,
+        1024
+      ],
+      "body_px": [
+        210,
+        210
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": null,
+      "memory_budget_bytes": 55000000000,
+      "worker_wall_s": 2.6847900259999733,
+      "observed_rss_peak_bytes": 467316736,
+      "observed_worker_and_output_peak_bytes": 467316736,
+      "peak_rss_mib": 443.55859375,
+      "total_s": 1.367,
+      "save_s": 1.331,
+      "package_version": "2.25.3",
+      "runtime_version": "4.3.3",
+      "effective_dtype": "float64",
+      "exact_unclustered_order": true,
+      "status": "success",
+      "file_bytes": 166275
+    },
+    "signalmap_pdf_vector": {
+      "engine": "signalmap",
+      "engine_label": "SignalMap",
+      "format": "pdf",
+      "rasterized": false,
+      "matrix_shape": [
+        1024,
+        1024
+      ],
+      "body_px": [
+        210,
+        210
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": null,
+      "memory_budget_bytes": 55000000000,
+      "worker_wall_s": 22.563071548998778,
+      "observed_rss_peak_bytes": 1169965056,
+      "observed_worker_and_output_peak_bytes": 1169965056,
+      "peak_rss_mib": 1178.16015625,
+      "total_s": 21.41264341799979,
+      "save_s": 21.384256006000214,
+      "package_version": "0.1.0.dev0",
+      "runtime_version": "3.12.3",
+      "effective_dtype": "float32",
+      "exact_unclustered_order": true,
+      "status": "success",
+      "file_bytes": 11267030
+    },
+    "r_pdf_raster": {
+      "engine": "r",
+      "engine_label": "R ComplexHeatmap",
+      "format": "pdf",
+      "rasterized": true,
+      "matrix_shape": [
+        1024,
+        1024
+      ],
+      "body_px": [
+        210,
+        210
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": null,
+      "memory_budget_bytes": 55000000000,
+      "worker_wall_s": 3.056925745000626,
+      "observed_rss_peak_bytes": 462176256,
+      "observed_worker_and_output_peak_bytes": 462176256,
+      "peak_rss_mib": 438.6640625,
+      "total_s": 1.249,
+      "save_s": 1.202,
+      "package_version": "2.25.3",
+      "runtime_version": "4.3.3",
+      "effective_dtype": "float64",
+      "exact_unclustered_order": true,
+      "status": "success",
+      "file_bytes": 90832
+    },
+    "py_svg_raster": {
+      "engine": "py",
+      "engine_label": "PyComplexHeatmap",
+      "format": "svg",
+      "rasterized": true,
+      "matrix_shape": [
+        1024,
+        1024
+      ],
+      "body_px": [
+        210,
+        210
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": null,
+      "memory_budget_bytes": 55000000000,
+      "worker_wall_s": 1.3409177369994723,
+      "observed_rss_peak_bytes": 314826752,
+      "observed_worker_and_output_peak_bytes": 314826752,
+      "peak_rss_mib": 314.65625,
+      "total_s": 0.2732671459998528,
+      "save_s": 0.15321742000014638,
+      "package_version": "1.8.5",
+      "runtime_version": "3.12.3",
+      "effective_dtype": "float32",
+      "exact_unclustered_order": true,
+      "status": "success",
+      "file_bytes": 187600
+    }
+  }
+}

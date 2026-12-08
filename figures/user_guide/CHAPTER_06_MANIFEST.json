@@ -1,0 +1,186 @@
+[
+  {
+    "id": "06_ts_lifecycle",
+    "title": "Register a drawing operation and replay it on export",
+    "figures": [
+      "06_ts_lifecycle__decorated",
+      "06_ts_lifecycle__original"
+    ],
+    "code": "code/06_ts_lifecycle.py",
+    "synthetic": true
+  },
+  {
+    "id": "06_ts_components",
+    "title": "Locate body, names, titles, trees and tracks",
+    "figures": [
+      "06_ts_components__component_atlas"
+    ],
+    "code": "code/06_ts_components.py",
+    "synthetic": true
+  },
+  {
+    "id": "06_ts_primitives",
+    "title": "Use a local coordinate system for simple marks",
+    "figures": [
+      "06_ts_primitives__normalized_marks"
+    ],
+    "code": "code/06_ts_primitives.py",
+    "synthetic": true
+  },
+  {
+    "id": "06_ts_measure",
+    "title": "Relate local fractions to physical dimensions",
+    "figures": [
+      "06_ts_measure__narrow",
+      "06_ts_measure__wide"
+    ],
+    "code": "code/06_ts_measure.py",
+    "synthetic": true
+  },
+  {
+    "id": "06_ts_data_frame",
+    "title": "Draw a custom trace in explicit data coordinates",
+    "figures": [
+      "06_ts_data_frame__explicit_data_trace"
+    ],
+    "code": "code/06_ts_data_frame.py",
+    "synthetic": true
+  },
+  {
+    "id": "06_ts_baseline",
+    "title": "Add a zero reference to an existing numeric track",
+    "figures": [
+      "06_ts_baseline__zero_reference"
+    ],
+    "code": "code/06_ts_baseline.py",
+    "synthetic": true
+  },
+  {
+    "id": "06_ts_identity",
+    "title": "Locate a source channel after clustering",
+    "figures": [
+      "06_ts_identity__source_id_target"
+    ],
+    "code": "code/06_ts_identity.py",
+    "synthetic": true
+  },
+  {
+    "id": "06_ts_slices",
+    "title": "Constrain a highlight to one final row-and-column tile",
+    "figures": [
+      "06_ts_slices__selected_tile"
+    ],
+    "code": "code/06_ts_slices.py",
+    "synthetic": true
+  },
+  {
+    "id": "06_ts_names",
+    "title": "Target visible names inside a selected slice",
+    "figures": [
+      "06_ts_names__selected_name_bands"
+    ],
+    "code": "code/06_ts_names.py",
+    "synthetic": true
+  },
+  {
+    "id": "06_ts_titles",
+    "title": "Identify a slice title even when another title is blank",
+    "figures": [
+      "06_ts_titles__slice_and_overall_titles"
+    ],
+    "code": "code/06_ts_titles.py",
+    "synthetic": true
+  },
+  {
+    "id": "06_ts_hierarchy",
+    "title": "Mark leaf-cluster spans on a displayed tree",
+    "figures": [
+      "06_ts_hierarchy__tree_cluster_spans"
+    ],
+    "code": "code/06_ts_hierarchy.py",
+    "synthetic": true
+  },
+  {
+    "id": "06_ts_annotation_slices",
+    "title": "Highlight just one context slice",
+    "figures": [
+      "06_ts_annotation_slices__selected_annotation_slices"
+    ],
+    "code": "code/06_ts_annotation_slices.py",
+    "synthetic": true
+  },
+  {
+    "id": "06_ts_qualified",
+    "title": "Use side-qualified names for repeated track labels",
+    "figures": [
+      "06_ts_qualified__qualified_track"
+    ],
+    "code": "code/06_ts_qualified.py",
+    "synthetic": true
+  },
+  {
+    "id": "06_ts_composition",
+    "title": "Decorate final components in either composition direction",
+    "figures": [
+      "06_ts_composition__horizontal",
+      "06_ts_composition__vertical"
+    ],
+    "code": "code/06_ts_composition.py",
+    "synthetic": true
+  },
+  {
+    "id": "06_ts_headings",
+    "title": "Reserve page space for independent annotation headings",
+    "figures": [
+      "06_ts_headings__reserved_headings"
+    ],
+    "code": "code/06_ts_headings.py",
+    "synthetic": true
+  },
+  {
+    "id": "06_ts_weighted",
+    "title": "Summarize a one-column view with duration weights",
+    "figures": [
+      "06_ts_weighted__duration_weighted_availability"
+    ],
+    "code": "code/06_ts_weighted.py",
+    "synthetic": true
+  },
+  {
+    "id": "06_ts_brackets",
+    "title": "Group rows with marks in a reserved side band",
+    "figures": [
+      "06_ts_brackets__rack_brackets"
+    ],
+    "code": "code/06_ts_brackets.py",
+    "synthetic": true
+  },
+  {
+    "id": "06_ts_quantiles",
+    "title": "Overlay distribution quantiles in value coordinates",
+    "figures": [
+      "06_ts_quantiles__sample_quantiles"
+    ],
+    "code": "code/06_ts_quantiles.py",
+    "synthetic": true
+  },
+  {
+    "id": "06_ts_extract",
+    "title": "Extract a component after applying its overlay",
+    "figures": [
+      "06_ts_extract__complete_figure"
+    ],
+    "code": "code/06_ts_extract.py",
+    "synthetic": true
+  },
+  {
+    "id": "06_ts_repeat",
+    "title": "Keep repeated exports and copying deterministic",
+    "figures": [
+      "06_ts_repeat__copied",
+      "06_ts_repeat__first"
+    ],
+    "code": "code/06_ts_repeat.py",
+    "synthetic": true
+  }
+]

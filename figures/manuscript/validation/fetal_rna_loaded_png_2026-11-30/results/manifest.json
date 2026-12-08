@@ -1,0 +1,28 @@
+{
+  "scope": "loaded_data_to_png",
+  "smoke": false,
+  "harness_sha256": {
+    "worker.py": "6a52ed5aea146991f5d52c9bc1a77908d6335ba7b2af882650e7c5389b743fc9",
+    "worker.R": "906ac3018201ec791849e98e364962b27a153d84776d03a20913dfe55bf38c07",
+    "run.py": "513ffacedd016e184a85f554ee1db5bd49e96baaa26f5f5f61495a246794dd6b"
+  },
+  "profiles_sha256": "275ca7bd8724f6d4de32210dcf4570329dabe4502ee512481dd709f0c4da8d6c",
+  "input_sha256": "77ed5013b3079f1dd9791ef2953a465f2830aac11df83f8f9aa7ff5afa6bb90a",
+  "matrix_sha256": {
+    "2400": "7332794b200ceecaef976eabc05c537d380fcf45f0b6c8735bc4b8bc1bc03302",
+    "10000": "98d246516b23f0b39bd1c28ac65bcbdf3747ae833e2cf01f9497b9789aa3ff25",
+    "50000": "6504f0f0f413396d2a06d5530b2194a10051d14f29c9efefe7361c179d82d49d",
+    "71752": "5bc214b0cbfe54bef48d243b4060b9790a12fce780d962b84775c6426b8ab039"
+  },
+  "timing": "Resident matrix and frozen profiles to closed PNG; in-window Ward, permutation application, annotations, render and encoding.",
+  "block_mean": "Disabled for all engines; archived class-stratified input preparation is outside the window.",
+  "memory": "Linux process VmHWM reset with clear_refs=5 at resident input boundary; MiB absolute, resident inputs included.",
+  "limits": {
+    "worker_seconds": 1200,
+    "min_available_gib": 8,
+    "min_disk_gib": 12,
+    "process_tree_max_rss_gib": 48
+  },
+  "cwd": "",
+  "python": ".venv/bin/python"
+}

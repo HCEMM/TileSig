@@ -10,6 +10,8 @@ rows and columns, add annotations, and export figures as **PNG, SVG or PDF**.
 **[User Guide and searchable API](https://tilesig.hcemm.eu)** ·
 **[bioRxiv preprint](https://doi.org/10.64898/2026.12.03.771100)**
 
+The GitHub repository is private; access is granted by its maintainers.
+
 ## 🐍 Python and 📊 RStudio
 
 Use TileSig directly in **Python scripts or Jupyter notebooks**, or call its

@@ -1,0 +1,410 @@
+{
+  "defaults": {
+    "engines": [
+      "tilesig",
+      "pycomplexheatmap",
+      "r_complexheatmap"
+    ],
+    "dataset_seeds": [
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007,
+      1008,
+      1009,
+      1010
+    ],
+    "schedule_seed": 9173,
+    "bootstrap_seed": 7301,
+    "repeats": 1,
+    "small_repeats": 1,
+    "families": [
+      "normal"
+    ],
+    "dtypes": [
+      "float32"
+    ],
+    "modes": [
+      "render_png"
+    ],
+    "task": "full_input",
+    "body_px": [
+      2048,
+      2048
+    ],
+    "dpi": 160,
+    "feature_levels": [
+      "L1"
+    ],
+    "annotation_counts": [
+      1
+    ],
+    "timeout_s": 180,
+    "memory_limit_mib": 32768,
+    "sample_interval_s": 0.02,
+    "threads": 2,
+    "max_canvas_pixels": 40000000,
+    "max_dimension": 12000,
+    "max_input_bytes": 4294967296,
+    "enable_stress": false,
+    "png_compression": 6,
+    "retry_failed": false,
+    "retain_inputs": false,
+    "family_parameters": {},
+    "cluster_axis": "rows",
+    "cluster_max_items": 1000
+  },
+  "profiles": {
+    "requested_sizes": {
+      "shapes": [
+        [
+          10,
+          10
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          1000,
+          1000
+        ],
+        [
+          2500,
+          2500
+        ],
+        [
+          5000,
+          5000
+        ],
+        [
+          10000,
+          10000
+        ]
+      ],
+      "dataset_seeds": [
+        1001
+      ]
+    },
+    "smoke": {
+      "shapes": [
+        [
+          10,
+          10
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          1000,
+          1000
+        ]
+      ],
+      "dataset_seeds": [
+        1001
+      ]
+    },
+    "scaling": {
+      "shapes": [
+        [
+          10,
+          10
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          50,
+          50
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          250,
+          250
+        ],
+        [
+          500,
+          500
+        ],
+        [
+          1000,
+          1000
+        ],
+        [
+          2500,
+          2500
+        ],
+        [
+          5000,
+          5000
+        ],
+        [
+          10000,
+          10000
+        ]
+      ],
+      "families": [
+        "uniform",
+        "normal"
+      ],
+      "small_repeats": 3
+    },
+    "shapes": {
+      "shapes": [
+        [
+          100,
+          1000
+        ],
+        [
+          1000,
+          100
+        ],
+        [
+          100,
+          10000
+        ],
+        [
+          10000,
+          100
+        ],
+        [
+          1000,
+          10000
+        ],
+        [
+          10000,
+          1000
+        ],
+        [
+          10000,
+          50000
+        ],
+        [
+          10000,
+          100000
+        ]
+      ]
+    },
+    "distributions": {
+      "shapes": [
+        [
+          100,
+          100
+        ],
+        [
+          1000,
+          1000
+        ],
+        [
+          5000,
+          5000
+        ]
+      ],
+      "families": [
+        "block_structured",
+        "zero_inflated",
+        "biological_like"
+      ],
+      "zero_fractions": [
+        0.9,
+        0.95,
+        0.99
+      ]
+    },
+    "repeatability": {
+      "shapes": [
+        [
+          100,
+          100
+        ],
+        [
+          1000,
+          1000
+        ],
+        [
+          10000,
+          10000
+        ]
+      ],
+      "repeats": 3
+    },
+    "features": {
+      "shapes": [
+        [
+          100,
+          100
+        ],
+        [
+          1000,
+          1000
+        ]
+      ],
+      "feature_levels": [
+        "L0",
+        "L1",
+        "L2",
+        "L3",
+        "L4",
+        "L5"
+      ],
+      "annotation_counts": [
+        1,
+        5,
+        10
+      ]
+    },
+    "resolution": {
+      "shapes": [
+        [
+          100,
+          100
+        ],
+        [
+          1000,
+          1000
+        ],
+        [
+          5000,
+          5000
+        ]
+      ],
+      "resolutions": [
+        1024,
+        2048,
+        4096
+      ],
+      "tasks": [
+        "full_input",
+        "common_mean_overview",
+        "cell_resolution"
+      ]
+    },
+    "matrix_options": {
+      "shapes": [[2500, 2500], [5000, 5000], [10000, 10000]],
+      "dataset_seeds": [1001],
+      "modes": ["read_to_png"],
+      "tasks": ["full_input", "common_mean_overview", "common_ordered", "common_ordered_mean_overview"]
+    },
+    "native_matrix_options": {
+      "shapes": [[10000, 10000]],
+      "dataset_seeds": [1001],
+      "engines": ["tilesig"],
+      "modes": ["read_to_png"],
+      "tasks": ["native_full_input", "native_mean_overview", "native_ordered", "native_ordered_mean_overview"]
+    },
+    "workflow": {
+      "shapes": [
+        [
+          100,
+          100
+        ],
+        [
+          1000,
+          1000
+        ],
+        [
+          10000,
+          10000
+        ]
+      ],
+      "modes": [
+        "read_to_png"
+      ],
+      "tasks": [
+        "full_input",
+        "common_mean_overview"
+      ]
+    },
+    "dtype": {
+      "shapes": [
+        [
+          100,
+          100
+        ],
+        [
+          1000,
+          1000
+        ]
+      ],
+      "dtypes": [
+        "float32",
+        "float64"
+      ]
+    },
+    "correctness": {
+      "shapes": [
+        [
+          10,
+          10
+        ]
+      ],
+      "families": [
+        "block_structured",
+        "edge_cases"
+      ],
+      "edge_variants": [
+        "constant",
+        "nan",
+        "extreme",
+        "negative"
+      ],
+      "dataset_seeds": [
+        1001
+      ]
+    },
+    "clustering": {
+      "shapes": [
+        [
+          100,
+          100
+        ],
+        [
+          250,
+          250
+        ],
+        [
+          500,
+          500
+        ],
+        [
+          1000,
+          1000
+        ]
+      ],
+      "modes": [
+        "clustering_only"
+      ],
+      "body_px": [
+        1024,
+        1024
+      ]
+    },
+    "stress": {
+      "shapes": [
+        [
+          20000,
+          20000
+        ],
+        [
+          50000,
+          50000
+        ],
+        [
+          100000,
+          100000
+        ]
+      ],
+      "dataset_seeds": [
+        1001
+      ]
+    }
+  }
+}

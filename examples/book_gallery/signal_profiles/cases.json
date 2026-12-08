@@ -1,0 +1,116 @@
+[
+  {
+    "id": "16_signal_single",
+    "title": "One signal and a pooled mean profile",
+    "purpose": "Start with one simulated signal and no supplied groups.",
+    "description": "A single signal contains 240 artificial regions. The rows are sorted by their arithmetic mean intensity and the upper curve summarizes all regions together. No pattern labels are supplied to the API.",
+    "settings": "1 panel; 240 regions; 101 bins at 100 bp spacing; −5 to +5 kb; order_by=\"Pooled signal\"; color 0–4 and profile 0–3.5 arbitrary units.",
+    "limit": "The upper curve is one arithmetic mean, not an individual region or a confidence interval. A pooled profile can conceal differences among the generated region patterns.",
+    "figures": [
+      "16_signal_single__single"
+    ],
+    "captions": {
+      "16_signal_single__single": "One simulated signal: 240 rows, a fixed ±5 kb window and one pooled mean curve."
+    }
+  },
+  {
+    "id": "16_signal_groups",
+    "title": "Known groups across three aligned signals",
+    "purpose": "Keep supplied groups, region order and scales common across panels.",
+    "description": "Three simulated signals share the same 240 region IDs. The synthetic Narrow, Broad and Paired labels define three blocks of 80 regions. Group curves and group titles use the same colors in all panels, with common color and profile ranges.",
+    "settings": "3 panels; 3 supplied groups × 80 regions; 101 bins; −5 to +5 kb; within-group mean-intensity sorting; shared color 0–4 and profiles 0–3.5 arbitrary units.",
+    "limit": "The labels describe patterns used to generate the data; they are not discovered biological classes. Shared scales permit numerical intensity comparison across these artificial panels.",
+    "figures": [
+      "16_signal_groups__shared"
+    ],
+    "captions": {
+      "16_signal_groups__shared": "Three aligned signals and three supplied synthetic pattern groups, with common numerical scales."
+    }
+  },
+  {
+    "id": "16_signal_windows",
+    "title": "Wide parent matrix and an exact centre crop",
+    "purpose": "Change the viewed region by selecting actual columns, with no re-binning.",
+    "description": "The wide view covers ±15 kb and includes simulated flanking signal. The narrow view selects exactly the existing columns between −3 and +3 kb. Both signals retain the wide-view region order, group assignments, 100 bp spacing and fixed display ranges.",
+    "settings": "2 panels; 240 regions; wide: 301 bins over ±15 kb; narrow: 61 existing bins over ±3 kb. Identical region order; color 0–4 and profiles 0–3.5 arbitrary units in both views.",
+    "limit": "The narrow data are a byte-identical central subset of the parent columns. This is an actual window crop, not a change of axis labels or bin width. Outside-window values disappear; the retained values do not change.",
+    "figures": [
+      "16_signal_windows__wide",
+      "16_signal_windows__narrow"
+    ],
+    "captions": {
+      "16_signal_windows__wide": "Wide parent view: −15 to +15 kb, 301 bins at 100 bp spacing, including synthetic flanking signal.",
+      "16_signal_windows__narrow": "Exact central crop: −3 to +3 kb, 61 original bins, with the same region order and numerical limits."
+    }
+  },
+  {
+    "id": "16_signal_kmeans",
+    "title": "K-means groups from region-level signal means",
+    "purpose": "Generate groups without passing the labels used in the simulation.",
+    "description": "The input rows are shuffled and only the three signal matrices are passed to the preparation function. K-means partitions the region-by-signal mean-intensity table into three groups; those groups and the resulting row order are then shared by every heatmap panel.",
+    "settings": "240 shuffled regions; 3 signals; 101 bins over ±5 kb; cluster=\"kmeans\"; n_clusters=3; standardize=True; random_state=17 (n_init=10). Shared original-unit display ranges.",
+    "limit": "Clustering uses one arithmetic bin mean per region and signal, not the full profile shape. Standardization affects only these clustering features. Displayed values remain in original arbitrary units; the generated clusters are not a validated biological taxonomy.",
+    "figures": [
+      "16_signal_kmeans__clusters"
+    ],
+    "captions": {
+      "16_signal_kmeans__clusters": "Three seed-controlled k-means groups, computed from signal means without supplied pattern labels."
+    }
+  },
+  {
+    "id": "16_signal_scales",
+    "title": "Separate and shared scales from one preparation",
+    "purpose": "Reuse one prepared result and change the comparison made by display scales.",
+    "description": "Three panels are exact multiplicative copies of one generated signal, with gains 0.45, 1.00 and 2.40. One prepared object supplies both views. The first uses separate color and profile domains; the second takes their shared unions. Matrices, group profiles and row order are identical between views.",
+    "settings": "One preparation; 240 regions; 3 supplied groups; 3 panels; 101 bins over ±5 kb. Both shared_color_scale and shared_profile_scale switch from False to True. All values remain unchanged.",
+    "limit": "Separate ranges emphasize within-panel pattern and can make different amplitudes look similar. Shared ranges show the simulated gain differences. Read both colorbars and numeric profile axes; rescaling a display is not data normalization.",
+    "figures": [
+      "16_signal_scales__separate",
+      "16_signal_scales__shared"
+    ],
+    "captions": {
+      "16_signal_scales__separate": "Separate color and profile ranges: similar within-panel patterns despite different numerical gains.",
+      "16_signal_scales__shared": "Shared ranges: the same prepared values expose the 0.45×, 1.00× and 2.40× gains on common axes."
+    }
+  },
+  {
+    "id": "16_signal_paired_change",
+    "seed": 1506,
+    "title": "Trace where a paired signal moves",
+    "purpose": "Show the original measurements and their signed difference.",
+    "description": "A simulated pulse moves towards earlier positions in one group and later positions in the other. The script matches the follow-up to baseline by region and bin before subtracting. The three panels retain the same row order.",
+    "settings": "120 regions in two groups of 60, with 81 bins at 100 bp spacing over ±4 kb. The baseline and follow-up use 0–2 arbitrary units. The change panel uses a symmetric −2 to +2 scale centred at zero.",
+    "limit": "In the change panel, teal marks gains and rust marks losses. A pulse can lose signal at its old position and gain signal at its new position with the same underlying amplitude. Each curve averages the regions in its group at each bin.",
+    "figures": ["16_signal_paired_change__paired"],
+    "captions": {
+      "16_signal_paired_change__paired": "Baseline, follow-up and within-region change. The opposite shifts produce a pair of gain and loss bands."
+    }
+  },
+  {
+    "id": "16_signal_direction",
+    "seed": 1507,
+    "title": "Orient opposing signals to the same direction",
+    "purpose": "Reverse the bins of the rows recorded in the opposite direction.",
+    "description": "The forward and reverse groups were recorded on the same symmetric position grid. Reverse the bin values for the reverse rows before preparation so positive offsets in the second panel follow the direction of travel for both groups.",
+    "settings": "132 regions in two groups of 66, with 81 bins at 100 bp spacing over ±4 kb. Both panels use 0–1.8 arbitrary units for colours and profiles. The vertical rule marks the zero bin.",
+    "limit": "The pulse peaks appear on opposite sides of zero as recorded. Once oriented, both groups peak on the positive side. Simple row reversal gives this mapping because the bin grid is symmetric around zero.",
+    "figures": ["16_signal_direction__oriented"],
+    "captions": {
+      "16_signal_direction__oriented": "The same regions before and after orientation. The two group profiles peak on the same side after alignment."
+    }
+  },
+  {
+    "id": "16_signal_peak_order",
+    "seed": 1508,
+    "title": "Reveal the main pulse and its echo by sorting the rows",
+    "purpose": "Build an explicit order from the strongest bin of each region.",
+    "description": "The profiles contain a primary pulse and a weaker echo at a later offset. Compute the bin of the maximum observed value in each row and pass the region IDs in ascending peak order to row_order. Ties between regions at the same bin keep their original order.",
+    "settings": "144 regions and 129 bins at 50 bp spacing over ±3.2 kb. One pooled profile, a fixed heatmap range of 0–1.85 and a fixed curve range of 0–0.40 arbitrary units.",
+    "limit": "The diagonal describes peak positions across regions. The pooled mean curve stays identical after sorting. The maximum-bin rule uses the single dominant pulse in each synthetic row.",
+    "figures": ["16_signal_peak_order__input", "16_signal_peak_order__sorted"],
+    "captions": {
+      "16_signal_peak_order__input": "Input order: primary pulses occur at many positions and the pooled curve averages them.",
+      "16_signal_peak_order__sorted": "Peak order: the main pulse and its weaker echo form two parallel bands."
+    }
+  }
+]

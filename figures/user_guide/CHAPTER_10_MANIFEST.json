@@ -1,0 +1,67 @@
+[
+  {
+    "id": "11_ts_density",
+    "title": "Compare dwell-time distributions",
+    "figures": [
+      "11_ts_density__statistics",
+      "11_ts_density__ks"
+    ],
+    "code": "code/11_ts_density.py",
+    "synthetic": true
+  },
+  {
+    "id": "11_ts_frequency",
+    "title": "Compare histogram counts and shares",
+    "figures": [
+      "11_ts_frequency__counts",
+      "11_ts_frequency__shares"
+    ],
+    "code": "code/11_ts_frequency.py",
+    "synthetic": true
+  },
+  {
+    "id": "11_ts_exceedance",
+    "title": "Find which batches exceed a response-time threshold",
+    "figures": [
+      "11_ts_exceedance__response_times"
+    ],
+    "code": "code/11_ts_exceedance.py",
+    "synthetic": true
+  },
+  {
+    "id": "11_ts_summary",
+    "title": "Summarise six service queues",
+    "figures": [
+      "11_ts_summary__service_queues"
+    ],
+    "code": "code/11_ts_summary.py",
+    "synthetic": true
+  },
+  {
+    "id": "11_ts_paired",
+    "title": "Compare before and after by route",
+    "figures": [
+      "11_ts_paired__route_change"
+    ],
+    "code": "code/11_ts_paired.py",
+    "synthetic": true
+  },
+  {
+    "id": "11_ts_coverage",
+    "title": "Show rate and number of completed tests",
+    "figures": [
+      "11_ts_coverage__pass_rate"
+    ],
+    "code": "code/11_ts_coverage.py",
+    "synthetic": true
+  },
+  {
+    "id": "11_ts_inspection",
+    "title": "Compare inspection results and protocols",
+    "figures": [
+      "11_ts_inspection__protocols"
+    ],
+    "code": "code/11_ts_inspection.py",
+    "synthetic": true
+  }
+]

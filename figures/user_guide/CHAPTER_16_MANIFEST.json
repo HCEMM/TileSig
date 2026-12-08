@@ -1,0 +1,80 @@
+[
+  {
+    "id": "ide_pycharm",
+    "title": "PyCharm",
+    "figures": [],
+    "code": "code/ide_pycharm.py",
+    "synthetic": true,
+    "files": {
+      "code/ide_pycharm.py": "a458bc18be89b6bf79dad0cf511d1ae2bf29eb2326b6179fe783b0caaf63d95f",
+      "code/ide_common.py": "99a22d818860b1633969bbfa5a17482c9aad3a8dc721fe105fb85bad8b9102f0"
+    }
+  },
+  {
+    "id": "ide_rstudio",
+    "title": "RStudio",
+    "figures": [],
+    "code": "code/ide_rstudio.R",
+    "synthetic": true,
+    "files": {
+      "code/ide_rstudio.R": "71b25dc3537f82073c1fab4a5c6060ff754a49ad0dafc8ee96ed838a53e07341",
+      "code/ide_common.py": "99a22d818860b1633969bbfa5a17482c9aad3a8dc721fe105fb85bad8b9102f0"
+    }
+  },
+  {
+    "id": "ide_notebook",
+    "title": "Jupyter notebook",
+    "figures": [],
+    "code": "code/ide_notebook.ipynb",
+    "synthetic": true,
+    "files": {
+      "code/ide_notebook.ipynb": "0072f5dea9bab25b45451a0da443ff3a86ec24a54c0e7a8d7721b2627fd50e78",
+      "code/ide_common.py": "99a22d818860b1633969bbfa5a17482c9aad3a8dc721fe105fb85bad8b9102f0"
+    }
+  },
+  {
+    "id": "seurat_pbmc3k",
+    "title": "Seurat PBMC 3K from RStudio",
+    "code": "code/seurat_pbmc3k.R",
+    "synthetic": false,
+    "figures": [
+      "development_environments/seurat_pbmc3k/seurat_pbmc3k_top1000.png",
+      "development_environments/seurat_pbmc3k/seurat_pbmc3k_markers.png"
+    ],
+    "files": {
+      "code/seurat_pbmc3k.R": "0cc257ddb00fc315fe6a106bc814b8dcf94b7049df90f824bd666100521471cf",
+      "development_environments/seurat_pbmc3k/seurat_pbmc3k_top1000.png": "592ff0405512f2f142ef9e768fcb5939ee2fd9d8248602b7d721c7d9a980f57e",
+      "development_environments/seurat_pbmc3k/seurat_pbmc3k_top1000.pdf": "1bbce0fd4f97c7d0d8a0012585cee875aa0d3a245ef9482503022c9ca215d640",
+      "development_environments/seurat_pbmc3k/seurat_pbmc3k_top1000.svg": "aba931628931e5eea7098e511ed4356fd8181cb5ae646ce259245a91201e2645",
+      "development_environments/seurat_pbmc3k/seurat_pbmc3k_markers.png": "793a7854bfeda264b4e848869ced206abf2012669627dc47aa642d4b3f3a1d1a",
+      "development_environments/seurat_pbmc3k/seurat_pbmc3k_markers.pdf": "18fabfeb3057bf51794f41a70a5d812b1c8f2a500bdf3858e9cd2e3bd737bcfd",
+      "development_environments/seurat_pbmc3k/seurat_pbmc3k_markers.svg": "b0a8e6bb44ab746b99cfb28b97b15c1488432086bb64656733bada5dc1495888",
+      "development_environments/seurat_pbmc3k/seurat_pbmc3k_report.json": "9e55b8a47c11d18a70b50628537d9516c3c3f520ab6c01e8254b9bb5cde31ea6",
+      "development_environments/seurat_pbmc3k/cells.tsv": "1bdceb6f4a9f07129bac253b186bfdf269efbda9f9b2315726d5bf9ccd082593",
+      "development_environments/seurat_pbmc3k/genes.tsv": "2d20cd0a6fdd28653a09b67305089a3e9349ca48c9d38f95a7d3215bdadce0f4",
+      "development_environments/seurat_pbmc3k/large_genes.tsv": "a204c2d47e49aff1353f8ad0dafa80bba0fcaad8ef600c0d29c3ef11fe285f6e",
+      "development_environments/seurat_pbmc3k/sessionInfo.txt": "54ca5aab6447a07c373e11201948a0a0839da8e16872337f28dc7c0823817c7a",
+      "development_environments/seurat_pbmc3k/tilesig-seurat-pbmc3k.zip": "f3d5d203898382ecc00a106b908db20efe0895725747e5694b3ddb02e696f070"
+    }
+  },
+  {
+    "id": "bulk_geo_fpkm",
+    "title": "Bulk FPKM data.frames from RStudio",
+    "code": "code/bulk_geo_fpkm.R",
+    "synthetic": false,
+    "figures": [
+      "development_environments/bulk_geo_fpkm/bulk_geo_fpkm_top10000.png"
+    ],
+    "files": {
+      "code/bulk_geo_fpkm.R": "4d73e6d7cf85cdc5d91acb200f1cba09f64145b734de9cf3736cad599d752f40",
+      "development_environments/bulk_geo_fpkm/bulk_geo_fpkm_top10000.png": "ba460fd788c27a0d8f7308611ee16b4b4e0051a0b28a1741d0bea81f91a41aee",
+      "development_environments/bulk_geo_fpkm/bulk_geo_fpkm_top10000.pdf": "961edbb4ed4c1c090892a547d9585e11df43d3ff529bf781c87a456380fe0092",
+      "development_environments/bulk_geo_fpkm/bulk_geo_fpkm_top10000.svg": "949fed89072e85a5b7036c88f1c309559284dcf497f5584f1d52d9c6a52415fb",
+      "development_environments/bulk_geo_fpkm/bulk_geo_fpkm_report.json": "13d2ab903441badaf01e357afa8f726e83de4076265293c8453844c54e89ec31",
+      "development_environments/bulk_geo_fpkm/samples.tsv": "2b0355aa0e1d90f4e32731e56f91433df452dafe29d349a978d12431a26dc44c",
+      "development_environments/bulk_geo_fpkm/genes.tsv": "1d70290b9cd740c6d2b4f70b8dc09e21026c64e0246947652c07a3cb9199f600",
+      "development_environments/bulk_geo_fpkm/sessionInfo.txt": "9d881b7b520fcff048afac0c9034f437f931a42f7ca5d93088fdb55e9d5c89d5",
+      "development_environments/bulk_geo_fpkm/tilesig-bulk-geo-fpkm.zip": "79fa6230e453d25722a9ad20ea4d18d8424f2af76ef249702f119f6f48884556"
+    }
+  }
+]

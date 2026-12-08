@@ -1,0 +1,408 @@
+[
+  {
+    "id": "02_ts_scales",
+    "title": "Preserve a measurement scale or show relative profiles",
+    "sections": [
+      "2.1"
+    ],
+    "figures": [
+      "02_ts_scales__outliers",
+      "02_ts_scales__raw",
+      "02_ts_scales__zscore"
+    ],
+    "code": "code/02_ts_scales.py",
+    "synthetic": true
+  },
+  {
+    "id": "02_ts_categories",
+    "title": "QC states, missing values and discrete numbers",
+    "sections": [
+      "2.1"
+    ],
+    "figures": [
+      "02_ts_categories__numeric",
+      "02_ts_categories__states"
+    ],
+    "code": "code/02_ts_categories.py",
+    "synthetic": true
+  },
+  {
+    "id": "02_ts_colour_spaces",
+    "title": "Compare interpolation on one fixed scale",
+    "sections": [
+      "2.1"
+    ],
+    "figures": [
+      "02_ts_colour_spaces__body",
+      "02_ts_colour_spaces__cells",
+      "02_ts_colour_spaces__lab",
+      "02_ts_colour_spaces__rgb"
+    ],
+    "code": "code/02_ts_colour_spaces.py",
+    "synthetic": true
+  },
+  {
+    "id": "02_ts_titles",
+    "title": "Titles carry context and units",
+    "sections": [
+      "2.2"
+    ],
+    "figures": [
+      "02_ts_titles__placement",
+      "02_ts_titles__segments",
+      "02_ts_titles__styled"
+    ],
+    "code": "code/02_ts_titles.py",
+    "synthetic": true
+  },
+  {
+    "id": "02_ts_distances",
+    "title": "Choose a distance that matches the comparison",
+    "sections": [
+      "2.3",
+      "2.3.1"
+    ],
+    "figures": [
+      "02_ts_distances__categorical_distance",
+      "02_ts_distances__euclidean",
+      "02_ts_distances__kendall",
+      "02_ts_distances__pairwise",
+      "02_ts_distances__pearson",
+      "02_ts_distances__robust",
+      "02_ts_distances__spearman"
+    ],
+    "code": "code/02_ts_distances.py",
+    "synthetic": true
+  },
+  {
+    "id": "02_ts_linkage",
+    "title": "Select a hierarchy or supply a clustering function",
+    "sections": [
+      "2.3.2"
+    ],
+    "figures": [
+      "02_ts_linkage__average",
+      "02_ts_linkage__callable",
+      "02_ts_linkage__complete"
+    ],
+    "code": "code/02_ts_linkage.py",
+    "synthetic": true
+  },
+  {
+    "id": "02_ts_tree_style",
+    "title": "Control the tree separately from matrix values",
+    "sections": [
+      "2.3.3"
+    ],
+    "figures": [
+      "02_ts_tree_style__branches",
+      "02_ts_tree_style__heatmap"
+    ],
+    "code": "code/02_ts_tree_style.py",
+    "synthetic": true
+  },
+  {
+    "id": "02_ts_split_dendrogram",
+    "title": "Compare group and item dendrograms",
+    "sections": [
+      "2.3.3"
+    ],
+    "figures": [
+      "02_ts_split_dendrogram__compact",
+      "02_ts_split_dendrogram__expanded",
+      "02_ts_split_dendrogram__full"
+    ],
+    "code": "code/02_ts_split_dendrogram.py",
+    "synthetic": true
+  },
+  {
+    "id": "02_ts_within_block_order",
+    "title": "Compare local order and dendrogram display",
+    "sections": [
+      "2.3.6"
+    ],
+    "figures": [
+      "02_ts_within_block_order__01_split_input",
+      "02_ts_within_block_order__02_split_svd",
+      "02_ts_within_block_order__03_split_hierarchical",
+      "02_ts_within_block_order__04_split_full_preserve",
+      "02_ts_within_block_order__05_unsplit_hidden",
+      "02_ts_within_block_order__06_unsplit_preserve",
+      "02_ts_within_block_order__07_unsplit_tree",
+      "02_ts_within_block_order__08_automatic_threshold"
+    ],
+    "code": "code/02_ts_within_block_order.py",
+    "synthetic": true
+  },
+  {
+    "id": "02_ts_tree_rotation",
+    "title": "Rotate a tree without changing its merges",
+    "sections": [
+      "2.3.4"
+    ],
+    "figures": [
+      "02_ts_tree_rotation__original",
+      "02_ts_tree_rotation__weighted"
+    ],
+    "code": "code/02_ts_tree_rotation.py",
+    "synthetic": true
+  },
+  {
+    "id": "02_ts_orders",
+    "title": "Set the order by stable labels or zero-based positions",
+    "sections": [
+      "2.4"
+    ],
+    "figures": [
+      "02_ts_orders__manual"
+    ],
+    "code": "code/02_ts_orders.py",
+    "synthetic": true
+  },
+  {
+    "id": "02_ts_seriation",
+    "title": "Arrange similar neighbouring profiles",
+    "sections": [
+      "2.5"
+    ],
+    "figures": [
+      "02_ts_seriation__optimal"
+    ],
+    "code": "code/02_ts_seriation.py",
+    "synthetic": true
+  },
+  {
+    "id": "02_ts_labels",
+    "title": "Display labels are not source identifiers",
+    "sections": [
+      "2.6"
+    ],
+    "figures": [
+      "02_ts_labels__display"
+    ],
+    "code": "code/02_ts_labels.py",
+    "synthetic": true
+  },
+  {
+    "id": "02_ts_kmeans",
+    "title": "Reproducible repeated partitioning",
+    "sections": [
+      "2.7",
+      "2.7.1"
+    ],
+    "figures": [
+      "02_ts_kmeans__partitions"
+    ],
+    "code": "code/02_ts_kmeans.py",
+    "synthetic": true
+  },
+  {
+    "id": "02_ts_metadata_split",
+    "title": "Combine supplied categories and inferred groups",
+    "sections": [
+      "2.7.2"
+    ],
+    "figures": [
+      "02_ts_metadata_split__combined",
+      "02_ts_metadata_split__two_fields"
+    ],
+    "code": "code/02_ts_metadata_split.py",
+    "synthetic": true
+  },
+  {
+    "id": "02_ts_tree_cut",
+    "title": "Cut one global hierarchy into groups",
+    "sections": [
+      "2.7.3"
+    ],
+    "figures": [
+      "02_ts_tree_cut__cut"
+    ],
+    "code": "code/02_ts_tree_cut.py",
+    "synthetic": true
+  },
+  {
+    "id": "02_ts_slice_order",
+    "title": "Keep a deliberate group sequence or cluster group profiles",
+    "sections": [
+      "2.7.4"
+    ],
+    "figures": [
+      "02_ts_slice_order__profile",
+      "02_ts_slice_order__supplied"
+    ],
+    "code": "code/02_ts_slice_order.py",
+    "synthetic": true
+  },
+  {
+    "id": "02_ts_slice_titles",
+    "title": "Name each observed group",
+    "sections": [
+      "2.7.5"
+    ],
+    "figures": [
+      "02_ts_slice_titles__titles"
+    ],
+    "code": "code/02_ts_slice_titles.py",
+    "synthetic": true
+  },
+  {
+    "id": "02_ts_slice_style",
+    "title": "Style labels and titles without changing groups",
+    "sections": [
+      "2.7.6"
+    ],
+    "figures": [
+      "02_ts_slice_style__style"
+    ],
+    "code": "code/02_ts_slice_style.py",
+    "synthetic": true
+  },
+  {
+    "id": "02_ts_slice_gaps",
+    "title": "Make group boundaries explicit",
+    "sections": [
+      "2.7.7"
+    ],
+    "figures": [
+      "02_ts_slice_gaps__separated",
+      "02_ts_slice_gaps__touching",
+      "02_ts_slice_gaps__unequal"
+    ],
+    "code": "code/02_ts_slice_gaps.py",
+    "synthetic": true
+  },
+  {
+    "id": "02_ts_split_annotations",
+    "title": "Keep metadata aligned when the heatmap is split",
+    "sections": [
+      "2.7.8"
+    ],
+    "figures": [
+      "02_ts_split_annotations__tracks"
+    ],
+    "code": "code/02_ts_split_annotations.py",
+    "synthetic": true
+  },
+  {
+    "id": "02_ts_raster",
+    "title": "Control detail and numerical reduction explicitly",
+    "sections": [
+      "2.8"
+    ],
+    "figures": [
+      "02_ts_raster__maximum",
+      "02_ts_raster__mean",
+      "02_ts_raster__quality",
+      "02_ts_raster__sample",
+      "02_ts_raster__vector"
+    ],
+    "code": "code/02_ts_raster.py",
+    "synthetic": true
+  },
+  {
+    "id": "02_ts_area_raster",
+    "title": "Compare centre sampling and area-weighted averaging",
+    "sections": [
+      "2.8",
+      "2.8.1"
+    ],
+    "figures": [
+      "02_ts_area_raster__area",
+      "02_ts_area_raster__centre"
+    ],
+    "code": "code/02_ts_area_raster.py",
+    "synthetic": true
+  },
+  {
+    "id": "02_ts_cells",
+    "title": "Mark only measurements that pass a rule",
+    "sections": [
+      "2.9",
+      "2.9.1"
+    ],
+    "figures": [
+      "02_ts_cells__threshold"
+    ],
+    "code": "code/02_ts_cells.py",
+    "synthetic": true
+  },
+  {
+    "id": "02_ts_layers",
+    "title": "Add a group-level message with a slice callback",
+    "sections": [
+      "2.9.2"
+    ],
+    "figures": [
+      "02_ts_layers__groups",
+      "02_ts_layers__whole"
+    ],
+    "code": "code/02_ts_layers.py",
+    "synthetic": true
+  },
+  {
+    "id": "02_ts_dimensions",
+    "title": "Specify the heatmap body or the complete component",
+    "sections": [
+      "2.10"
+    ],
+    "figures": [
+      "02_ts_dimensions__body",
+      "02_ts_dimensions__component"
+    ],
+    "code": "code/02_ts_dimensions.py",
+    "synthetic": true
+  },
+  {
+    "id": "02_ts_export",
+    "title": "Build once and export three formats",
+    "sections": [
+      "2.11"
+    ],
+    "figures": [
+      "02_ts_export__blue_red",
+      "02_ts_export__teal"
+    ],
+    "code": "code/02_ts_export.py",
+    "synthetic": true
+  },
+  {
+    "id": "02_ts_extract",
+    "title": "Recover source order and a reusable tree",
+    "sections": [
+      "2.12"
+    ],
+    "figures": [
+      "02_ts_extract__hierarchy"
+    ],
+    "code": "code/02_ts_extract.py",
+    "synthetic": true
+  },
+  {
+    "id": "02_ts_subset",
+    "title": "Select an existing heatmap and retain aligned annotations",
+    "sections": [
+      "2.13"
+    ],
+    "figures": [
+      "02_ts_subset__parent",
+      "02_ts_subset__selection"
+    ],
+    "code": "code/02_ts_subset.py",
+    "synthetic": true
+  },
+  {
+    "id": "02_ts_axis_scaling",
+    "title": "Compare row and column scaling with native cell labels",
+    "sections": [
+      "2.1",
+      "2.1.1"
+    ],
+    "figures": [
+      "02_ts_axis_scaling__minmax",
+      "02_ts_axis_scaling__zscore"
+    ],
+    "code": "code/02_ts_axis_scaling.py",
+    "synthetic": true
+  }
+]

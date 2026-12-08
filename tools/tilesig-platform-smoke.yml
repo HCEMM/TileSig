@@ -1,0 +1,124 @@
+name: TileSig native platform smoke tests
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    name: ${{ matrix.runner.label }} / Python ${{ matrix.python }}
+    runs-on: ${{ matrix.runner.label }}
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        runner:
+          - {label: windows-2025, system: Windows, architecture: x64}
+          - {label: macos-15, system: Darwin, architecture: arm64}
+          - {label: macos-15-intel, system: Darwin, architecture: x64}
+        python: ['3.10', '3.12']
+    env:
+      PYTHONUTF8: '1'
+      MPLBACKEND: Agg
+      PIP_DISABLE_PIP_VERSION_CHECK: '1'
+
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@83679a892e2d95755f2dac6acb0bfd1e9ac5d548 # v6.1.0
+        with:
+          python-version: ${{ matrix.python }}
+          architecture: ${{ matrix.runner.architecture }}
+      - name: Install build and packaging checks
+        run: python -m pip install build twine
+      - name: Build distributions and test the installed wheel
+        shell: python
+        env:
+          EXPECTED_SYSTEM: ${{ matrix.runner.system }}
+          EXPECTED_ARCH: ${{ matrix.runner.architecture }}
+        run: |
+          import hashlib
+          import json
+          import os
+          from pathlib import Path
+          import platform
+          import shutil
+          import subprocess
+          import sys
+          import venv
+
+          workspace = Path(os.environ['GITHUB_WORKSPACE'])
+          work = Path(os.environ['RUNNER_TEMP']) / 'tilesig-platform'
+          work.mkdir()
+          dist = work / 'dist'
+          kit = work / 'test-kit'
+          environment = os.environ.copy()
+          for name in ('PYTHONPATH', 'PYTHONHOME'):
+              environment.pop(name, None)
+
+          system, machine = platform.system(), platform.machine()
+          architecture = {'amd64': 'x64', 'x86_64': 'x64', 'aarch64': 'arm64'}.get(machine.lower(), machine.lower())
+          report = {
+              'source_commit': os.environ['GITHUB_SHA'],
+              'platform': system,
+              'machine': machine,
+              'python': platform.python_version(),
+              'artifact_origin': 'built from the checked-out commit on this runner',
+              'status': 'failed',
+          }
+
+          stage = 'native_platform'
+          try:
+              if (system, architecture) != (os.environ['EXPECTED_SYSTEM'], os.environ['EXPECTED_ARCH']):
+                  raise RuntimeError(f'Unexpected native platform: {system} {machine}')
+
+              stage = 'build'
+              # By default build creates the sdist and uses it to build the wheel.
+              subprocess.run([sys.executable, '-m', 'build', '--outdir', str(dist)],
+                             cwd=workspace, env=environment, check=True)
+              wheel, = dist.glob('tilesig-*.whl')
+              sdist, = dist.glob('tilesig-*.tar.gz')
+              report['distributions'] = {
+                  path.name: hashlib.sha256(path.read_bytes()).hexdigest()
+                  for path in (wheel, sdist)
+              }
+
+              stage = 'metadata'
+              subprocess.run([sys.executable, '-m', 'twine', 'check', '--strict', str(wheel), str(sdist)],
+                             cwd=work, env=environment, check=True)
+
+              stage = 'install'
+              shutil.copytree(workspace / 'release' / 'test_kit', kit, ignore=shutil.ignore_patterns(
+                  '__pycache__', '.venv', 'test-results', 'example-output', 'packages'))
+              virtualenv = work / 'venv'
+              venv.EnvBuilder(with_pip=True).create(virtualenv)
+              python = virtualenv / ('Scripts/python.exe' if system == 'Windows' else 'bin/python')
+              subprocess.run([str(python), '-I', '-m', 'pip', 'install', f'{wheel}[h5ad]'],
+                             cwd=kit, env=environment, check=True)
+              subprocess.run([str(python), '-I', '-m', 'pip', 'check'], cwd=kit, env=environment, check=True)
+
+              stage = 'smoke'
+              subprocess.run([str(python), '-I', 'smoke_test.py'], cwd=kit, env=environment, check=True)
+              stage = 'examples'
+              subprocess.run([str(python), '-I', 'run_examples.py'], cwd=kit, env=environment, check=True)
+              report['status'] = 'passed'
+          finally:
+              if report['status'] == 'failed':
+                  report['failed_stage'] = stage
+              smoke_path = kit / 'test-results' / 'report.json'
+              if smoke_path.is_file():
+                  report['smoke'] = json.loads(smoke_path.read_text(encoding='utf-8'))
+              (work / 'platform-report.json').write_text(
+                  json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+
+      - name: Keep sanitized results for this workflow run
+        if: ${{ always() }}
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with:
+          name: tilesig-smoke-${{ matrix.runner.label }}-py${{ matrix.python }}
+          path: ${{ runner.temp }}/tilesig-platform/platform-report.json
+          if-no-files-found: ignore
+          retention-days: 14

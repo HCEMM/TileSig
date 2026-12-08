@@ -40,11 +40,11 @@ Source = "https://github.com/HCEMM/TileSig"
 Preprint = "https://doi.org/10.64898/2026.12.03.771100"
 
 [tool.setuptools]
-package-dir = {"" = "fast_pycomplexheatmap/vis_project-main/src"}
+package-dir = {"" = "src"}
 include-package-data = false
 
 [tool.setuptools.packages.find]
-where = ["fast_pycomplexheatmap/vis_project-main/src"]
+where = ["src"]
 include = ["tilesig*"]
 namespaces = false
 

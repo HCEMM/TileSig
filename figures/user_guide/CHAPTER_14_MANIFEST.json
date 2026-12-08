@@ -1,0 +1,49 @@
+[
+  {
+    "id": "15_ts_cell_size",
+    "title": "Use 7 \u00d7 5 mm cells in two independent exports",
+    "figures": [
+      "15_ts_cell_size__pilot",
+      "15_ts_cell_size__extended"
+    ],
+    "code": "code/15_ts_cell_size.py",
+    "synthetic": true
+  },
+  {
+    "id": "15_ts_reference_order",
+    "title": "Use the baseline order for six matched sensors",
+    "figures": [
+      "15_ts_reference_order__baseline",
+      "15_ts_reference_order__follow_up"
+    ],
+    "code": "code/15_ts_reference_order.py",
+    "synthetic": true
+  },
+  {
+    "id": "15_ts_scale_limits",
+    "title": "Distinguish measured zero, missing readings and off-scale values",
+    "figures": [
+      "15_ts_scale_limits__residuals"
+    ],
+    "code": "code/15_ts_scale_limits.py",
+    "synthetic": true
+  },
+  {
+    "id": "15_ts_bundle",
+    "title": "Share the figure and verify its metadata",
+    "figures": [
+      "15_ts_bundle__windows"
+    ],
+    "code": "code/15_ts_bundle.py",
+    "synthetic": true
+  },
+  {
+    "id": "15_ts_cell_mask",
+    "title": "Distinguish observed zeros, missing measurements and masked readings",
+    "figures": [
+      "15_ts_cell_mask__residual_states"
+    ],
+    "code": "code/15_ts_cell_mask.py",
+    "synthetic": true
+  }
+]

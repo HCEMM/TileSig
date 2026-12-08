@@ -1,0 +1,84 @@
+[
+  {
+    "id": "14_ts_expression",
+    "title": "Read relative and absolute expression on shared rows",
+    "figures": [
+      "14_ts_expression__programmes"
+    ],
+    "code": "code/14_ts_expression.py",
+    "synthetic": true
+  },
+  {
+    "id": "14_ts_timeline",
+    "title": "Follow weekly incidents chronologically",
+    "figures": [
+      "14_ts_timeline__incidents"
+    ],
+    "code": "code/14_ts_timeline.py",
+    "synthetic": true
+  },
+  {
+    "id": "14_ts_single_cell",
+    "title": "Compare individual cells with group-level dots",
+    "figures": [
+      "14_ts_single_cell__cells",
+      "14_ts_single_cell__groups"
+    ],
+    "code": "code/14_ts_single_cell.py",
+    "synthetic": true
+  },
+  {
+    "id": "14_ts_multimodal",
+    "title": "Align methylation, expression and descriptive correlations",
+    "figures": [
+      "14_ts_multimodal__assays"
+    ],
+    "code": "code/14_ts_multimodal.py",
+    "synthetic": true
+  },
+  {
+    "id": "14_ts_profiles",
+    "title": "Compare methylation profiles around an anchor",
+    "figures": [
+      "14_ts_profiles__anchored"
+    ],
+    "code": "code/14_ts_profiles.py",
+    "synthetic": true
+  },
+  {
+    "id": "14_ts_boxplots",
+    "title": "Pair duration changes with adjacent boxplots",
+    "figures": [
+      "14_ts_boxplots__paired_trials"
+    ],
+    "code": "code/14_ts_boxplots.py",
+    "synthetic": true
+  },
+  {
+    "id": "14_ts_correlations",
+    "title": "Show unique sensor pairs in a correlation triangle",
+    "figures": [
+      "14_ts_correlations__triangle"
+    ],
+    "code": "code/14_ts_correlations.py",
+    "synthetic": true
+  },
+  {
+    "id": "14_ts_confusion",
+    "title": "Make error counts and denominators visible",
+    "figures": [
+      "14_ts_confusion__errors"
+    ],
+    "code": "code/14_ts_confusion.py",
+    "synthetic": true
+  },
+  {
+    "id": "14_ts_events",
+    "title": "Trace overlapping service events alongside latency",
+    "figures": [
+      "14_ts_events__rollout"
+    ],
+    "code": "code/14_ts_events.py",
+    "synthetic": true
+  }
+]

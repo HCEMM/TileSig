@@ -1,0 +1,13 @@
+case_id,reference,timing_metric,pair_n,dataset_n,median_paired_ratio,ratio_of_paired_medians,ci95_low,ci95_high,bootstrap_seed,bootstrap_draws,interval_note,direction
+8d8fb880cac5ea58,pycomplexheatmap,render_png_s,3,1,0.28538711697623925,0.2845390911321003,,,7301,2000,unavailable: fewer than 3 independent dataset seeds,reference time / TileSig time; >1 favours TileSig
+8d8fb880cac5ea58,r_complexheatmap,render_png_s,3,1,2.35714405939993,2.54483805378855,,,7301,2000,unavailable: fewer than 3 independent dataset seeds,reference time / TileSig time; >1 favours TileSig
+cd7e3c60353edb59,r_complexheatmap,render_png_s,3,1,3.6300562184654273,3.5632938454387073,,,7301,2000,unavailable: fewer than 3 independent dataset seeds,reference time / TileSig time; >1 favours TileSig
+cd7e3c60353edb59,pycomplexheatmap,render_png_s,3,1,0.5699181656354086,0.5699181656354086,,,7301,2000,unavailable: fewer than 3 independent dataset seeds,reference time / TileSig time; >1 favours TileSig
+1310b804b07f3ac1,r_complexheatmap,render_png_s,3,1,7.342810764675339,7.427654166368018,,,7301,2000,unavailable: fewer than 3 independent dataset seeds,reference time / TileSig time; >1 favours TileSig
+1310b804b07f3ac1,pycomplexheatmap,render_png_s,3,1,1.810581459747986,1.7907136649822455,,,7301,2000,unavailable: fewer than 3 independent dataset seeds,reference time / TileSig time; >1 favours TileSig
+9b71430f953d9635,pycomplexheatmap,render_png_s,3,1,3.5358278793732,3.534566255643984,,,7301,2000,unavailable: fewer than 3 independent dataset seeds,reference time / TileSig time; >1 favours TileSig
+9b71430f953d9635,r_complexheatmap,render_png_s,3,1,11.986846864977814,11.997846855546095,,,7301,2000,unavailable: fewer than 3 independent dataset seeds,reference time / TileSig time; >1 favours TileSig
+64a244c9928803c1,pycomplexheatmap,render_png_s,3,1,7.056732208418472,7.056732208418472,,,7301,2000,unavailable: fewer than 3 independent dataset seeds,reference time / TileSig time; >1 favours TileSig
+64a244c9928803c1,r_complexheatmap,render_png_s,3,1,28.736075401745026,28.813065010628147,,,7301,2000,unavailable: fewer than 3 independent dataset seeds,reference time / TileSig time; >1 favours TileSig
+7ee02f6e76c19675,r_complexheatmap,render_png_s,3,1,65.55536220229705,65.94089798523366,,,7301,2000,unavailable: fewer than 3 independent dataset seeds,reference time / TileSig time; >1 favours TileSig
+7ee02f6e76c19675,pycomplexheatmap,render_png_s,3,1,15.425006030045168,15.425006030045168,,,7301,2000,unavailable: fewer than 3 independent dataset seeds,reference time / TileSig time; >1 favours TileSig

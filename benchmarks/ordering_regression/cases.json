@@ -1,0 +1,19 @@
+[
+  {"id":"bounds-99","shape":[99,99],"format":"png","comparisons":["default"]},
+  {"id":"bounds-100","shape":[100,100],"format":"png","comparisons":["default"]},
+  {"id":"bounds-101","shape":[101,101],"format":"png","comparisons":["default"]},
+  {"id":"bounds-99x101","shape":[99,101],"format":"png","comparisons":["default","parity"]},
+  {"id":"bounds-101x99","shape":[101,99],"format":"png","comparisons":["default"]},
+  {"id":"manual-row","shape":[101,99],"format":"png","row_split":{"kind":"manual","count":4},"comparisons":["default","parity"]},
+  {"id":"manual-column","shape":[99,101],"format":"png","column_split":{"kind":"manual","count":4},"comparisons":["default","parity"]},
+  {"id":"manual-both","shape":[1000,1000],"format":"png","row_split":{"kind":"manual","count":4},"column_split":{"kind":"manual","count":28},"comparisons":["default","parity","within"]},
+  {"id":"numeric-both","shape":[1000,1000],"format":"png","row_split":{"kind":"numeric","count":6},"column_split":{"kind":"numeric","count":8},"comparisons":["default","parity"]},
+  {"id":"manual-tall","shape":[10000,1000],"format":"png","row_split":{"kind":"manual","count":8},"comparisons":["default","parity"]},
+  {"id":"numeric-wide","shape":[1000,10000],"format":"png","column_split":{"kind":"numeric","count":12},"comparisons":["default","parity"]},
+  {"id":"vector-svg","shape":[100,100],"format":"svg","comparisons":["default"]},
+  {"id":"vector-pdf","shape":[100,100],"format":"pdf","comparisons":["default"]},
+  {"id":"raster-svg","shape":[1000,1000],"format":"svg","row_split":{"kind":"manual","count":4},"column_split":{"kind":"manual","count":28},"comparisons":["default","parity"]},
+  {"id":"raster-pdf","shape":[1000,1000],"format":"pdf","row_split":{"kind":"manual","count":4},"column_split":{"kind":"manual","count":28},"comparisons":["default","parity"]},
+  {"id":"prepared-view","shape":[1000,1000],"format":"png","row_split":{"kind":"manual","count":4},"comparisons":["parity"],"prepared":true},
+  {"id":"item-override","shape":[160,80],"format":"png","comparisons":["item"]}
+]

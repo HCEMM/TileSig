@@ -1,0 +1,144 @@
+{
+  "matrix_sha256": "e0379646bb2aee6a08e05e04edcaec422b29a9a86d29e7a25a4a0d364ac0918c",
+  "timing": "Setup and export through file close after loading the matrix. All outputs were native, seekable files backed by memory with no outer compression.",
+  "body": "100,000,000 instances of shared vector rectangles in original paint order",
+  "repeats": 3,
+  "median_total_s": 5.976206806999471,
+  "median_file_bytes": 3588089303,
+  "max_rss_mib": 2949.01953125,
+  "max_observed_worker_and_output_peak_bytes": 5883502592,
+  "svgz_archival_copy_bytes": 483742838,
+  "runs": [
+    {
+      "engine": "signalmap",
+      "engine_label": "SignalMap",
+      "format": "svg",
+      "rasterized": false,
+      "matrix_shape": [
+        10000,
+        10000
+      ],
+      "body_px": [
+        2048,
+        2048
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": null,
+      "memory_budget_bytes": 55000000000,
+      "worker_wall_s": 7.2870373989990185,
+      "observed_rss_peak_bytes": 3071012864,
+      "observed_worker_and_output_peak_bytes": 5817683968,
+      "peak_rss_mib": 2949.01953125,
+      "total_s": 5.976206806999471,
+      "save_s": 5.664119863000451,
+      "package_version": "0.1.0.dev0",
+      "runtime_version": "3.12.3",
+      "effective_dtype": "float32",
+      "exact_unclustered_order": true,
+      "status": "success",
+      "file_bytes": 3588089303,
+      "vector_cells": 100000000,
+      "svg_sha256": "f729debdf227c14f7cab402f29e132c6c1e0e126a0a4402b398fea4b32ba9c20",
+      "svgz_creation_s": 15.08089507799923,
+      "svgz_bytes": 483742838
+    },
+    {
+      "engine": "signalmap",
+      "engine_label": "SignalMap",
+      "format": "svg",
+      "rasterized": false,
+      "matrix_shape": [
+        10000,
+        10000
+      ],
+      "body_px": [
+        2048,
+        2048
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": null,
+      "memory_budget_bytes": 55000000000,
+      "worker_wall_s": 7.119026313999711,
+      "observed_rss_peak_bytes": 3079204864,
+      "observed_worker_and_output_peak_bytes": 5883502592,
+      "peak_rss_mib": 2948.32421875,
+      "total_s": 5.796672289001435,
+      "save_s": 5.62095348100047,
+      "package_version": "0.1.0.dev0",
+      "runtime_version": "3.12.3",
+      "effective_dtype": "float32",
+      "exact_unclustered_order": true,
+      "status": "success",
+      "file_bytes": 3588089303,
+      "vector_cells": 100000000,
+      "svg_sha256": "f729debdf227c14f7cab402f29e132c6c1e0e126a0a4402b398fea4b32ba9c20"
+    },
+    {
+      "engine": "signalmap",
+      "engine_label": "SignalMap",
+      "format": "svg",
+      "rasterized": false,
+      "matrix_shape": [
+        10000,
+        10000
+      ],
+      "body_px": [
+        2048,
+        2048
+      ],
+      "dpi": 72,
+      "seed": 1001,
+      "color_knots": [
+        -2.5,
+        0,
+        2.5
+      ],
+      "colors": [
+        "#23509e",
+        "#ffffff",
+        "#b4202f"
+      ],
+      "output_storage": "Linux memory-backed file",
+      "time_budget_s": null,
+      "memory_budget_bytes": 55000000000,
+      "worker_wall_s": 7.466269866001312,
+      "observed_rss_peak_bytes": 3079491584,
+      "observed_worker_and_output_peak_bytes": 5859422208,
+      "peak_rss_mib": 2948.92578125,
+      "total_s": 6.118801132999579,
+      "save_s": 5.931382632999885,
+      "package_version": "0.1.0.dev0",
+      "runtime_version": "3.12.3",
+      "effective_dtype": "float32",
+      "exact_unclustered_order": true,
+      "status": "success",
+      "file_bytes": 3588089303,
+      "vector_cells": 100000000,
+      "svg_sha256": "f729debdf227c14f7cab402f29e132c6c1e0e126a0a4402b398fea4b32ba9c20"
+    }
+  ]
+}

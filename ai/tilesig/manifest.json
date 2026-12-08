@@ -1,0 +1,155 @@
+{
+  "files": {
+    "LICENSE": {
+      "bytes": 1091,
+      "sha256": "a8d968fcb846ae7ce77b0d850bab4351a761847360ea7b21784a5968aa7daddc"
+    },
+    "SKILL.md": {
+      "bytes": 3654,
+      "sha256": "cf8e6a2339a4120e5439e3988a5440ea6212687173caad200046bf88028999ca"
+    },
+    "TILESIG_AI_GUIDE.md": {
+      "bytes": 57752,
+      "sha256": "8c0ad910d8db6dad3ab6211a254c57abb2bd8a97e16699911397bf1fbc231ee1"
+    },
+    "agents/openai.yaml": {
+      "bytes": 193,
+      "sha256": "44186765d6d21df7b9df18854391b3b26b3183d32cd11bc4d156cbd29c9113cc"
+    },
+    "api.json": {
+      "bytes": 695627,
+      "sha256": "66bd3fb0ec237f5c7195b6b5fdb2ec74f88f38f0fdca126f5144d6f9578aaab1"
+    },
+    "recipes.json": {
+      "bytes": 5222,
+      "sha256": "a309270c535025c3d51728141fc179a86e3d4b59712347a1810d70b59b67e7ac"
+    },
+    "recipes/annotations_composition.py": {
+      "bytes": 3488,
+      "sha256": "8fd170ddd6d64e92165276fda7bff453c325f49d1c4b07f7ceeb8d4012c1e3f9"
+    },
+    "recipes/backed_h5ad.py": {
+      "bytes": 2698,
+      "sha256": "2124118d6c7ebd1470ec07d2e75f1fe1b555e7ff29394f7333ce91ba32788fec"
+    },
+    "recipes/basic_numeric.py": {
+      "bytes": 1697,
+      "sha256": "e3e6543be66fea11bc3f8b14c62aaea316ab90ced11ca4a8cf4f9822248467e4"
+    },
+    "recipes/bounded_sparse.py": {
+      "bytes": 2575,
+      "sha256": "60ffed9d3e0ff0a106e86ffea1f6b76bb7b85a31a6bd69854504cd64251a4d29"
+    },
+    "recipes/external_algorithm.py": {
+      "bytes": 2037,
+      "sha256": "f9c9ba36cc40ab1fe2db02cd1430240b6babf9877f18d1cb2e7bbda41d84eb3f"
+    },
+    "recipes/fixed_summary.py": {
+      "bytes": 2156,
+      "sha256": "6cd5b7a14b58904ffecdaa2e73994a5ea5a0d84386de049b6ac8be78580b8180"
+    },
+    "recipes/item_dendrograms.py": {
+      "bytes": 2364,
+      "sha256": "06061dea1d3a90b9a560f0bfea3862f02a9fc8bf2ddd4b1f1612a18136bbdae1"
+    },
+    "recipes/prepared_bundle.py": {
+      "bytes": 3478,
+      "sha256": "0b43385a0f954c1a51dc150094a436dd3dcb00ea49f7192607d6a3e1218751ff"
+    },
+    "recipes/split_groups.py": {
+      "bytes": 4349,
+      "sha256": "12d4d636b2dc284c0f250981bad5450cb522cec2c87751971054896e67e427ef"
+    },
+    "references/chapters/chapter-01.md": {
+      "bytes": 16031,
+      "sha256": "f05405d5b3590ee44415013226e144e30cbaf3b960dc4637a37287b1ab6b5b47"
+    },
+    "references/chapters/chapter-02.md": {
+      "bytes": 52550,
+      "sha256": "56e3365a2ce66529c9a11113db01d7144c15efc8fe1ac9453af42785515b9c64"
+    },
+    "references/chapters/chapter-03.md": {
+      "bytes": 36258,
+      "sha256": "a8c88b321d843c9c32c48b0fd8b537660848aa4c0c66c8fe83a823df2d191cd1"
+    },
+    "references/chapters/chapter-04.md": {
+      "bytes": 30917,
+      "sha256": "78e3f9af6a060fa0172ae2672b85a47a561ba2f1992bcb961e45e2c0a3f9ef57"
+    },
+    "references/chapters/chapter-05.md": {
+      "bytes": 30190,
+      "sha256": "fc9eaa861d6cd91f050e6a6a4fcb2a1cfc13d99fd4c141271cb081cf591230c2"
+    },
+    "references/chapters/chapter-06.md": {
+      "bytes": 24634,
+      "sha256": "b64fdf6e853d98f0eb728be894b8add01353dd9a18d3ecb1b0b4f9ccc79304dc"
+    },
+    "references/chapters/chapter-07.md": {
+      "bytes": 38174,
+      "sha256": "e152216fee18f082f682d1bbcd94535a966943043b84243839e2b5c84cc76501"
+    },
+    "references/chapters/chapter-08.md": {
+      "bytes": 36572,
+      "sha256": "29ddafd5e751e747c22749fb2765b8530c69be080eca5d18b1f8c5bc0e979918"
+    },
+    "references/chapters/chapter-09.md": {
+      "bytes": 13523,
+      "sha256": "3d2771ae10776b19f9e506fccb1047b918c0ebc56e658c271bfff1afebb8c4bb"
+    },
+    "references/chapters/chapter-10.md": {
+      "bytes": 12317,
+      "sha256": "ce74243e3dfebb6d7fa805cc4bd9a094bff5c1674e344a2c25bff9926a45b685"
+    },
+    "references/chapters/chapter-11.md": {
+      "bytes": 27275,
+      "sha256": "48335d98294f6d130a863c211f474e20e0a587085bd2869a87be57f53c999d71"
+    },
+    "references/chapters/chapter-12.md": {
+      "bytes": 12235,
+      "sha256": "214f39726075979bfb34d09e0770a942145186b32408d0843336c2d71ae0e71b"
+    },
+    "references/chapters/chapter-13.md": {
+      "bytes": 9078,
+      "sha256": "cb60659c0cbd1fb81ff5a7201ee8808b1120b345666c239fcade350c991d72b4"
+    },
+    "references/chapters/chapter-14.md": {
+      "bytes": 6966,
+      "sha256": "2074abd6af49380eecfa830b5249c5736fff8d11f801b09b8cca7ba8a1c24572"
+    },
+    "references/chapters/chapter-15.md": {
+      "bytes": 15904,
+      "sha256": "0fcc3589749ec04801994a3db4fed8c0ebb437e239f0be78d0bd976798b56abe"
+    },
+    "references/chapters/chapter-16.md": {
+      "bytes": 94790,
+      "sha256": "4baf41b1c63a572e6a66c3e137e9a73dc5cca6a884cb6b3194a58c1e4db8312d"
+    },
+    "references/lookup.md": {
+      "bytes": 2107,
+      "sha256": "10c485150dcd93f39bf3455cbdebd7b406bd1e45b03f6dd22baf6a1ab0b86c91"
+    },
+    "references/user-guide.json": {
+      "bytes": 90027,
+      "sha256": "0b56aab157ddd764a217eae32acc0c1cff34323782d3fa2ce4a6e28a50e60f8b"
+    },
+    "references/user-guide.md": {
+      "bytes": 47012,
+      "sha256": "dd518efaeef483dd6bb7d10d216d860f9f9ab2c05a2559f06017bba2064145a0"
+    },
+    "references/workflows.md": {
+      "bytes": 2945,
+      "sha256": "83db2ea7fae515b05e17aa66b4d92549ae29d3a825979dfc87f4bd73fd5e303b"
+    },
+    "scripts/tilesig_help.py": {
+      "bytes": 24561,
+      "sha256": "f5a66aeda2c77bff78576773b619eb306003be05c52f85f780830b47422817d2"
+    }
+  },
+  "package": {
+    "module_count": 89,
+    "name": "tilesig",
+    "source_sha256": "15e2fcbd744d8c9419578ffaaed6af7660a74be892cb5d306fd8de09962721fe",
+    "version": "0.1.3"
+  },
+  "schema_version": 1
+}

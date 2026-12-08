@@ -1,0 +1,224 @@
+[
+  {
+    "id": "04_ts_paired",
+    "title": "Compare two measurements at the same stations",
+    "figures": [
+      "04_ts_paired__paired"
+    ],
+    "code": "code/04_ts_paired.py",
+    "synthetic": true
+  },
+  {
+    "id": "04_ts_assembly",
+    "title": "Assemble panels from a Python sequence",
+    "figures": [
+      "04_ts_assembly__three_panels"
+    ],
+    "code": "code/04_ts_assembly.py",
+    "synthetic": true
+  },
+  {
+    "id": "04_ts_reference",
+    "title": "Choose the ordering source without moving panels",
+    "figures": [
+      "04_ts_reference__air_reference",
+      "04_ts_reference__water_reference"
+    ],
+    "code": "code/04_ts_reference.py",
+    "synthetic": true
+  },
+  {
+    "id": "04_ts_groups",
+    "title": "Carry the reference grouping through every panel",
+    "figures": [
+      "04_ts_groups__regions"
+    ],
+    "code": "code/04_ts_groups.py",
+    "synthetic": true
+  },
+  {
+    "id": "04_ts_presentation",
+    "title": "Choose shared outer labels or per-panel presentation",
+    "figures": [
+      "04_ts_presentation__individual_presentation",
+      "04_ts_presentation__shared_presentation"
+    ],
+    "code": "code/04_ts_presentation.py",
+    "synthetic": true
+  },
+  {
+    "id": "04_ts_configured",
+    "title": "Set the analysis before arranging the panels",
+    "figures": [
+      "04_ts_configured__clustered",
+      "04_ts_configured__metadata"
+    ],
+    "code": "code/04_ts_configured.py",
+    "synthetic": true
+  },
+  {
+    "id": "04_ts_widths",
+    "title": "Allocate physical body widths deliberately",
+    "figures": [
+      "04_ts_widths__fixed",
+      "04_ts_widths__ratio"
+    ],
+    "code": "code/04_ts_widths.py",
+    "synthetic": true
+  },
+  {
+    "id": "04_ts_total_width",
+    "title": "Distinguish a body constraint from a component constraint",
+    "figures": [
+      "04_ts_total_width__component_constraint"
+    ],
+    "code": "code/04_ts_total_width.py",
+    "synthetic": true
+  },
+  {
+    "id": "04_ts_gaps",
+    "title": "Use one clearance or one value per panel boundary",
+    "figures": [
+      "04_ts_gaps__equal",
+      "04_ts_gaps__separate_checks"
+    ],
+    "code": "code/04_ts_gaps.py",
+    "synthetic": true
+  },
+  {
+    "id": "04_ts_titles",
+    "title": "Give the whole figure its own title",
+    "figures": [
+      "04_ts_titles__campaign"
+    ],
+    "code": "code/04_ts_titles.py",
+    "synthetic": true
+  },
+  {
+    "id": "04_ts_tracks",
+    "title": "Align cell bodies beneath unequal top tracks",
+    "figures": [
+      "04_ts_tracks__matched_totals",
+      "04_ts_tracks__unequal_tracks"
+    ],
+    "code": "code/04_ts_tracks.py",
+    "synthetic": true
+  },
+  {
+    "id": "04_ts_annotation_components",
+    "title": "Place metadata between matrix panels",
+    "figures": [
+      "04_ts_annotation_components__between",
+      "04_ts_annotation_components__leading"
+    ],
+    "code": "code/04_ts_annotation_components.py",
+    "synthetic": true
+  },
+  {
+    "id": "04_ts_names",
+    "title": "Keep station labels readable beside a final annotation",
+    "figures": [
+      "04_ts_names__outer_names",
+      "04_ts_names__text_track"
+    ],
+    "code": "code/04_ts_names.py",
+    "synthetic": true
+  },
+  {
+    "id": "04_ts_annotations_only",
+    "title": "Build an overview entirely from metadata",
+    "figures": [
+      "04_ts_annotations_only__metadata_dashboard"
+    ],
+    "code": "code/04_ts_annotations_only.py",
+    "synthetic": true
+  },
+  {
+    "id": "04_ts_vertical",
+    "title": "Stack different measurements over shared station columns",
+    "figures": [
+      "04_ts_vertical__regional_columns",
+      "04_ts_vertical__stacked"
+    ],
+    "code": "code/04_ts_vertical.py",
+    "synthetic": true
+  },
+  {
+    "id": "04_ts_vertical_context",
+    "title": "Insert a column track between stacked matrices",
+    "figures": [
+      "04_ts_vertical_context__between_rows"
+    ],
+    "code": "code/04_ts_vertical_context.py",
+    "synthetic": true
+  },
+  {
+    "id": "04_ts_subset",
+    "title": "Select shared observations and whole components",
+    "figures": [
+      "04_ts_subset__all_components",
+      "04_ts_subset__matrices_only",
+      "04_ts_subset__shared_subset"
+    ],
+    "code": "code/04_ts_subset.py",
+    "synthetic": true
+  },
+  {
+    "id": "04_ts_vertical_subset",
+    "title": "Use vertical indexing along its shared axis",
+    "figures": [
+      "04_ts_vertical_subset__one_component",
+      "04_ts_vertical_subset__selected_columns"
+    ],
+    "code": "code/04_ts_vertical_subset.py",
+    "synthetic": true
+  },
+  {
+    "id": "04_ts_exports",
+    "title": "Separate figure construction from an individual export",
+    "figures": [
+      "04_ts_exports__base_export"
+    ],
+    "code": "code/04_ts_exports.py",
+    "synthetic": true
+  },
+  {
+    "id": "04_ts_orders",
+    "title": "Recover source positions and the trees behind the display",
+    "figures": [
+      "04_ts_orders__ordered"
+    ],
+    "code": "code/04_ts_orders.py",
+    "synthetic": true
+  },
+  {
+    "id": "04_ts_global_style",
+    "title": "Scope visual defaults and restore the previous context",
+    "figures": [
+      "04_ts_global_style__scoped_style"
+    ],
+    "code": "code/04_ts_global_style.py",
+    "synthetic": true
+  },
+  {
+    "id": "04_ts_label_space",
+    "title": "Control annotation label placement before enlarging the page",
+    "figures": [
+      "04_ts_label_space__concise_name",
+      "04_ts_label_space__name_left",
+      "04_ts_label_space__name_right"
+    ],
+    "code": "code/04_ts_label_space.py",
+    "synthetic": true
+  },
+  {
+    "id": "04_ts_padding",
+    "title": "Reserve additional page margins in physical units",
+    "figures": [
+      "04_ts_padding__extra_margins",
+      "04_ts_padding__measured"
+    ],
+    "code": "code/04_ts_padding.py",
+    "synthetic": true
+  }
+]

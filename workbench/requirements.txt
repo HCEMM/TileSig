@@ -1,0 +1,22 @@
+numpy
+pandas
+opencv-python
+scipy
+scikit-learn
+matplotlib
+fastcluster
+bottleneck
+numexpr
+Pillow
+pyarrow
+
+# SVG/PDF conversion (pure Python, without native dependencies)
+resvg-py
+svglib
+reportlab
+PyYAML
+
+# For GPU acceleration on WSL2/Linux, see rapids.ai.
+# Install numpy, cupy, and fastcluster in the WSL Python environment. cuML is optional.
+# The Windows pipeline uses gpu_bridge to call that environment. See the README.
+# cuml-cu12

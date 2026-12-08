@@ -1,0 +1,47 @@
+[
+  {
+    "id": "13_ts_aggregation",
+    "title": "Measure signal and covered bases",
+    "figures": [
+      "13_ts_aggregation__window_summaries"
+    ],
+    "code": "code/13_ts_aggregation.py",
+    "synthetic": true
+  },
+  {
+    "id": "13_ts_atlas",
+    "title": "Put four samples and their tracks on one coordinate axis",
+    "figures": [
+      "13_ts_atlas__multitrack"
+    ],
+    "code": "code/13_ts_atlas.py",
+    "synthetic": true
+  },
+  {
+    "id": "13_ts_methylation",
+    "title": "Compare accessibility and methylation on the same windows",
+    "figures": [
+      "13_ts_methylation__paired_cpgs"
+    ],
+    "code": "code/13_ts_methylation.py",
+    "synthetic": true
+  },
+  {
+    "id": "13_ts_strands",
+    "title": "Zoom into a stranded locus",
+    "figures": [
+      "13_ts_strands__locus"
+    ],
+    "code": "code/13_ts_strands.py",
+    "synthetic": true
+  },
+  {
+    "id": "13_ts_contrast",
+    "title": "Apply a 60% coverage rule before comparing signals",
+    "figures": [
+      "13_ts_contrast__coverage_filter"
+    ],
+    "code": "code/13_ts_contrast.py",
+    "synthetic": true
+  }
+]

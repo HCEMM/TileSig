@@ -1,0 +1,46 @@
+[
+  {
+    "id": "10_ts_pheatmap",
+    "title": "Clustered calibration offsets",
+    "figures": [
+      "10_ts_pheatmap__calibration"
+    ],
+    "code": "code/10_ts_pheatmap.py",
+    "synthetic": true
+  },
+  {
+    "id": "10_ts_matplotlib",
+    "title": "Probe readings and their mean temperature",
+    "figures": [
+      "10_ts_matplotlib__warmup"
+    ],
+    "code": "code/10_ts_matplotlib.py",
+    "synthetic": true
+  },
+  {
+    "id": "10_ts_text",
+    "title": "Format a test-cycle figure and a reading note",
+    "figures": [
+      "10_ts_text__labels",
+      "10_ts_text__textbox"
+    ],
+    "code": "code/10_ts_text.py",
+    "synthetic": true
+  },
+  {
+    "id": "10_ts_streamlit",
+    "title": "Static preview for Batch A",
+    "figures": [
+      "10_ts_streamlit__batch_a"
+    ],
+    "code": "code/10_ts_streamlit.py",
+    "synthetic": true
+  },
+  {
+    "id": "10_ts_rstudio",
+    "title": "Draw a split sensor matrix in RStudio",
+    "figures": [],
+    "code": "code/10_ts_rstudio.R",
+    "synthetic": true
+  }
+]

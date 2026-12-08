@@ -1,0 +1,5 @@
+Gene	Case1	Case2	Case3	Case4	Case5	Case6
+GeneA	MUT		AMP	MUT;AMP		
+GeneB		MUT		AMP	MUT	
+GeneC	AMP		MUT			AMP
+GeneD			MUT		MUT	

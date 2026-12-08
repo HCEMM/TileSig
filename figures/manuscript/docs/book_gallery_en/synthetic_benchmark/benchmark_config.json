@@ -1,0 +1,76 @@
+{
+  "engines": [
+    "signalmap",
+    "pycomplexheatmap",
+    "r_complexheatmap"
+  ],
+  "dataset_seeds": [
+    1001
+  ],
+  "schedule_seed": 9173,
+  "bootstrap_seed": 7301,
+  "repeats": 3,
+  "small_repeats": 1,
+  "families": [
+    "normal"
+  ],
+  "dtypes": [
+    "float32"
+  ],
+  "modes": [
+    "render_png"
+  ],
+  "task": "full_input",
+  "body_px": [
+    2048,
+    2048
+  ],
+  "dpi": 160,
+  "feature_levels": [
+    "L1"
+  ],
+  "annotation_counts": [
+    1
+  ],
+  "timeout_s": 180,
+  "memory_limit_mib": 32768,
+  "sample_interval_s": 0.02,
+  "threads": 2,
+  "max_canvas_pixels": 40000000,
+  "max_dimension": 12000,
+  "max_input_bytes": 4294967296,
+  "enable_stress": false,
+  "png_compression": 6,
+  "retry_failed": false,
+  "retain_inputs": false,
+  "family_parameters": {},
+  "cluster_axis": "rows",
+  "cluster_max_items": 1000,
+  "shapes": [
+    [
+      10,
+      10
+    ],
+    [
+      100,
+      100
+    ],
+    [
+      1000,
+      1000
+    ],
+    [
+      2500,
+      2500
+    ],
+    [
+      5000,
+      5000
+    ],
+    [
+      10000,
+      10000
+    ]
+  ],
+  "profile": "requested_sizes"
+}

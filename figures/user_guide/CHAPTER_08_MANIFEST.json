@@ -1,0 +1,298 @@
+[
+  {
+    "id": "08_ts_first",
+    "title": "Read an overlap pattern as a query",
+    "figures": [
+      "08_ts_first__task_overlaps"
+    ],
+    "code": "code/08_ts_first.py",
+    "synthetic": true
+  },
+  {
+    "id": "08_ts_inputs",
+    "title": "Convert named lists and binary tables",
+    "figures": [
+      "08_ts_inputs__from_binary_table"
+    ],
+    "code": "code/08_ts_inputs.py",
+    "synthetic": true
+  },
+  {
+    "id": "08_ts_modes",
+    "title": "Choose the meaning of a selected bit",
+    "figures": [
+      "08_ts_modes__distinct",
+      "08_ts_modes__intersect",
+      "08_ts_modes__union"
+    ],
+    "code": "code/08_ts_modes.py",
+    "synthetic": true
+  },
+  {
+    "id": "08_ts_universe",
+    "title": "Define the universe and expose the outside group",
+    "figures": [
+      "08_ts_universe__all_14_tasks",
+      "08_ts_universe__first_8_tasks"
+    ],
+    "code": "code/08_ts_universe.py",
+    "synthetic": true
+  },
+  {
+    "id": "08_ts_complement_count",
+    "title": "Use a known outside count without inventing IDs",
+    "figures": [
+      "08_ts_complement_count__outside_count_only"
+    ],
+    "code": "code/08_ts_complement_count.py",
+    "synthetic": true
+  },
+  {
+    "id": "08_ts_inspect",
+    "title": "Inspect the matrix, queries and their members",
+    "figures": [
+      "08_ts_inspect__inspected_queries"
+    ],
+    "code": "code/08_ts_inspect.py",
+    "synthetic": true
+  },
+  {
+    "id": "08_ts_filter",
+    "title": "Select queries by size and degree",
+    "figures": [
+      "08_ts_filter__exactly_two_checks",
+      "08_ts_filter__size_at_least_2"
+    ],
+    "code": "code/08_ts_filter.py",
+    "synthetic": true
+  },
+  {
+    "id": "08_ts_set_filter",
+    "title": "Recompute after choosing or reordering sets",
+    "figures": [
+      "08_ts_set_filter__largest_two_sets",
+      "08_ts_set_filter__two_recomputed_checks"
+    ],
+    "code": "code/08_ts_set_filter.py",
+    "synthetic": true
+  },
+  {
+    "id": "08_ts_empty",
+    "title": "Include empty sets and missing queries explicitly",
+    "figures": [
+      "08_ts_empty__empty_reserved_check",
+      "08_ts_empty__zero_filled_queries"
+    ],
+    "code": "code/08_ts_empty.py",
+    "synthetic": true
+  },
+  {
+    "id": "08_ts_transpose",
+    "title": "Put combinations on rows deliberately",
+    "figures": [
+      "08_ts_transpose__sets_on_columns",
+      "08_ts_transpose__sets_on_rows"
+    ],
+    "code": "code/08_ts_transpose.py",
+    "synthetic": true
+  },
+  {
+    "id": "08_ts_orders",
+    "title": "Use stable, complete display orders",
+    "figures": [
+      "08_ts_orders__degree_increasing",
+      "08_ts_orders__queries_by_size"
+    ],
+    "code": "code/08_ts_orders.py",
+    "synthetic": true
+  },
+  {
+    "id": "08_ts_style",
+    "title": "Control physical marks and light background bands",
+    "figures": [
+      "08_ts_style__degree_colours",
+      "08_ts_style__larger_marks"
+    ],
+    "code": "code/08_ts_style.py",
+    "synthetic": true
+  },
+  {
+    "id": "08_ts_queries",
+    "title": "Highlight complete set names or explicit codes",
+    "figures": [
+      "08_ts_queries__contains_thermal",
+      "08_ts_queries__thermal_seal_only"
+    ],
+    "code": "code/08_ts_queries.py",
+    "synthetic": true
+  },
+  {
+    "id": "08_ts_bars",
+    "title": "Set bar ranges, ticks, labels and numbers",
+    "figures": [
+      "08_ts_bars__annotated_counts"
+    ],
+    "code": "code/08_ts_bars.py",
+    "synthetic": true
+  },
+  {
+    "id": "08_ts_left",
+    "title": "Move the set summary to the left",
+    "figures": [
+      "08_ts_left__increasing_left_to_right",
+      "08_ts_left__zero_at_matrix_edge"
+    ],
+    "code": "code/08_ts_left.py",
+    "synthetic": true
+  },
+  {
+    "id": "08_ts_tracks",
+    "title": "Attach metadata to sets and queries",
+    "figures": [
+      "08_ts_tracks__counts_and_metadata"
+    ],
+    "code": "code/08_ts_tracks.py",
+    "synthetic": true
+  },
+  {
+    "id": "08_ts_overlay",
+    "title": "Add a drawing layer after native membership marks",
+    "figures": [
+      "08_ts_overlay__membership_and_overlay"
+    ],
+    "code": "code/08_ts_overlay.py",
+    "synthetic": true
+  },
+  {
+    "id": "08_ts_horizontal",
+    "title": "Pair set rows with a numeric companion",
+    "figures": [
+      "08_ts_horizontal__set_response_companion"
+    ],
+    "code": "code/08_ts_horizontal.py",
+    "synthetic": true
+  },
+  {
+    "id": "08_ts_vertical",
+    "title": "Pair query columns with a numeric companion",
+    "figures": [
+      "08_ts_vertical__query_score_companion"
+    ],
+    "code": "code/08_ts_vertical.py",
+    "synthetic": true
+  },
+  {
+    "id": "08_ts_mode_bars",
+    "title": "Share one membership field across three measures",
+    "figures": [
+      "08_ts_mode_bars__three_side_measures",
+      "08_ts_mode_bars__three_top_measures"
+    ],
+    "code": "code/08_ts_mode_bars.py",
+    "synthetic": true
+  },
+  {
+    "id": "08_ts_normalize",
+    "title": "Align absent sets and combinations across sources",
+    "figures": [
+      "08_ts_normalize__source_A",
+      "08_ts_normalize__source_B"
+    ],
+    "code": "code/08_ts_normalize.py",
+    "synthetic": true
+  },
+  {
+    "id": "08_ts_table",
+    "title": "Read a local mixed task table",
+    "figures": [
+      "08_ts_table__local_task_table"
+    ],
+    "code": "code/08_ts_table.py",
+    "synthetic": true
+  },
+  {
+    "id": "08_ts_cohort_counts",
+    "title": "Compare phase counts on common scales",
+    "figures": [
+      "08_ts_cohort_counts__phase_counts"
+    ],
+    "code": "code/08_ts_cohort_counts.py",
+    "synthetic": true
+  },
+  {
+    "id": "08_ts_cohort_fractions",
+    "title": "State the fraction denominator explicitly",
+    "figures": [
+      "08_ts_cohort_fractions__all_tasks",
+      "08_ts_cohort_fractions__selected_union"
+    ],
+    "code": "code/08_ts_cohort_fractions.py",
+    "synthetic": true
+  },
+  {
+    "id": "08_ts_distributions",
+    "title": "Extract task measurements by query",
+    "figures": [
+      "08_ts_distributions__task_distributions"
+    ],
+    "code": "code/08_ts_distributions.py",
+    "synthetic": true
+  },
+  {
+    "id": "08_ts_weighted",
+    "title": "Measure selected identities with a custom value function",
+    "figures": [
+      "08_ts_weighted__task_minutes"
+    ],
+    "code": "code/08_ts_weighted.py",
+    "synthetic": true
+  },
+  {
+    "id": "08_ts_intervals",
+    "title": "Measure overlap by covered length",
+    "figures": [
+      "08_ts_intervals__distinct",
+      "08_ts_intervals__intersect",
+      "08_ts_intervals__union"
+    ],
+    "code": "code/08_ts_intervals.py",
+    "synthetic": true
+  },
+  {
+    "id": "08_ts_interval_universe",
+    "title": "Clip scan ranges to a known universe",
+    "figures": [
+      "08_ts_interval_universe__known_scan_universe"
+    ],
+    "code": "code/08_ts_interval_universe.py",
+    "synthetic": true
+  },
+  {
+    "id": "08_ts_interval_tracks",
+    "title": "Attach summaries of extracted range groups",
+    "figures": [
+      "08_ts_interval_tracks__scan_ranges_and_metadata"
+    ],
+    "code": "code/08_ts_interval_tracks.py",
+    "synthetic": true
+  },
+  {
+    "id": "08_ts_interval_policy",
+    "title": "Make coordinate and strand policies explicit",
+    "figures": [
+      "08_ts_interval_policy__separate_strands"
+    ],
+    "code": "code/08_ts_interval_policy.py",
+    "synthetic": true
+  },
+  {
+    "id": "08_ts_copy_subset",
+    "title": "Keep source provenance distinct from display editing",
+    "figures": [
+      "08_ts_copy_subset__display_subset",
+      "08_ts_copy_subset__recomputed_source"
+    ],
+    "code": "code/08_ts_copy_subset.py",
+    "synthetic": true
+  }
+]

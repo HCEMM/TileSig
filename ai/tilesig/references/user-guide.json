@@ -1,0 +1,2522 @@
+{
+  "chapter_count": 16,
+  "chapters": [
+    {
+      "bundled_markdown": "references/chapters/chapter-01.md",
+      "html_target": "index.html#chapter-1",
+      "number": 1,
+      "sections": [
+        {
+          "html_target": "index.html#intro-1-1",
+          "level": 3,
+          "number": "1.1",
+          "title": "What is a complex heatmap?"
+        },
+        {
+          "html_target": "index.html#intro-1-2",
+          "level": 3,
+          "number": "1.2",
+          "title": "Speed and memory efficiency"
+        },
+        {
+          "html_target": "index.html#intro-1-3",
+          "level": 3,
+          "number": "1.3",
+          "title": "Package names and requirements"
+        },
+        {
+          "html_target": "index.html#intro-1-4",
+          "level": 3,
+          "number": "1.4",
+          "title": "Create a Python environment"
+        },
+        {
+          "html_target": "index.html#intro-1-5",
+          "level": 3,
+          "number": "1.5",
+          "title": "Install from PyPI"
+        },
+        {
+          "html_target": "index.html#intro-1-6",
+          "level": 3,
+          "number": "1.6",
+          "title": "GitHub, source and local wheel installation"
+        },
+        {
+          "html_target": "index.html#intro-1-7",
+          "level": 3,
+          "number": "1.7",
+          "title": "Check the installation"
+        },
+        {
+          "html_target": "index.html#intro-1-8",
+          "level": 3,
+          "number": "1.8",
+          "title": "Your first heatmap"
+        },
+        {
+          "html_target": "index.html#intro-1-9",
+          "level": 3,
+          "number": "1.9",
+          "title": "Common installation questions"
+        },
+        {
+          "html_target": "index.html#intro-1-10",
+          "level": 3,
+          "number": "1.10",
+          "title": "Continue through the guide"
+        },
+        {
+          "html_target": "index.html#intro-1-11",
+          "level": 3,
+          "number": "1.11",
+          "title": "TileSig AI helper"
+        }
+      ],
+      "source_markdown": "INTRODUCTION.md",
+      "source_markdown_sha256": "a0169494e77ea75227ed537866536f3e9b385d78822d95d33cb84243089161fd",
+      "title": "Introduction and installation"
+    },
+    {
+      "bundled_markdown": "references/chapters/chapter-02.md",
+      "html_target": "index.html#chapter-2",
+      "number": 2,
+      "sections": [
+        {
+          "html_target": "index.html#ch2-2-1-choose-what-the-colours-mean",
+          "level": 3,
+          "number": "2.1",
+          "title": "Choose what the colours mean"
+        },
+        {
+          "html_target": "index.html#ch2-2-1-1-scale-either-axis-and-label-the-cells",
+          "level": 4,
+          "number": "2.1.1",
+          "title": "Scale either axis and label the cells"
+        },
+        {
+          "html_target": "index.html#ch2-2-1-2-use-a-named-continuous-palette",
+          "level": 4,
+          "number": "2.1.2",
+          "title": "Use a named continuous palette"
+        },
+        {
+          "html_target": "index.html#ch2-2-2-give-the-figure-context",
+          "level": 3,
+          "number": "2.2",
+          "title": "Give the figure context"
+        },
+        {
+          "html_target": "index.html#ch2-2-3-decide-what-clustering-should-compare",
+          "level": 3,
+          "number": "2.3",
+          "title": "Decide what clustering should compare"
+        },
+        {
+          "html_target": "index.html#ch2-2-3-1-distances-names-a-matrix-function-or-a-pairwise-function",
+          "level": 4,
+          "number": "2.3.1",
+          "title": "Distances: names, a matrix function or a pairwise function"
+        },
+        {
+          "html_target": "index.html#ch2-2-3-2-hierarchies-and-external-clustering",
+          "level": 4,
+          "number": "2.3.2",
+          "title": "Hierarchies and external clustering"
+        },
+        {
+          "html_target": "index.html#ch2-2-3-3-position-and-style-the-hierarchy",
+          "level": 4,
+          "number": "2.3.3",
+          "title": "Position and style the hierarchy"
+        },
+        {
+          "html_target": "index.html#ch2-2-3-4-rotate-branches-without-changing-the-hierarchy",
+          "level": 4,
+          "number": "2.3.4",
+          "title": "Rotate branches without changing the hierarchy"
+        },
+        {
+          "html_target": "index.html#ch2-2-3-5-automatically-order-split-and-unsplit-matrices",
+          "level": 4,
+          "number": "2.3.5",
+          "title": "Automatically order split and unsplit matrices"
+        },
+        {
+          "html_target": "index.html#ch2-2-3-6-order-items-within-a-fixed-split",
+          "level": 4,
+          "number": "2.3.6",
+          "title": "Order items within a fixed split"
+        },
+        {
+          "html_target": "index.html#ch2-2-4-supply-an-exact-row-or-column-order",
+          "level": 3,
+          "number": "2.4",
+          "title": "Supply an exact row or column order"
+        },
+        {
+          "html_target": "index.html#ch2-2-5-compute-an-order-from-neighbouring-profile-similarity",
+          "level": 3,
+          "number": "2.5",
+          "title": "Compute an order from neighbouring-profile similarity"
+        },
+        {
+          "html_target": "index.html#ch2-2-6-separate-readable-labels-from-stable-ids",
+          "level": 3,
+          "number": "2.6",
+          "title": "Separate readable labels from stable IDs"
+        },
+        {
+          "html_target": "index.html#ch2-2-7-build-explicit-groups-without-losing-individual-items",
+          "level": 3,
+          "number": "2.7",
+          "title": "Build explicit groups without losing individual items"
+        },
+        {
+          "html_target": "index.html#ch2-2-7-1-partition-profiles-with-repeated-k-means",
+          "level": 4,
+          "number": "2.7.1",
+          "title": "Partition profiles with repeated k-means"
+        },
+        {
+          "html_target": "index.html#ch2-2-7-2-split-by-one-or-several-metadata-variables",
+          "level": 4,
+          "number": "2.7.2",
+          "title": "Split by one or several metadata variables"
+        },
+        {
+          "html_target": "index.html#ch2-2-7-3-cut-a-global-tree",
+          "level": 4,
+          "number": "2.7.3",
+          "title": "Cut a global tree"
+        },
+        {
+          "html_target": "index.html#ch2-2-7-4-control-the-sequence-of-groups",
+          "level": 4,
+          "number": "2.7.4",
+          "title": "Control the sequence of groups"
+        },
+        {
+          "html_target": "index.html#ch2-2-7-5-write-useful-group-titles",
+          "level": 4,
+          "number": "2.7.5",
+          "title": "Write useful group titles"
+        },
+        {
+          "html_target": "index.html#ch2-2-7-6-style-grouped-labels-and-titles",
+          "level": 4,
+          "number": "2.7.6",
+          "title": "Style grouped labels and titles"
+        },
+        {
+          "html_target": "index.html#ch2-2-7-7-choose-gaps-and-borders",
+          "level": 4,
+          "number": "2.7.7",
+          "title": "Choose gaps and borders"
+        },
+        {
+          "html_target": "index.html#ch2-2-7-8-keep-annotation-tracks-aligned",
+          "level": 4,
+          "number": "2.7.8",
+          "title": "Keep annotation tracks aligned"
+        },
+        {
+          "html_target": "index.html#ch2-2-8-choose-how-much-detail-reaches-the-output",
+          "level": 3,
+          "number": "2.8",
+          "title": "Choose how much detail reaches the output"
+        },
+        {
+          "html_target": "index.html#ch2-2-8-1-average-the-values-covered-by-each-pixel",
+          "level": 4,
+          "number": "2.8.1",
+          "title": "Average the values covered by each pixel"
+        },
+        {
+          "html_target": "index.html#ch2-2-8-2-compare-means-and-shares-on-a-fixed-grid",
+          "level": 4,
+          "number": "2.8.2",
+          "title": "Compare means and shares on a fixed grid"
+        },
+        {
+          "html_target": "index.html#ch2-2-9-add-graphical-rules-to-the-heatmap-body",
+          "level": 3,
+          "number": "2.9",
+          "title": "Add graphical rules to the heatmap body"
+        },
+        {
+          "html_target": "index.html#ch2-2-9-1-draw-cell-by-cell",
+          "level": 4,
+          "number": "2.9.1",
+          "title": "Draw cell by cell"
+        },
+        {
+          "html_target": "index.html#ch2-2-9-2-draw-whole-layers-or-use-the-new-slice-context",
+          "level": 4,
+          "number": "2.9.2",
+          "title": "Draw whole layers or use the new slice context"
+        },
+        {
+          "html_target": "index.html#ch2-2-10-specify-physical-dimensions",
+          "level": 3,
+          "number": "2.10",
+          "title": "Specify physical dimensions"
+        },
+        {
+          "html_target": "index.html#ch2-2-11-prepare-render-and-save-deliberately",
+          "level": 3,
+          "number": "2.11",
+          "title": "Prepare, render and save deliberately"
+        },
+        {
+          "html_target": "index.html#ch2-2-12-recover-orders-and-hierarchies",
+          "level": 3,
+          "number": "2.12",
+          "title": "Recover orders and hierarchies"
+        },
+        {
+          "html_target": "index.html#ch2-2-13-select-part-of-an-existing-heatmap",
+          "level": 3,
+          "number": "2.13",
+          "title": "Select part of an existing heatmap"
+        }
+      ],
+      "source_markdown": "SINGLE_HEATMAP.md",
+      "source_markdown_sha256": "cbee5c2777492dae7bcc1ee840c5b14a82216d4a6b1ef3319503bbf79344aa26",
+      "title": "Build and control a heatmap"
+    },
+    {
+      "bundled_markdown": "references/chapters/chapter-03.md",
+      "html_target": "index.html#chapter-3",
+      "number": 3,
+      "sections": [
+        {
+          "html_target": "index.html#ch3-3-1-attach-metadata-to-the-correct-axis",
+          "level": 3,
+          "number": "3.1",
+          "title": "Attach metadata to the correct axis"
+        },
+        {
+          "html_target": "index.html#ch3-3-2-encode-categories-and-continuous-metadata",
+          "level": 3,
+          "number": "3.2",
+          "title": "Encode categories and continuous metadata"
+        },
+        {
+          "html_target": "index.html#ch3-3-2-1-add-symbols-inside-metadata-cells",
+          "level": 4,
+          "number": "3.2.1",
+          "title": "Add symbols inside metadata cells"
+        },
+        {
+          "html_target": "index.html#ch3-3-3-reserve-a-band-for-a-later-drawing",
+          "level": 3,
+          "number": "3.3",
+          "title": "Reserve a band for a later drawing"
+        },
+        {
+          "html_target": "index.html#ch3-3-4-give-groups-their-own-graphical-regions",
+          "level": 3,
+          "number": "3.4",
+          "title": "Give groups their own graphical regions"
+        },
+        {
+          "html_target": "index.html#ch3-3-4-1-label-the-groups-actually-being-displayed",
+          "level": 4,
+          "number": "3.4.1",
+          "title": "Label the groups actually being displayed"
+        },
+        {
+          "html_target": "index.html#ch3-3-4-2-draw-a-summary-inside-each-block",
+          "level": 4,
+          "number": "3.4.2",
+          "title": "Draw a summary inside each block"
+        },
+        {
+          "html_target": "index.html#ch3-3-5-place-small-local-images-beside-observations",
+          "level": 3,
+          "number": "3.5",
+          "title": "Place small local images beside observations"
+        },
+        {
+          "html_target": "index.html#ch3-3-6-put-measurements-on-a-point-scale",
+          "level": 3,
+          "number": "3.6",
+          "title": "Put measurements on a point scale"
+        },
+        {
+          "html_target": "index.html#ch3-3-7-show-trends-across-the-displayed-item-sequence",
+          "level": 3,
+          "number": "3.7",
+          "title": "Show trends across the displayed item sequence"
+        },
+        {
+          "html_target": "index.html#ch3-3-8-distinguish-counts-signed-offsets-and-proportions",
+          "level": 3,
+          "number": "3.8",
+          "title": "Distinguish counts, signed offsets and proportions"
+        },
+        {
+          "html_target": "index.html#ch3-3-9-retain-replicate-variation-with-boxes",
+          "level": 3,
+          "number": "3.9",
+          "title": "Retain replicate variation with boxes"
+        },
+        {
+          "html_target": "index.html#ch3-3-10-make-histogram-binning-explicit",
+          "level": 3,
+          "number": "3.10",
+          "title": "Make histogram binning explicit"
+        },
+        {
+          "html_target": "index.html#ch3-3-11-choose-a-density-encoding-deliberately",
+          "level": 3,
+          "number": "3.11",
+          "title": "Choose a density encoding deliberately"
+        },
+        {
+          "html_target": "index.html#ch3-3-12-use-overlap-to-compare-distribution-profiles",
+          "level": 3,
+          "number": "3.12",
+          "title": "Use overlap to compare distribution profiles"
+        },
+        {
+          "html_target": "index.html#ch3-3-13-fold-ordered-traces-into-horizon-bands",
+          "level": 3,
+          "number": "3.13",
+          "title": "Fold ordered traces into horizon bands"
+        },
+        {
+          "html_target": "index.html#ch3-3-14-give-text-enough-space-and-a-clear-anchor",
+          "level": 3,
+          "number": "3.14",
+          "title": "Give text enough space and a clear anchor"
+        },
+        {
+          "html_target": "index.html#ch3-3-15-combine-a-number-with-its-bar-length",
+          "level": 3,
+          "number": "3.15",
+          "title": "Combine a number with its bar length"
+        },
+        {
+          "html_target": "index.html#ch3-3-16-assign-your-own-graphics-to-explicit-states",
+          "level": 3,
+          "number": "3.16",
+          "title": "Assign your own graphics to explicit states"
+        },
+        {
+          "html_target": "index.html#ch3-3-17-mark-a-few-observations-without-labelling-every-row",
+          "level": 3,
+          "number": "3.17",
+          "title": "Mark a few observations without labelling every row"
+        },
+        {
+          "html_target": "index.html#ch3-3-18-connect-item-groups-to-a-separate-panel",
+          "level": 3,
+          "number": "3.18",
+          "title": "Connect item groups to a separate panel"
+        },
+        {
+          "html_target": "index.html#ch3-3-19-use-measured-text-boxes-for-longer-notes",
+          "level": 3,
+          "number": "3.19",
+          "title": "Use measured text boxes for longer notes"
+        },
+        {
+          "html_target": "index.html#ch3-3-19-1-construct-and-measure-the-note",
+          "level": 4,
+          "number": "3.19.1",
+          "title": "Construct and measure the note"
+        },
+        {
+          "html_target": "index.html#ch3-3-19-2-connect-notes-to-displayed-row-groups",
+          "level": 4,
+          "number": "3.19.2",
+          "title": "Connect notes to displayed row groups"
+        },
+        {
+          "html_target": "index.html#ch3-3-20-summarise-items-or-orthogonal-slices",
+          "level": 3,
+          "number": "3.20",
+          "title": "Summarise items or orthogonal slices"
+        },
+        {
+          "html_target": "index.html#ch3-3-21-assemble-and-control-complete-annotation-collections",
+          "level": 3,
+          "number": "3.21",
+          "title": "Assemble and control complete annotation collections"
+        },
+        {
+          "html_target": "index.html#ch3-3-21-1-set-common-appearance-and-track-visibility",
+          "level": 4,
+          "number": "3.21.1",
+          "title": "Set common appearance and track visibility"
+        },
+        {
+          "html_target": "index.html#ch3-3-21-2-choose-physical-band-sizes",
+          "level": 4,
+          "number": "3.21.2",
+          "title": "Choose physical band sizes"
+        },
+        {
+          "html_target": "index.html#ch3-3-21-3-set-display-headings-without-changing-track-ids",
+          "level": 4,
+          "number": "3.21.3",
+          "title": "Set display headings without changing track IDs"
+        },
+        {
+          "html_target": "index.html#ch3-3-22-inspect-and-reuse-annotation-objects",
+          "level": 3,
+          "number": "3.22",
+          "title": "Inspect and reuse annotation objects"
+        },
+        {
+          "html_target": "index.html#ch3-3-23-build-a-reusable-annotation-from-a-small-python-rule",
+          "level": 3,
+          "number": "3.23",
+          "title": "Build a reusable annotation from a small Python rule"
+        },
+        {
+          "html_target": "index.html#ch3-3-23-1-use-one-callback-for-every-displayed-item",
+          "level": 4,
+          "number": "3.23.1",
+          "title": "Use one callback for every displayed item"
+        }
+      ],
+      "source_markdown": "ANNOTATIONS.md",
+      "source_markdown_sha256": "88220dd405ce6b74e632c4eef3cb15581c4f70f7032421e937da7bbc9d1e0091",
+      "title": "Add context around the matrix"
+    },
+    {
+      "bundled_markdown": "references/chapters/chapter-04.md",
+      "html_target": "index.html#chapter-4",
+      "number": 4,
+      "sections": [
+        {
+          "html_target": "index.html#ch4-4-1-establish-which-observations-the-panels-share",
+          "level": 3,
+          "number": "4.1",
+          "title": "Establish which observations the panels share"
+        },
+        {
+          "html_target": "index.html#ch4-4-1-1-match-source-identities-rather-than-source-positions",
+          "level": 4,
+          "number": "4.1.1",
+          "title": "Match source identities rather than source positions"
+        },
+        {
+          "html_target": "index.html#ch4-4-1-2-assemble-a-variable-number-of-views",
+          "level": 4,
+          "number": "4.1.2",
+          "title": "Assemble a variable number of views"
+        },
+        {
+          "html_target": "index.html#ch4-4-2-choose-the-reference-for-ordering-and-groups",
+          "level": 3,
+          "number": "4.2",
+          "title": "Choose the reference for ordering and groups"
+        },
+        {
+          "html_target": "index.html#ch4-4-2-1-keep-panel-placement-while-changing-the-ordering-source",
+          "level": 4,
+          "number": "4.2.1",
+          "title": "Keep panel placement while changing the ordering source"
+        },
+        {
+          "html_target": "index.html#ch4-4-2-2-propagate-a-partition-through-every-view",
+          "level": 4,
+          "number": "4.2.2",
+          "title": "Propagate a partition through every view"
+        },
+        {
+          "html_target": "index.html#ch4-4-2-3-configure-the-analysis-before-arranging-the-figure",
+          "level": 4,
+          "number": "4.2.3",
+          "title": "Configure the analysis before arranging the figure"
+        },
+        {
+          "html_target": "index.html#ch4-4-3-budget-physical-space-for-the-cells",
+          "level": 3,
+          "number": "4.3",
+          "title": "Budget physical space for the cells"
+        },
+        {
+          "html_target": "index.html#ch4-4-3-1-separate-cell-body-dimensions-from-total-component-dimensions",
+          "level": 4,
+          "number": "4.3.1",
+          "title": "Separate cell-body dimensions from total component dimensions"
+        },
+        {
+          "html_target": "index.html#ch4-4-3-2-allocate-a-body-width-budget-by-weights",
+          "level": 4,
+          "number": "4.3.2",
+          "title": "Allocate a body-width budget by weights"
+        },
+        {
+          "html_target": "index.html#ch4-4-3-3-set-clearances-between-neighbouring-components",
+          "level": 4,
+          "number": "4.3.3",
+          "title": "Set clearances between neighbouring components"
+        },
+        {
+          "html_target": "index.html#ch4-4-4-give-the-composition-a-clear-heading",
+          "level": 3,
+          "number": "4.4",
+          "title": "Give the composition a clear heading"
+        },
+        {
+          "html_target": "index.html#ch4-4-5-keep-context-tracks-and-cell-bodies-aligned",
+          "level": 3,
+          "number": "4.5",
+          "title": "Keep context tracks and cell bodies aligned"
+        },
+        {
+          "html_target": "index.html#ch4-4-5-1-preserve-physical-track-sizes",
+          "level": 4,
+          "number": "4.5.1",
+          "title": "Preserve physical track sizes"
+        },
+        {
+          "html_target": "index.html#ch4-4-5-2-place-long-annotation-names-before-adding-empty-space",
+          "level": 4,
+          "number": "4.5.2",
+          "title": "Place long annotation names before adding empty space"
+        },
+        {
+          "html_target": "index.html#ch4-4-6-treat-metadata-as-independent-components",
+          "level": 3,
+          "number": "4.6",
+          "title": "Treat metadata as independent components"
+        },
+        {
+          "html_target": "index.html#ch4-4-6-1-compose-a-metadata-only-overview",
+          "level": 4,
+          "number": "4.6.1",
+          "title": "Compose a metadata-only overview"
+        },
+        {
+          "html_target": "index.html#ch4-4-7-stack-views-along-a-shared-column-axis",
+          "level": 3,
+          "number": "4.7",
+          "title": "Stack views along a shared column axis"
+        },
+        {
+          "html_target": "index.html#ch4-4-7-1-move-observation-identity-onto-the-column-axis",
+          "level": 4,
+          "number": "4.7.1",
+          "title": "Move observation identity onto the column axis"
+        },
+        {
+          "html_target": "index.html#ch4-4-7-2-combine-independent-column-tracks-with-attached-row-context",
+          "level": 4,
+          "number": "4.7.2",
+          "title": "Combine independent column tracks with attached row context"
+        },
+        {
+          "html_target": "index.html#ch4-4-8-select-observations-and-components-explicitly",
+          "level": 3,
+          "number": "4.8",
+          "title": "Select observations and components explicitly"
+        },
+        {
+          "html_target": "index.html#ch4-4-8-1-select-rows-and-panels-in-a-horizontal-composition",
+          "level": 4,
+          "number": "4.8.1",
+          "title": "Select rows and panels in a horizontal composition"
+        },
+        {
+          "html_target": "index.html#ch4-4-8-2-select-panels-and-columns-in-a-vertical-composition",
+          "level": 4,
+          "number": "4.8.2",
+          "title": "Select panels and columns in a vertical composition"
+        },
+        {
+          "html_target": "index.html#ch4-4-9-render-the-figure-and-inspect-its-resolved-structure",
+          "level": 3,
+          "number": "4.9",
+          "title": "Render the figure and inspect its resolved structure"
+        },
+        {
+          "html_target": "index.html#ch4-4-9-1-save-files-or-obtain-svg-text",
+          "level": 4,
+          "number": "4.9.1",
+          "title": "Save files or obtain SVG text"
+        },
+        {
+          "html_target": "index.html#ch4-4-9-2-recover-source-positions-ids-and-linkage-arrays",
+          "level": 4,
+          "number": "4.9.2",
+          "title": "Recover source positions, IDs and linkage arrays"
+        },
+        {
+          "html_target": "index.html#ch4-4-10-apply-visual-defaults-within-a-controlled-context",
+          "level": 3,
+          "number": "4.10",
+          "title": "Apply visual defaults within a controlled context"
+        },
+        {
+          "html_target": "index.html#ch4-4-11-add-final-margins-without-stretching-the-data",
+          "level": 3,
+          "number": "4.11",
+          "title": "Add final margins without stretching the data"
+        }
+      ],
+      "source_markdown": "COMPOSITION.md",
+      "source_markdown_sha256": "189b100252acadc72fcdfaad28ab86e42e8710cefa95a40f90a7709cd95a3ed4",
+      "title": "Compose aligned views"
+    },
+    {
+      "bundled_markdown": "references/chapters/chapter-05.md",
+      "html_target": "index.html#chapter-5",
+      "number": 5,
+      "sections": [
+        {
+          "html_target": "index.html#ch5-5-1-start-with-the-colour-mapping",
+          "level": 3,
+          "number": "5.1",
+          "title": "Start with the colour mapping"
+        },
+        {
+          "html_target": "index.html#ch5-5-1-1-separate-colour-anchors-from-reading-marks",
+          "level": 4,
+          "number": "5.1.1",
+          "title": "Separate colour anchors from reading marks"
+        },
+        {
+          "html_target": "index.html#ch5-5-1-2-keep-category-identity-and-missingness-explicit",
+          "level": 4,
+          "number": "5.1.2",
+          "title": "Keep category identity and missingness explicit"
+        },
+        {
+          "html_target": "index.html#ch5-5-2-make-a-numeric-key-readable",
+          "level": 3,
+          "number": "5.2",
+          "title": "Make a numeric key readable"
+        },
+        {
+          "html_target": "index.html#ch5-5-2-1-control-the-bar-body-and-orientation",
+          "level": 4,
+          "number": "5.2.1",
+          "title": "Control the bar body and orientation"
+        },
+        {
+          "html_target": "index.html#ch5-5-2-2-style-the-text-that-carries-the-meaning",
+          "level": 4,
+          "number": "5.2.2",
+          "title": "Style the text that carries the meaning"
+        },
+        {
+          "html_target": "index.html#ch5-5-2-3-resolve-nearby-labels-without-moving-their-values",
+          "level": 4,
+          "number": "5.2.3",
+          "title": "Resolve nearby labels without moving their values"
+        },
+        {
+          "html_target": "index.html#ch5-5-2-4-choose-tick-bands-and-precision",
+          "level": 4,
+          "number": "5.2.4",
+          "title": "Choose tick bands and precision"
+        },
+        {
+          "html_target": "index.html#ch5-5-3-explain-deliberate-changes-in-scale-geometry",
+          "level": 3,
+          "number": "5.3",
+          "title": "Explain deliberate changes in scale geometry"
+        },
+        {
+          "html_target": "index.html#ch5-5-3-1-reverse-presentation-while-retaining-the-mapping",
+          "level": 4,
+          "number": "5.3.1",
+          "title": "Reverse presentation while retaining the mapping"
+        },
+        {
+          "html_target": "index.html#ch5-5-3-2-give-intervals-equal-or-weighted-visual-lengths",
+          "level": 4,
+          "number": "5.3.2",
+          "title": "Give intervals equal or weighted visual lengths"
+        },
+        {
+          "html_target": "index.html#ch5-5-3-3-distinguish-a-colour-threshold-from-a-data-claim",
+          "level": 4,
+          "number": "5.3.3",
+          "title": "Distinguish a colour threshold from a data claim"
+        },
+        {
+          "html_target": "index.html#ch5-5-4-arrange-named-keys-for-categories",
+          "level": 3,
+          "number": "5.4",
+          "title": "Arrange named keys for categories"
+        },
+        {
+          "html_target": "index.html#ch5-5-4-1-sample-reference-colours-without-binning-the-matrix",
+          "level": 4,
+          "number": "5.4.1",
+          "title": "Sample reference colours without binning the matrix"
+        },
+        {
+          "html_target": "index.html#ch5-5-4-2-fill-rows-or-columns-in-a-predictable-order",
+          "level": 4,
+          "number": "5.4.2",
+          "title": "Fill rows or columns in a predictable order"
+        },
+        {
+          "html_target": "index.html#ch5-5-4-3-allow-descriptions-to-occupy-multiple-lines",
+          "level": 4,
+          "number": "5.4.3",
+          "title": "Allow descriptions to occupy multiple lines"
+        },
+        {
+          "html_target": "index.html#ch5-5-5-match-the-marks-used-in-the-figure",
+          "level": 3,
+          "number": "5.5",
+          "title": "Match the marks used in the figure"
+        },
+        {
+          "html_target": "index.html#ch5-5-5-1-use-symbols-with-distinct-visual-roles",
+          "level": 4,
+          "number": "5.5.1",
+          "title": "Use symbols with distinct visual roles"
+        },
+        {
+          "html_target": "index.html#ch5-5-5-2-draw-an-explicit-custom-key",
+          "level": 4,
+          "number": "5.5.2",
+          "title": "Draw an explicit custom key"
+        },
+        {
+          "html_target": "index.html#ch5-5-6-pack-and-measure-a-complete-explanation",
+          "level": 3,
+          "number": "5.6",
+          "title": "Pack and measure a complete explanation"
+        },
+        {
+          "html_target": "index.html#ch5-5-6-1-wrap-complete-legends-within-physical-bounds",
+          "level": 4,
+          "number": "5.6.1",
+          "title": "Wrap complete legends within physical bounds"
+        },
+        {
+          "html_target": "index.html#ch5-5-6-2-measure-the-object-that-will-actually-be-exported",
+          "level": 4,
+          "number": "5.6.2",
+          "title": "Measure the object that will actually be exported"
+        },
+        {
+          "html_target": "index.html#ch5-5-7-attach-keys-to-their-source-tracks",
+          "level": 3,
+          "number": "5.7",
+          "title": "Attach keys to their source tracks"
+        },
+        {
+          "html_target": "index.html#ch5-5-7-1-configure-numeric-and-categorical-context-together",
+          "level": 4,
+          "number": "5.7.1",
+          "title": "Configure numeric and categorical context together"
+        },
+        {
+          "html_target": "index.html#ch5-5-7-2-hide-a-key-while-retaining-its-observations",
+          "level": 4,
+          "number": "5.7.2",
+          "title": "Hide a key while retaining its observations"
+        },
+        {
+          "html_target": "index.html#ch5-5-7-3-change-automatic-key-presentation-without-changing-cells",
+          "level": 4,
+          "number": "5.7.3",
+          "title": "Change automatic key presentation without changing cells"
+        },
+        {
+          "html_target": "index.html#ch5-5-8-place-and-share-explanations-across-panels",
+          "level": 3,
+          "number": "5.8",
+          "title": "Place and share explanations across panels"
+        },
+        {
+          "html_target": "index.html#ch5-5-8-1-separate-the-location-from-each-key-s-direction",
+          "level": 4,
+          "number": "5.8.1",
+          "title": "Separate the location from each key's direction"
+        },
+        {
+          "html_target": "index.html#ch5-5-8-2-move-annotations-into-the-matrix-key-region",
+          "level": 4,
+          "number": "5.8.2",
+          "title": "Move annotations into the matrix-key region"
+        },
+        {
+          "html_target": "index.html#ch5-5-8-3-share-only-definitions-that-mean-the-same-thing",
+          "level": 4,
+          "number": "5.8.3",
+          "title": "Share only definitions that mean the same thing"
+        },
+        {
+          "html_target": "index.html#ch5-5-9-add-and-reuse-custom-explanations",
+          "level": 3,
+          "number": "5.9",
+          "title": "Add and reuse custom explanations"
+        },
+        {
+          "html_target": "index.html#ch5-5-9-1-add-semantic-keys-for-complex-marks",
+          "level": 4,
+          "number": "5.9.1",
+          "title": "Add semantic keys for complex marks"
+        },
+        {
+          "html_target": "index.html#ch5-5-9-2-extract-a-key-from-a-configured-source",
+          "level": 4,
+          "number": "5.9.2",
+          "title": "Extract a key from a configured source"
+        }
+      ],
+      "source_markdown": "LEGENDS.md",
+      "source_markdown_sha256": "9e11b63ee807b269a7426428b9a7d767210b2243bb8005a0fc8e66bebe4de405",
+      "title": "Explain colours and symbols"
+    },
+    {
+      "bundled_markdown": "references/chapters/chapter-06.md",
+      "html_target": "index.html#chapter-6",
+      "number": 6,
+      "sections": [
+        {
+          "html_target": "index.html#ch6-6-1-register-marks-on-an-object",
+          "level": 3,
+          "number": "6.1",
+          "title": "Register marks on an object"
+        },
+        {
+          "html_target": "index.html#ch6-6-1-1-separate-preparation-from-drawing",
+          "level": 4,
+          "number": "6.1.1",
+          "title": "Separate preparation from drawing"
+        },
+        {
+          "html_target": "index.html#ch6-6-1-2-discover-the-regions-that-actually-exist",
+          "level": 4,
+          "number": "6.1.2",
+          "title": "Discover the regions that actually exist"
+        },
+        {
+          "html_target": "index.html#ch6-6-2-choose-the-coordinate-system-deliberately",
+          "level": 3,
+          "number": "6.2",
+          "title": "Choose the coordinate system deliberately"
+        },
+        {
+          "html_target": "index.html#ch6-6-2-1-draw-rectangles-lines-circles-and-text",
+          "level": 4,
+          "number": "6.2.1",
+          "title": "Draw rectangles, lines, circles and text"
+        },
+        {
+          "html_target": "index.html#ch6-6-2-2-relate-fractions-to-physical-measurements",
+          "level": 4,
+          "number": "6.2.2",
+          "title": "Relate fractions to physical measurements"
+        },
+        {
+          "html_target": "index.html#ch6-6-2-3-inset-a-frame-and-give-it-numeric-domains",
+          "level": 4,
+          "number": "6.2.3",
+          "title": "Inset a frame and give it numeric domains"
+        },
+        {
+          "html_target": "index.html#ch6-6-2-4-match-the-scale-of-an-existing-numeric-track",
+          "level": 4,
+          "number": "6.2.4",
+          "title": "Match the scale of an existing numeric track"
+        },
+        {
+          "html_target": "index.html#ch6-6-3-target-the-final-order-and-selected-slices",
+          "level": 3,
+          "number": "6.3",
+          "title": "Target the final order and selected slices"
+        },
+        {
+          "html_target": "index.html#ch6-6-3-1-locate-an-observation-by-source-identity",
+          "level": 4,
+          "number": "6.3.1",
+          "title": "Locate an observation by source identity"
+        },
+        {
+          "html_target": "index.html#ch6-6-3-2-select-a-row-slice-column-slice-or-tile",
+          "level": 4,
+          "number": "6.3.2",
+          "title": "Select a row slice, column slice or tile"
+        },
+        {
+          "html_target": "index.html#ch6-6-3-3-follow-visible-name-envelopes",
+          "level": 4,
+          "number": "6.3.3",
+          "title": "Follow visible name envelopes"
+        },
+        {
+          "html_target": "index.html#ch6-6-3-4-keep-slice-titles-attached-to-their-own-slice",
+          "level": 4,
+          "number": "6.3.4",
+          "title": "Keep slice titles attached to their own slice"
+        },
+        {
+          "html_target": "index.html#ch6-6-3-5-explain-spans-in-an-existing-hierarchy",
+          "level": 4,
+          "number": "6.3.5",
+          "title": "Explain spans in an existing hierarchy"
+        },
+        {
+          "html_target": "index.html#ch6-6-4-annotate-the-context-bands-precisely",
+          "level": 3,
+          "number": "6.4",
+          "title": "Annotate the context bands precisely"
+        },
+        {
+          "html_target": "index.html#ch6-6-4-1-let-each-annotation-follow-its-own-axis",
+          "level": 4,
+          "number": "6.4.1",
+          "title": "Let each annotation follow its own axis"
+        },
+        {
+          "html_target": "index.html#ch6-6-4-2-disambiguate-repeated-track-labels",
+          "level": 4,
+          "number": "6.4.2",
+          "title": "Disambiguate repeated track labels"
+        },
+        {
+          "html_target": "index.html#ch6-6-4-3-draw-brackets-in-a-reserved-side-band",
+          "level": 4,
+          "number": "6.4.3",
+          "title": "Draw brackets in a reserved side band"
+        },
+        {
+          "html_target": "index.html#ch6-6-5-add-explanations-to-complete-compositions",
+          "level": 3,
+          "number": "6.5",
+          "title": "Add explanations to complete compositions"
+        },
+        {
+          "html_target": "index.html#ch6-6-5-1-use-the-same-target-in-horizontal-and-vertical-layouts",
+          "level": 4,
+          "number": "6.5.1",
+          "title": "Use the same target in horizontal and vertical layouts"
+        },
+        {
+          "html_target": "index.html#ch6-6-5-2-reserve-margins-before-adding-headings",
+          "level": 4,
+          "number": "6.5.2",
+          "title": "Reserve margins before adding headings"
+        },
+        {
+          "html_target": "index.html#ch6-6-5-3-make-the-summary-calculation-explicit",
+          "level": 4,
+          "number": "6.5.3",
+          "title": "Make the summary calculation explicit"
+        },
+        {
+          "html_target": "index.html#ch6-6-6-keep-marks-consistent-with-exported-data",
+          "level": 3,
+          "number": "6.6",
+          "title": "Keep marks consistent with exported data"
+        },
+        {
+          "html_target": "index.html#ch6-6-6-1-place-distribution-quantiles-on-value-bins",
+          "level": 4,
+          "number": "6.6.1",
+          "title": "Place distribution quantiles on value bins"
+        },
+        {
+          "html_target": "index.html#ch6-6-6-2-export-the-full-page-or-a-measured-crop",
+          "level": 4,
+          "number": "6.6.2",
+          "title": "Export the full page or a measured crop"
+        },
+        {
+          "html_target": "index.html#ch6-6-6-3-make-repeated-exports-reproducible",
+          "level": 4,
+          "number": "6.6.3",
+          "title": "Make repeated exports reproducible"
+        },
+        {
+          "html_target": "index.html#ch6-6-7-drawing-contract-and-practical-limits",
+          "level": 3,
+          "number": "6.7",
+          "title": "Drawing contract and practical limits"
+        }
+      ],
+      "source_markdown": "DECORATION.md",
+      "source_markdown_sha256": "2b03ed97746a1e4d476ed0eb39c722d1474fd8c3468af6901777b487e9e0e6fe",
+      "title": "Add marks to resolved views"
+    },
+    {
+      "bundled_markdown": "references/chapters/chapter-07.md",
+      "html_target": "index.html#chapter-7",
+      "number": 7,
+      "sections": [
+        {
+          "html_target": "index.html#ch7-7-1-understand-what-a-cell-and-a-summary-count",
+          "level": 3,
+          "number": "7.1",
+          "title": "Understand what a cell and a summary count"
+        },
+        {
+          "html_target": "index.html#ch7-7-1-1-start-with-a-named-event-table",
+          "level": 4,
+          "number": "7.1.1",
+          "title": "Start with a named event table"
+        },
+        {
+          "html_target": "index.html#ch7-7-1-2-separate-type-occurrences-from-affected-runs",
+          "level": 4,
+          "number": "7.1.2",
+          "title": "Separate type occurrences from affected runs"
+        },
+        {
+          "html_target": "index.html#ch7-7-1-3-read-an-oncoprint-of-gene-alterations",
+          "level": 4,
+          "number": "7.1.3",
+          "title": "Read an OncoPrint of gene alterations"
+        },
+        {
+          "html_target": "index.html#ch7-7-2-choose-an-input-representation",
+          "level": 3,
+          "number": "7.2",
+          "title": "Choose an input representation"
+        },
+        {
+          "html_target": "index.html#ch7-7-2-1-parse-scalar-strings-deliberately",
+          "level": 4,
+          "number": "7.2.1",
+          "title": "Parse scalar strings deliberately"
+        },
+        {
+          "html_target": "index.html#ch7-7-2-2-use-a-binary-matrix-for-each-type",
+          "level": 4,
+          "number": "7.2.2",
+          "title": "Use a binary matrix for each type"
+        },
+        {
+          "html_target": "index.html#ch7-7-2-3-align-incomplete-identity-sets-explicitly",
+          "level": 4,
+          "number": "7.2.3",
+          "title": "Align incomplete identity sets explicitly"
+        },
+        {
+          "html_target": "index.html#ch7-7-2-4-import-a-local-tabular-source-without-losing-labels",
+          "level": 4,
+          "number": "7.2.4",
+          "title": "Import a local tabular source without losing labels"
+        },
+        {
+          "html_target": "index.html#ch7-7-2-5-build-an-oncoprint-from-long-form-event-records",
+          "level": 4,
+          "number": "7.2.5",
+          "title": "Build an OncoPrint from long-form event records"
+        },
+        {
+          "html_target": "index.html#ch7-7-3-design-event-marks-and-their-explanation",
+          "level": 3,
+          "number": "7.3",
+          "title": "Design event marks and their explanation"
+        },
+        {
+          "html_target": "index.html#ch7-7-3-1-generate-rectangles-and-circles",
+          "level": 4,
+          "number": "7.3.1",
+          "title": "Generate rectangles and circles"
+        },
+        {
+          "html_target": "index.html#ch7-7-3-2-make-the-layer-order-visible",
+          "level": 4,
+          "number": "7.3.2",
+          "title": "Make the layer order visible"
+        },
+        {
+          "html_target": "index.html#ch7-7-3-3-distinguish-the-base-field-from-a-background-callback",
+          "level": 4,
+          "number": "7.3.3",
+          "title": "Distinguish the base field from a background callback"
+        },
+        {
+          "html_target": "index.html#ch7-7-3-4-handle-the-whole-active-combination-in-one-callback",
+          "level": 4,
+          "number": "7.3.4",
+          "title": "Handle the whole active combination in one callback"
+        },
+        {
+          "html_target": "index.html#ch7-7-3-5-preview-the-combinations-before-building-a-large-view",
+          "level": 4,
+          "number": "7.3.5",
+          "title": "Preview the combinations before building a large view"
+        },
+        {
+          "html_target": "index.html#ch7-7-4-add-secondary-information-without-double-counting-it",
+          "level": 3,
+          "number": "7.4",
+          "title": "Add secondary information without double-counting it"
+        },
+        {
+          "html_target": "index.html#ch7-7-4-1-select-the-primary-types-for-bars-and-percentages",
+          "level": 4,
+          "number": "7.4.1",
+          "title": "Select the primary types for bars and percentages"
+        },
+        {
+          "html_target": "index.html#ch7-7-4-2-batch-callbacks-with-the-same-semantics",
+          "level": 4,
+          "number": "7.4.2",
+          "title": "Batch callbacks with the same semantics"
+        },
+        {
+          "html_target": "index.html#ch7-7-4-3-interpret-optional-indices-after-layout",
+          "level": 4,
+          "number": "7.4.3",
+          "title": "Interpret optional indices after layout"
+        },
+        {
+          "html_target": "index.html#ch7-7-5-control-the-displayed-structure",
+          "level": 3,
+          "number": "7.5",
+          "title": "Control the displayed structure"
+        },
+        {
+          "html_target": "index.html#ch7-7-5-1-give-names-and-percentages-their-own-space",
+          "level": 4,
+          "number": "7.5.1",
+          "title": "Give names and percentages their own space"
+        },
+        {
+          "html_target": "index.html#ch7-7-5-2-filter-empty-display-axes-with-a-stated-denominator",
+          "level": 4,
+          "number": "7.5.2",
+          "title": "Filter empty display axes with a stated denominator"
+        },
+        {
+          "html_target": "index.html#ch7-7-5-3-choose-input-pattern-or-explicit-order",
+          "level": 4,
+          "number": "7.5.3",
+          "title": "Choose input, pattern or explicit order"
+        },
+        {
+          "html_target": "index.html#ch7-7-5-4-use-named-groups-and-physical-gaps",
+          "level": 4,
+          "number": "7.5.4",
+          "title": "Use named groups and physical gaps"
+        },
+        {
+          "html_target": "index.html#ch7-7-6-configure-the-event-summaries",
+          "level": 3,
+          "number": "7.6",
+          "title": "Configure the event summaries"
+        },
+        {
+          "html_target": "index.html#ch7-7-6-1-select-types-and-dimensions-independently-on-each-axis",
+          "level": 4,
+          "number": "7.6.1",
+          "title": "Select types and dimensions independently on each axis"
+        },
+        {
+          "html_target": "index.html#ch7-7-6-2-read-stacked-fractions-as-co-occurring-type-fractions",
+          "level": 4,
+          "number": "7.6.2",
+          "title": "Read stacked fractions as co-occurring type fractions"
+        },
+        {
+          "html_target": "index.html#ch7-7-6-3-move-a-summary-and-reverse-its-numeric-axis",
+          "level": 4,
+          "number": "7.6.3",
+          "title": "Move a summary and reverse its numeric axis"
+        },
+        {
+          "html_target": "index.html#ch7-7-6-4-combine-summaries-with-identity-bound-metadata",
+          "level": 4,
+          "number": "7.6.4",
+          "title": "Combine summaries with identity-bound metadata"
+        },
+        {
+          "html_target": "index.html#ch7-7-7-assemble-related-panels-with-matching-identities",
+          "level": 3,
+          "number": "7.7",
+          "title": "Assemble related panels with matching identities"
+        },
+        {
+          "html_target": "index.html#ch7-7-7-1-compare-events-with-a-numeric-module-panel",
+          "level": 4,
+          "number": "7.7.1",
+          "title": "Compare events with a numeric module panel"
+        },
+        {
+          "html_target": "index.html#ch7-7-7-2-compare-events-with-numeric-run-metrics",
+          "level": 4,
+          "number": "7.7.2",
+          "title": "Compare events with numeric run metrics"
+        },
+        {
+          "html_target": "index.html#ch7-7-7-3-apply-shared-row-groups-to-the-composition",
+          "level": 4,
+          "number": "7.7.3",
+          "title": "Apply shared row groups to the composition"
+        },
+        {
+          "html_target": "index.html#ch7-7-7-4-preserve-source-meaning-through-object-operations",
+          "level": 4,
+          "number": "7.7.4",
+          "title": "Preserve source meaning through object operations"
+        },
+        {
+          "html_target": "index.html#ch7-7-7-5-rebuild-when-the-intended-cohort-changes",
+          "level": 4,
+          "number": "7.7.5",
+          "title": "Rebuild when the intended cohort changes"
+        },
+        {
+          "html_target": "index.html#ch7-7-8-export-and-inspect-the-source-contract",
+          "level": 3,
+          "number": "7.8",
+          "title": "Export and inspect the source contract"
+        }
+      ],
+      "source_markdown": "EVENTS.md",
+      "source_markdown_sha256": "4c21b9eea395eee0a180e99a199c98d876db63f833fe28ddcb7baf56652c902a",
+      "title": "Read multi-event patterns"
+    },
+    {
+      "bundled_markdown": "references/chapters/chapter-08.md",
+      "html_target": "index.html#chapter-8",
+      "number": 8,
+      "sections": [
+        {
+          "html_target": "index.html#ch8-8-1-start-with-a-small-overlap-view",
+          "level": 3,
+          "number": "8.1",
+          "title": "Start with a small overlap view"
+        },
+        {
+          "html_target": "index.html#ch8-8-2-prepare-membership-and-its-universe",
+          "level": 3,
+          "number": "8.2",
+          "title": "Prepare membership and its universe"
+        },
+        {
+          "html_target": "index.html#ch8-8-2-1-use-lists-or-a-binary-source-table",
+          "level": 4,
+          "number": "8.2.1",
+          "title": "Use lists or a binary source table"
+        },
+        {
+          "html_target": "index.html#ch8-8-2-2-specify-known-outside-identities",
+          "level": 4,
+          "number": "8.2.2",
+          "title": "Specify known outside identities"
+        },
+        {
+          "html_target": "index.html#ch8-8-2-3-supply-an-outside-count-when-ids-are-unavailable",
+          "level": 4,
+          "number": "8.2.3",
+          "title": "Supply an outside count when IDs are unavailable"
+        },
+        {
+          "html_target": "index.html#ch8-8-3-give-each-query-a-precise-meaning",
+          "level": 3,
+          "number": "8.3",
+          "title": "Give each query a precise meaning"
+        },
+        {
+          "html_target": "index.html#ch8-8-3-1-compare-distinct-intersect-and-union",
+          "level": 4,
+          "number": "8.3.1",
+          "title": "Compare distinct, intersect and union"
+        },
+        {
+          "html_target": "index.html#ch8-8-3-2-use-a-measure-other-than-item-count",
+          "level": 4,
+          "number": "8.3.2",
+          "title": "Use a measure other than item count"
+        },
+        {
+          "html_target": "index.html#ch8-8-4-inspect-select-and-align-combination-matrices",
+          "level": 3,
+          "number": "8.4",
+          "title": "Inspect, select and align combination matrices"
+        },
+        {
+          "html_target": "index.html#ch8-8-4-1-separate-bits-measures-and-source-membership",
+          "level": 4,
+          "number": "8.4.1",
+          "title": "Separate bits, measures and source membership"
+        },
+        {
+          "html_target": "index.html#ch8-8-4-2-filter-displayed-queries",
+          "level": 4,
+          "number": "8.4.2",
+          "title": "Filter displayed queries"
+        },
+        {
+          "html_target": "index.html#ch8-8-4-3-rebuild-queries-when-the-selected-sets-change",
+          "level": 4,
+          "number": "8.4.3",
+          "title": "Rebuild queries when the selected sets change"
+        },
+        {
+          "html_target": "index.html#ch8-8-4-4-include-empty-sets-and-absent-queries",
+          "level": 4,
+          "number": "8.4.4",
+          "title": "Include empty sets and absent queries"
+        },
+        {
+          "html_target": "index.html#ch8-8-4-5-normalize-several-sources-to-shared-queries",
+          "level": 4,
+          "number": "8.4.5",
+          "title": "Normalize several sources to shared queries"
+        },
+        {
+          "html_target": "index.html#ch8-8-5-control-orientation-order-and-marks",
+          "level": 3,
+          "number": "8.5",
+          "title": "Control orientation, order and marks"
+        },
+        {
+          "html_target": "index.html#ch8-8-5-1-set-the-plot-orientation-explicitly",
+          "level": 4,
+          "number": "8.5.1",
+          "title": "Set the plot orientation explicitly"
+        },
+        {
+          "html_target": "index.html#ch8-8-5-2-build-complete-display-permutations",
+          "level": 4,
+          "number": "8.5.2",
+          "title": "Build complete display permutations"
+        },
+        {
+          "html_target": "index.html#ch8-8-5-3-style-dots-connectors-and-backgrounds",
+          "level": 4,
+          "number": "8.5.3",
+          "title": "Style dots, connectors and backgrounds"
+        },
+        {
+          "html_target": "index.html#ch8-8-5-4-highlight-named-query-patterns",
+          "level": 4,
+          "number": "8.5.4",
+          "title": "Highlight named query patterns"
+        },
+        {
+          "html_target": "index.html#ch8-8-6-design-summaries-and-companion-panels",
+          "level": 3,
+          "number": "8.6",
+          "title": "Design summaries and companion panels"
+        },
+        {
+          "html_target": "index.html#ch8-8-6-1-give-bars-explicit-scales-and-label-space",
+          "level": 4,
+          "number": "8.6.1",
+          "title": "Give bars explicit scales and label space"
+        },
+        {
+          "html_target": "index.html#ch8-8-6-2-choose-the-side-and-count-direction",
+          "level": 4,
+          "number": "8.6.2",
+          "title": "Choose the side and count direction"
+        },
+        {
+          "html_target": "index.html#ch8-8-6-3-combine-size-bars-with-metadata",
+          "level": 4,
+          "number": "8.6.3",
+          "title": "Combine size bars with metadata"
+        },
+        {
+          "html_target": "index.html#ch8-8-6-4-share-one-dot-field-across-several-measures",
+          "level": 4,
+          "number": "8.6.4",
+          "title": "Share one dot field across several measures"
+        },
+        {
+          "html_target": "index.html#ch8-8-6-5-add-a-native-overlay-to-resolved-geometry",
+          "level": 4,
+          "number": "8.6.5",
+          "title": "Add a native overlay to resolved geometry"
+        },
+        {
+          "html_target": "index.html#ch8-8-6-6-align-set-rows-with-a-numeric-companion",
+          "level": 4,
+          "number": "8.6.6",
+          "title": "Align set rows with a numeric companion"
+        },
+        {
+          "html_target": "index.html#ch8-8-6-7-align-query-columns-with-a-numeric-companion",
+          "level": 4,
+          "number": "8.6.7",
+          "title": "Align query columns with a numeric companion"
+        },
+        {
+          "html_target": "index.html#ch8-8-6-8-distinguish-a-display-edit-from-a-new-source",
+          "level": 4,
+          "number": "8.6.8",
+          "title": "Distinguish a display edit from a new source"
+        },
+        {
+          "html_target": "index.html#ch8-8-7-compare-groups-from-a-local-task-table",
+          "level": 3,
+          "number": "8.7",
+          "title": "Compare groups from a local task table"
+        },
+        {
+          "html_target": "index.html#ch8-8-7-1-import-a-reproducible-source",
+          "level": 4,
+          "number": "8.7.1",
+          "title": "Import a reproducible source"
+        },
+        {
+          "html_target": "index.html#ch8-8-7-2-compare-counts-with-shared-ranges",
+          "level": 4,
+          "number": "8.7.2",
+          "title": "Compare counts with shared ranges"
+        },
+        {
+          "html_target": "index.html#ch8-8-7-3-compare-fractions-with-named-denominators",
+          "level": 4,
+          "number": "8.7.3",
+          "title": "Compare fractions with named denominators"
+        },
+        {
+          "html_target": "index.html#ch8-8-7-4-inspect-measurements-within-each-query",
+          "level": 4,
+          "number": "8.7.4",
+          "title": "Inspect measurements within each query"
+        },
+        {
+          "html_target": "index.html#ch8-8-8-work-with-covered-ranges",
+          "level": 3,
+          "number": "8.8",
+          "title": "Work with covered ranges"
+        },
+        {
+          "html_target": "index.html#ch8-8-8-1-count-coverage-rather-than-input-records",
+          "level": 4,
+          "number": "8.8.1",
+          "title": "Count coverage rather than input records"
+        },
+        {
+          "html_target": "index.html#ch8-8-8-2-clip-to-known-coordinates-and-extract-the-outside-ranges",
+          "level": 4,
+          "number": "8.8.2",
+          "title": "Clip to known coordinates and extract the outside ranges"
+        },
+        {
+          "html_target": "index.html#ch8-8-8-3-add-range-level-summaries-and-readable-units",
+          "level": 4,
+          "number": "8.8.3",
+          "title": "Add range-level summaries and readable units"
+        },
+        {
+          "html_target": "index.html#ch8-8-8-4-declare-coordinate-strand-and-budget-policies",
+          "level": 4,
+          "number": "8.8.4",
+          "title": "Declare coordinate, strand and budget policies"
+        },
+        {
+          "html_target": "index.html#ch8-8-9-export-and-use-the-function-reference",
+          "level": 3,
+          "number": "8.9",
+          "title": "Export and use the function reference"
+        }
+      ],
+      "source_markdown": "SETS.md",
+      "source_markdown_sha256": "4cbad0efaaf8dbbf2ad4ff40240065ece98d12c86aa32fd91d3d2d59f5090886",
+      "title": "Explore set overlaps"
+    },
+    {
+      "bundled_markdown": "references/chapters/chapter-09.md",
+      "html_target": "index.html#chapter-9",
+      "number": 9,
+      "sections": [
+        {
+          "html_target": "index.html#ch9-9-1-build-a-heatmap-with-pheatmap",
+          "level": 3,
+          "number": "9.1",
+          "title": "Build a heatmap with pheatmap"
+        },
+        {
+          "html_target": "index.html#ch9-9-1-1-cluster-and-label-a-calibration-matrix",
+          "level": 4,
+          "number": "9.1.1",
+          "title": "Cluster and label a calibration matrix"
+        },
+        {
+          "html_target": "index.html#ch9-9-1-2-map-familiar-arguments-to-tilesig",
+          "level": 4,
+          "number": "9.1.2",
+          "title": "Map familiar arguments to TileSig"
+        },
+        {
+          "html_target": "index.html#ch9-9-1-3-inspect-the-order-and-compare-a-reference",
+          "level": 4,
+          "number": "9.1.3",
+          "title": "Inspect the order and compare a reference"
+        },
+        {
+          "html_target": "index.html#ch9-9-2-align-a-matplotlib-chart-with-a-heatmap",
+          "level": 3,
+          "number": "9.2",
+          "title": "Align a Matplotlib chart with a heatmap"
+        },
+        {
+          "html_target": "index.html#ch9-9-2-1-match-the-profile-to-the-matrix-columns",
+          "level": 4,
+          "number": "9.2.1",
+          "title": "Match the profile to the matrix columns"
+        },
+        {
+          "html_target": "index.html#ch9-9-2-2-export-the-assembled-figure",
+          "level": 4,
+          "number": "9.2.2",
+          "title": "Export the assembled figure"
+        },
+        {
+          "html_target": "index.html#ch9-9-3-style-text-in-native-figures",
+          "level": 3,
+          "number": "9.3",
+          "title": "Style text in native figures"
+        },
+        {
+          "html_target": "index.html#ch9-9-3-1-titles-and-slice-titles",
+          "level": 4,
+          "number": "9.3.1",
+          "title": "Titles and slice titles"
+        },
+        {
+          "html_target": "index.html#ch9-9-3-2-row-and-column-names",
+          "level": 4,
+          "number": "9.3.2",
+          "title": "Row and column names"
+        },
+        {
+          "html_target": "index.html#ch9-9-3-3-annotation-titles",
+          "level": 4,
+          "number": "9.3.3",
+          "title": "Annotation titles"
+        },
+        {
+          "html_target": "index.html#ch9-9-3-4-annotation-text",
+          "level": 4,
+          "number": "9.3.4",
+          "title": "Annotation text"
+        },
+        {
+          "html_target": "index.html#ch9-9-3-5-legend-text",
+          "level": 4,
+          "number": "9.3.5",
+          "title": "Legend text"
+        },
+        {
+          "html_target": "index.html#ch9-9-3-6-format-separate-segments-in-a-text-box",
+          "level": 4,
+          "number": "9.3.6",
+          "title": "Format separate segments in a text box"
+        },
+        {
+          "html_target": "index.html#ch9-9-4-display-a-static-heatmap-in-streamlit",
+          "level": 3,
+          "number": "9.4",
+          "title": "Display a static heatmap in Streamlit"
+        },
+        {
+          "html_target": "index.html#ch9-9-4-1-run-the-example-app",
+          "level": 4,
+          "number": "9.4.1",
+          "title": "Run the example app"
+        },
+        {
+          "html_target": "index.html#ch9-9-4-2-hand-an-svg-to-the-app",
+          "level": 4,
+          "number": "9.4.2",
+          "title": "Hand an SVG to the app"
+        },
+        {
+          "html_target": "index.html#ch9-9-5-draw-directly-in-the-rstudio-plots-pane",
+          "level": 3,
+          "number": "9.5",
+          "title": "Draw directly in the RStudio Plots pane"
+        },
+        {
+          "html_target": "index.html#ch9-9-5-1-pass-an-r-matrix-to-tilesig",
+          "level": 4,
+          "number": "9.5.1",
+          "title": "Pass an R matrix to TileSig"
+        },
+        {
+          "html_target": "index.html#ch9-9-5-2-memory-after-loading-a-large-matrix-in-r",
+          "level": 4,
+          "number": "9.5.2",
+          "title": "Memory after loading a large matrix in R"
+        }
+      ],
+      "source_markdown": "INTEGRATIONS.md",
+      "source_markdown_sha256": "1cd937677dc877f8546659226568de2964d69a28f4c52d52775618b12a30f23d",
+      "title": "Take TileSig into other workflows"
+    },
+    {
+      "bundled_markdown": "references/chapters/chapter-10.md",
+      "html_target": "index.html#chapter-10",
+      "number": 10,
+      "sections": [
+        {
+          "html_target": "index.html#ch10-10-1-read-distributions-on-a-common-scale",
+          "level": 3,
+          "number": "10.1",
+          "title": "Read distributions on a common scale"
+        },
+        {
+          "html_target": "index.html#ch10-10-1-1-show-shape-quantiles-and-the-mean",
+          "level": 4,
+          "number": "10.1.1",
+          "title": "Show shape, quantiles and the mean"
+        },
+        {
+          "html_target": "index.html#ch10-10-1-2-cluster-samples-and-align-an-observation-count",
+          "level": 4,
+          "number": "10.1.2",
+          "title": "Cluster samples and align an observation count"
+        },
+        {
+          "html_target": "index.html#ch10-10-1-3-choose-histogram-counts-proportions-or-densities",
+          "level": 4,
+          "number": "10.1.3",
+          "title": "Choose histogram counts, proportions or densities"
+        },
+        {
+          "html_target": "index.html#ch10-10-1-4-set-the-support-units-and-colours",
+          "level": 4,
+          "number": "10.1.4",
+          "title": "Set the support, units and colours"
+        },
+        {
+          "html_target": "index.html#ch10-10-1-5-compare-threshold-exceedance-rates",
+          "level": 4,
+          "number": "10.1.5",
+          "title": "Compare threshold exceedance rates"
+        },
+        {
+          "html_target": "index.html#ch10-10-2-build-a-multi-metric-summary-by-shared-identity",
+          "level": 3,
+          "number": "10.2",
+          "title": "Build a multi-metric summary by shared identity"
+        },
+        {
+          "html_target": "index.html#ch10-10-2-1-keep-time-volume-and-proportions-legible",
+          "level": 4,
+          "number": "10.2.1",
+          "title": "Keep time, volume and proportions legible"
+        },
+        {
+          "html_target": "index.html#ch10-10-2-2-align-rows-groups-and-legend-keys",
+          "level": 4,
+          "number": "10.2.2",
+          "title": "Align rows, groups and legend keys"
+        },
+        {
+          "html_target": "index.html#ch10-10-3-two-more-views-for-common-summary-questions",
+          "level": 3,
+          "number": "10.3",
+          "title": "Two more views for common summary questions"
+        },
+        {
+          "html_target": "index.html#ch10-10-3-1-show-paired-changes-alongside-observed-levels",
+          "level": 4,
+          "number": "10.3.1",
+          "title": "Show paired changes alongside observed levels"
+        },
+        {
+          "html_target": "index.html#ch10-10-3-2-show-the-denominator-behind-a-rate",
+          "level": 4,
+          "number": "10.3.2",
+          "title": "Show the denominator behind a rate"
+        },
+        {
+          "html_target": "index.html#ch10-10-3-3-further-plot-ideas",
+          "level": 4,
+          "number": "10.3.3",
+          "title": "Further plot ideas"
+        },
+        {
+          "html_target": "index.html#ch10-10-4-show-categories-on-a-dot-heatmap",
+          "level": 3,
+          "number": "10.4",
+          "title": "Show categories on a dot heatmap"
+        },
+        {
+          "html_target": "index.html#ch10-10-4-1-map-columns-from-a-long-table",
+          "level": 4,
+          "number": "10.4.1",
+          "title": "Map columns from a long table"
+        },
+        {
+          "html_target": "index.html#ch10-10-4-2-read-colour-area-and-shape-separately",
+          "level": 4,
+          "number": "10.4.2",
+          "title": "Read colour, area and shape separately"
+        }
+      ],
+      "source_markdown": "SUMMARY_PLOTS.md",
+      "source_markdown_sha256": "7e4ee8acc274617e86505a954cac2c570320da5ed43163813b2796f9055b391d",
+      "title": "Compare distributions and build summary panels"
+    },
+    {
+      "bundled_markdown": "references/chapters/chapter-11.md",
+      "html_target": "index.html#chapter-11",
+      "number": 11,
+      "sections": [
+        {
+          "html_target": "index.html#ch11-11-1-read-values-through-colour-and-height",
+          "level": 3,
+          "number": "11.1",
+          "title": "Read values through colour and height"
+        },
+        {
+          "html_target": "index.html#ch11-11-1-1-compare-the-same-matrix-in-two-views",
+          "level": 4,
+          "number": "11.1.1",
+          "title": "Compare the same matrix in two views"
+        },
+        {
+          "html_target": "index.html#ch11-11-1-2-choose-the-base-behind-the-prisms",
+          "level": 4,
+          "number": "11.1.2",
+          "title": "Choose the base behind the prisms"
+        },
+        {
+          "html_target": "index.html#ch11-11-1-3-understand-local-normalization-and-clipping",
+          "level": 4,
+          "number": "11.1.3",
+          "title": "Understand local normalization and clipping"
+        },
+        {
+          "html_target": "index.html#ch11-11-2-control-prism-geometry-and-physical-size",
+          "level": 3,
+          "number": "11.2",
+          "title": "Control prism geometry and physical size"
+        },
+        {
+          "html_target": "index.html#ch11-11-2-1-allocate-width-height-and-depth",
+          "level": 4,
+          "number": "11.2.1",
+          "title": "Allocate width, height and depth"
+        },
+        {
+          "html_target": "index.html#ch11-11-2-2-set-a-fixed-projection-angle",
+          "level": 4,
+          "number": "11.2.2",
+          "title": "Set a fixed projection angle"
+        },
+        {
+          "html_target": "index.html#ch11-11-2-3-give-the-maximum-front-height-in-millimetres",
+          "level": 4,
+          "number": "11.2.3",
+          "title": "Give the maximum front height in millimetres"
+        },
+        {
+          "html_target": "index.html#ch11-11-2-4-separate-page-resolution-from-body-dimensions",
+          "level": 4,
+          "number": "11.2.4",
+          "title": "Separate page resolution from body dimensions"
+        },
+        {
+          "html_target": "index.html#ch11-11-2-5-keep-titles-and-keys-outside-the-cell-footprints",
+          "level": 4,
+          "number": "11.2.5",
+          "title": "Keep titles and keys outside the cell footprints"
+        },
+        {
+          "html_target": "index.html#ch11-11-3-retain-matrix-structure-and-context",
+          "level": 3,
+          "number": "11.3",
+          "title": "Retain matrix structure and context"
+        },
+        {
+          "html_target": "index.html#ch11-11-3-1-decide-whether-to-show-the-clustering-trees",
+          "level": 4,
+          "number": "11.3.1",
+          "title": "Decide whether to show the clustering trees"
+        },
+        {
+          "html_target": "index.html#ch11-11-3-2-use-named-slices-and-unequal-gaps",
+          "level": 4,
+          "number": "11.3.2",
+          "title": "Use named slices and unequal gaps"
+        },
+        {
+          "html_target": "index.html#ch11-11-3-3-add-independent-metadata-on-the-margins",
+          "level": 4,
+          "number": "11.3.3",
+          "title": "Add independent metadata on the margins"
+        },
+        {
+          "html_target": "index.html#ch11-11-3-4-append-a-native-drawing-layer",
+          "level": 4,
+          "number": "11.3.4",
+          "title": "Append a native drawing layer"
+        },
+        {
+          "html_target": "index.html#ch11-11-3-5-align-a-numeric-companion-along-sensor-rows",
+          "level": 4,
+          "number": "11.3.5",
+          "title": "Align a numeric companion along sensor rows"
+        },
+        {
+          "html_target": "index.html#ch11-11-3-6-stack-a-flat-and-projected-view-along-passes",
+          "level": 4,
+          "number": "11.3.6",
+          "title": "Stack a flat and projected view along passes"
+        },
+        {
+          "html_target": "index.html#ch11-11-3-7-copy-subset-and-rename-a-projected-object",
+          "level": 4,
+          "number": "11.3.7",
+          "title": "Copy, subset and rename a projected object"
+        },
+        {
+          "html_target": "index.html#ch11-11-4-project-a-distribution-matrix",
+          "level": 3,
+          "number": "11.4",
+          "title": "Project a distribution matrix"
+        },
+        {
+          "html_target": "index.html#ch11-11-4-1-distinguish-smoothed-density-from-binned-frequency",
+          "level": 4,
+          "number": "11.4.1",
+          "title": "Distinguish smoothed density from binned frequency"
+        },
+        {
+          "html_target": "index.html#ch11-11-4-2-choose-count-proportion-or-density",
+          "level": 4,
+          "number": "11.4.2",
+          "title": "Choose count, proportion or density"
+        },
+        {
+          "html_target": "index.html#ch11-11-4-3-state-edge-membership-for-explicit-bins",
+          "level": 4,
+          "number": "11.4.3",
+          "title": "State edge membership for explicit bins"
+        },
+        {
+          "html_target": "index.html#ch11-11-5-draw-custom-prisms-through-the-native-primitives",
+          "level": 3,
+          "number": "11.5",
+          "title": "Draw custom prisms through the native primitives"
+        },
+        {
+          "html_target": "index.html#ch11-11-5-1-use-explicit-front-face-coordinates",
+          "level": 4,
+          "number": "11.5.1",
+          "title": "Use explicit front-face coordinates"
+        },
+        {
+          "html_target": "index.html#ch11-11-5-2-place-prisms-from-ordinary-cell-callbacks",
+          "level": 4,
+          "number": "11.5.2",
+          "title": "Place prisms from ordinary cell callbacks"
+        },
+        {
+          "html_target": "index.html#ch11-11-6-assemble-a-small-ordered-application",
+          "level": 3,
+          "number": "11.6",
+          "title": "Assemble a small ordered application"
+        },
+        {
+          "html_target": "index.html#ch11-11-6-1-preserve-a-time-like-axis-and-selected-labels",
+          "level": 4,
+          "number": "11.6.1",
+          "title": "Preserve a time-like axis and selected labels"
+        },
+        {
+          "html_target": "index.html#ch11-11-6-2-check-input-and-scene-budgets",
+          "level": 4,
+          "number": "11.6.2",
+          "title": "Check input and scene budgets"
+        },
+        {
+          "html_target": "index.html#ch11-11-7-export-and-inspect-the-callable-contracts",
+          "level": 3,
+          "number": "11.7",
+          "title": "Export and inspect the callable contracts"
+        }
+      ],
+      "source_markdown": "PROJECTED.md",
+      "source_markdown_sha256": "f5cb594096dd41b16bcf4c5dff2106410a16d11282d5c4b148cc2203f0362f25",
+      "title": "Add depth to a heatmap"
+    },
+    {
+      "bundled_markdown": "references/chapters/chapter-12.md",
+      "html_target": "index.html#chapter-12",
+      "number": 12,
+      "sections": [
+        {
+          "html_target": "index.html#ch12-12-1-define-the-coordinate-axis",
+          "level": 3,
+          "number": "12.1",
+          "title": "Define the coordinate axis"
+        },
+        {
+          "html_target": "index.html#ch12-12-1-1-tile-a-named-assembly",
+          "level": 4,
+          "number": "12.1.1",
+          "title": "Tile a named assembly"
+        },
+        {
+          "html_target": "index.html#ch12-12-1-2-convert-coordinates-explicitly",
+          "level": 4,
+          "number": "12.1.2",
+          "title": "Convert coordinates explicitly"
+        },
+        {
+          "html_target": "index.html#ch12-12-2-measure-signal-and-coverage-separately",
+          "level": 3,
+          "number": "12.2",
+          "title": "Measure signal and coverage separately"
+        },
+        {
+          "html_target": "index.html#ch12-12-2-1-choose-a-numeric-overlap-summary",
+          "level": 4,
+          "number": "12.2.1",
+          "title": "Choose a numeric overlap summary"
+        },
+        {
+          "html_target": "index.html#ch12-12-2-2-keep-missing-windows-distinct-from-zero",
+          "level": 4,
+          "number": "12.2.2",
+          "title": "Keep missing windows distinct from zero"
+        },
+        {
+          "html_target": "index.html#ch12-12-2-3-discrete-states-and-overlap-flags",
+          "level": 4,
+          "number": "12.2.3",
+          "title": "Discrete states and overlap flags"
+        },
+        {
+          "html_target": "index.html#ch12-12-3-align-tracks-on-the-same-genome",
+          "level": 3,
+          "number": "12.3",
+          "title": "Align tracks on the same genome"
+        },
+        {
+          "html_target": "index.html#ch12-12-3-1-stack-measurements-segment-states-and-annotations",
+          "level": 4,
+          "number": "12.3.1",
+          "title": "Stack measurements, segment states and annotations"
+        },
+        {
+          "html_target": "index.html#ch12-12-3-2-match-landmarks-and-choose-an-orientation",
+          "level": 4,
+          "number": "12.3.2",
+          "title": "Match landmarks and choose an orientation"
+        },
+        {
+          "html_target": "index.html#ch12-12-3-3-align-accessibility-and-cpg-methylation",
+          "level": 4,
+          "number": "12.3.3",
+          "title": "Align accessibility and CpG methylation"
+        },
+        {
+          "html_target": "index.html#ch12-12-4-zoom-and-compare",
+          "level": 3,
+          "number": "12.4",
+          "title": "Zoom and compare"
+        },
+        {
+          "html_target": "index.html#ch12-12-4-1-see-strand-specific-signal-in-one-locus",
+          "level": 4,
+          "number": "12.4.1",
+          "title": "See strand-specific signal in one locus"
+        },
+        {
+          "html_target": "index.html#ch12-12-4-2-require-coverage-before-showing-a-difference",
+          "level": 4,
+          "number": "12.4.2",
+          "title": "Require coverage before showing a difference"
+        },
+        {
+          "html_target": "index.html#ch12-12-5-input-and-output-checklist",
+          "level": 3,
+          "number": "12.5",
+          "title": "Input and output checklist"
+        }
+      ],
+      "source_markdown": "GENOME.md",
+      "source_markdown_sha256": "dc1779e56a2896a78057f0a3436fba3b8aaadbdc442fa1689ae38a8e6a498a6d",
+      "title": "Map signals along chromosomes"
+    },
+    {
+      "bundled_markdown": "references/chapters/chapter-13.md",
+      "html_target": "index.html#chapter-13",
+      "number": 13,
+      "sections": [
+        {
+          "html_target": "index.html#ch13-13-1-read-expression-timing-in-context",
+          "level": 3,
+          "number": "13.1",
+          "title": "Read expression timing in context"
+        },
+        {
+          "html_target": "index.html#ch13-13-1-1-pair-relative-patterns-with-observed-levels",
+          "level": 4,
+          "number": "13.1.1",
+          "title": "Pair relative patterns with observed levels"
+        },
+        {
+          "html_target": "index.html#ch13-13-1-2-align-feature-categories-and-lengths",
+          "level": 4,
+          "number": "13.1.2",
+          "title": "Align feature categories and lengths"
+        },
+        {
+          "html_target": "index.html#ch13-13-2-follow-incidents-over-time",
+          "level": 3,
+          "number": "13.2",
+          "title": "Follow incidents over time"
+        },
+        {
+          "html_target": "index.html#ch13-13-2-1-keep-the-time-axis-chronological",
+          "level": 4,
+          "number": "13.2.1",
+          "title": "Keep the time axis chronological"
+        },
+        {
+          "html_target": "index.html#ch13-13-2-2-read-totals-on-both-margins",
+          "level": 4,
+          "number": "13.2.2",
+          "title": "Read totals on both margins"
+        },
+        {
+          "html_target": "index.html#ch13-13-3-link-single-cell-detail-to-group-summaries",
+          "level": 3,
+          "number": "13.3",
+          "title": "Link single-cell detail to group summaries"
+        },
+        {
+          "html_target": "index.html#ch13-13-3-1-retain-variation-within-known-groups",
+          "level": 4,
+          "number": "13.3.1",
+          "title": "Retain variation within known groups"
+        },
+        {
+          "html_target": "index.html#ch13-13-3-2-encode-mean-and-detection-separately",
+          "level": 4,
+          "number": "13.3.2",
+          "title": "Encode mean and detection separately"
+        },
+        {
+          "html_target": "index.html#ch13-13-4-align-methylation-with-another-assay",
+          "level": 3,
+          "number": "13.4",
+          "title": "Align methylation with another assay"
+        },
+        {
+          "html_target": "index.html#ch13-13-4-1-preserve-paired-sample-identities",
+          "level": 4,
+          "number": "13.4.1",
+          "title": "Preserve paired sample identities"
+        },
+        {
+          "html_target": "index.html#ch13-13-4-2-add-a-descriptive-association-panel",
+          "level": 4,
+          "number": "13.4.2",
+          "title": "Add a descriptive association panel"
+        },
+        {
+          "html_target": "index.html#ch13-13-5-read-methylation-profiles-around-an-anchor",
+          "level": 3,
+          "number": "13.5",
+          "title": "Read methylation profiles around an anchor"
+        },
+        {
+          "html_target": "index.html#ch13-13-5-1-use-an-explicit-anchor-and-signed-offsets",
+          "level": 4,
+          "number": "13.5.1",
+          "title": "Use an explicit anchor and signed offsets"
+        },
+        {
+          "html_target": "index.html#ch13-13-5-2-include-the-amount-of-supporting-data",
+          "level": 4,
+          "number": "13.5.2",
+          "title": "Include the amount of supporting data"
+        },
+        {
+          "html_target": "index.html#ch13-13-6-compare-paired-trials-and-their-distributions",
+          "level": 3,
+          "number": "13.6",
+          "title": "Compare paired trials and their distributions"
+        },
+        {
+          "html_target": "index.html#ch13-13-6-1-keep-changes-paired-by-trial",
+          "level": 4,
+          "number": "13.6.1",
+          "title": "Keep changes paired by trial"
+        },
+        {
+          "html_target": "index.html#ch13-13-6-2-put-two-boxplots-beside-each-row",
+          "level": 4,
+          "number": "13.6.2",
+          "title": "Put two boxplots beside each row"
+        },
+        {
+          "html_target": "index.html#ch13-13-7-three-additional-applications",
+          "level": 3,
+          "number": "13.7",
+          "title": "Three additional applications"
+        },
+        {
+          "html_target": "index.html#ch13-13-7-1-draw-a-signed-correlation-triangle",
+          "level": 4,
+          "number": "13.7.1",
+          "title": "Draw a signed correlation triangle"
+        },
+        {
+          "html_target": "index.html#ch13-13-7-2-read-classification-errors-with-their-denominators",
+          "level": 4,
+          "number": "13.7.2",
+          "title": "Read classification errors with their denominators"
+        },
+        {
+          "html_target": "index.html#ch13-13-7-3-align-overlapping-events-with-a-measured-signal",
+          "level": 4,
+          "number": "13.7.3",
+          "title": "Align overlapping events with a measured signal"
+        }
+      ],
+      "source_markdown": "APPLICATIONS.md",
+      "source_markdown_sha256": "b0c7c5120d43bc3e850fdffd5cc9f775f62fb9d1688af49afc1f2b1ed3a8fbf8",
+      "title": "Build complete analytical figures"
+    },
+    {
+      "bundled_markdown": "references/chapters/chapter-14.md",
+      "html_target": "index.html#chapter-14",
+      "number": 14,
+      "sections": [
+        {
+          "html_target": "index.html#ch14-14-1-fix-the-physical-size-of-each-cell",
+          "level": 3,
+          "number": "14.1",
+          "title": "Fix the physical size of each cell"
+        },
+        {
+          "html_target": "index.html#ch14-14-1-1-size-the-body-from-the-displayed-matrix",
+          "level": 4,
+          "number": "14.1.1",
+          "title": "Size the body from the displayed matrix"
+        },
+        {
+          "html_target": "index.html#ch14-14-1-2-check-the-geometry-at-export",
+          "level": 4,
+          "number": "14.1.2",
+          "title": "Check the geometry at export"
+        },
+        {
+          "html_target": "index.html#ch14-14-2-carry-a-reference-order-to-another-measurement",
+          "level": 3,
+          "number": "14.2",
+          "title": "Carry a reference order to another measurement"
+        },
+        {
+          "html_target": "index.html#ch14-14-2-1-save-the-baseline-order-as-ids",
+          "level": 4,
+          "number": "14.2.1",
+          "title": "Save the baseline order as IDs"
+        },
+        {
+          "html_target": "index.html#ch14-14-2-2-match-the-follow-up-on-both-axes",
+          "level": 4,
+          "number": "14.2.2",
+          "title": "Match the follow-up on both axes"
+        },
+        {
+          "html_target": "index.html#ch14-14-3-make-exceptions-visible-on-a-fixed-scale",
+          "level": 3,
+          "number": "14.3",
+          "title": "Make exceptions visible on a fixed scale"
+        },
+        {
+          "html_target": "index.html#ch14-14-3-1-label-readings-beyond-the-colour-limits",
+          "level": 4,
+          "number": "14.3.1",
+          "title": "Label readings beyond the colour limits"
+        },
+        {
+          "html_target": "index.html#ch14-14-3-2-draw-missing-cells-as-an-explicit-state",
+          "level": 4,
+          "number": "14.3.2",
+          "title": "Draw missing cells as an explicit state"
+        },
+        {
+          "html_target": "index.html#ch14-14-4-export-a-figure-with-its-settings-and-order",
+          "level": 3,
+          "number": "14.4",
+          "title": "Export a figure with its settings and order"
+        },
+        {
+          "html_target": "index.html#ch14-14-4-1-choose-how-much-to-include",
+          "level": 4,
+          "number": "14.4.1",
+          "title": "Choose how much to include"
+        },
+        {
+          "html_target": "index.html#ch14-14-4-2-verify-the-files-and-read-the-displayed-order",
+          "level": 4,
+          "number": "14.4.2",
+          "title": "Verify the files and read the displayed order"
+        }
+      ],
+      "source_markdown": "TECHNIQUES.md",
+      "source_markdown_sha256": "2ffa37bfa3268f5eb8778ca3f1c8c353392ccf6de390a956e349b2c824afdf3d",
+      "title": "Keep heatmap comparisons consistent"
+    },
+    {
+      "bundled_markdown": "references/chapters/chapter-15.md",
+      "html_target": "index.html#chapter-15",
+      "number": 15,
+      "sections": [
+        {
+          "html_target": "index.html#16_signal_single",
+          "level": 3,
+          "number": "15.1",
+          "title": "One signal and a pooled mean profile"
+        },
+        {
+          "html_target": "index.html#ch15-1-read",
+          "level": 4,
+          "number": "15.1.1",
+          "title": "Read the figure"
+        },
+        {
+          "html_target": "index.html#ch15-1-run",
+          "level": 4,
+          "number": "15.1.2",
+          "title": "Run the example"
+        },
+        {
+          "html_target": "index.html#16_signal_groups",
+          "level": 3,
+          "number": "15.2",
+          "title": "Known groups across three aligned signals"
+        },
+        {
+          "html_target": "index.html#ch15-2-read",
+          "level": 4,
+          "number": "15.2.1",
+          "title": "Read the figure"
+        },
+        {
+          "html_target": "index.html#ch15-2-run",
+          "level": 4,
+          "number": "15.2.2",
+          "title": "Run the example"
+        },
+        {
+          "html_target": "index.html#16_signal_windows",
+          "level": 3,
+          "number": "15.3",
+          "title": "Wide parent matrix and an exact centre crop"
+        },
+        {
+          "html_target": "index.html#ch15-3-read",
+          "level": 4,
+          "number": "15.3.1",
+          "title": "Read the figure"
+        },
+        {
+          "html_target": "index.html#ch15-3-run",
+          "level": 4,
+          "number": "15.3.2",
+          "title": "Run the example"
+        },
+        {
+          "html_target": "index.html#16_signal_kmeans",
+          "level": 3,
+          "number": "15.4",
+          "title": "K-means groups from region-level signal means"
+        },
+        {
+          "html_target": "index.html#ch15-4-read",
+          "level": 4,
+          "number": "15.4.1",
+          "title": "Read the figure"
+        },
+        {
+          "html_target": "index.html#ch15-4-run",
+          "level": 4,
+          "number": "15.4.2",
+          "title": "Run the example"
+        },
+        {
+          "html_target": "index.html#16_signal_scales",
+          "level": 3,
+          "number": "15.5",
+          "title": "Separate and shared scales from one preparation"
+        },
+        {
+          "html_target": "index.html#ch15-5-read",
+          "level": 4,
+          "number": "15.5.1",
+          "title": "Read the figure"
+        },
+        {
+          "html_target": "index.html#ch15-5-run",
+          "level": 4,
+          "number": "15.5.2",
+          "title": "Run the example"
+        },
+        {
+          "html_target": "index.html#16_signal_paired_change",
+          "level": 3,
+          "number": "15.6",
+          "title": "Trace where a paired signal moves"
+        },
+        {
+          "html_target": "index.html#ch15-6-read",
+          "level": 4,
+          "number": "15.6.1",
+          "title": "Read the figure"
+        },
+        {
+          "html_target": "index.html#ch15-6-run",
+          "level": 4,
+          "number": "15.6.2",
+          "title": "Run the example"
+        },
+        {
+          "html_target": "index.html#16_signal_direction",
+          "level": 3,
+          "number": "15.7",
+          "title": "Orient opposing signals to the same direction"
+        },
+        {
+          "html_target": "index.html#ch15-7-read",
+          "level": 4,
+          "number": "15.7.1",
+          "title": "Read the figure"
+        },
+        {
+          "html_target": "index.html#ch15-7-run",
+          "level": 4,
+          "number": "15.7.2",
+          "title": "Run the example"
+        },
+        {
+          "html_target": "index.html#16_signal_peak_order",
+          "level": 3,
+          "number": "15.8",
+          "title": "Reveal the main pulse and its echo by sorting the rows"
+        },
+        {
+          "html_target": "index.html#ch15-8-read",
+          "level": 4,
+          "number": "15.8.1",
+          "title": "Read the figure"
+        },
+        {
+          "html_target": "index.html#ch15-8-run",
+          "level": 4,
+          "number": "15.8.2",
+          "title": "Run the example"
+        }
+      ],
+      "source_markdown": "SIGNAL_HEATMAP.md",
+      "source_markdown_sha256": "dfd5c5d4f4f80c25771ba70b4c4d38422824bd0e1d221b4de894c2779604eb1d",
+      "title": "Signal-profile heatmaps"
+    },
+    {
+      "bundled_markdown": "references/chapters/chapter-16.md",
+      "html_target": "index.html#chapter-16",
+      "number": 16,
+      "sections": [
+        {
+          "html_target": "index.html#development-16-1",
+          "level": 3,
+          "number": "16.1",
+          "title": "PyCharm"
+        },
+        {
+          "html_target": "index.html#development-16-2",
+          "level": 3,
+          "number": "16.2",
+          "title": "RStudio"
+        },
+        {
+          "html_target": "index.html#development-16-2-1",
+          "level": 3,
+          "number": "16.2.1",
+          "title": "Seurat: PBMC 3K tutorial data"
+        },
+        {
+          "html_target": "index.html#development-16-2-2",
+          "level": 3,
+          "number": "16.2.2",
+          "title": "Set up RStudio and run the complete example"
+        },
+        {
+          "html_target": "index.html#development-16-2-3",
+          "level": 3,
+          "number": "16.2.3",
+          "title": "Full R code"
+        },
+        {
+          "html_target": "index.html#development-16-2-4",
+          "level": 3,
+          "number": "16.2.4",
+          "title": "Read the large split heatmap and marker panel"
+        },
+        {
+          "html_target": "index.html#development-16-2-5",
+          "level": 3,
+          "number": "16.2.5",
+          "title": "Use your own Seurat object"
+        },
+        {
+          "html_target": "index.html#development-16-2-6",
+          "level": 3,
+          "number": "16.2.6",
+          "title": "Bulk RNA-seq: an FPKM data.frame with six sample groups"
+        },
+        {
+          "html_target": "index.html#development-16-2-7",
+          "level": 3,
+          "number": "16.2.7",
+          "title": "Set up and run the bulk example in RStudio"
+        },
+        {
+          "html_target": "index.html#development-16-2-8",
+          "level": 3,
+          "number": "16.2.8",
+          "title": "Full R code for the bulk data.frame example"
+        },
+        {
+          "html_target": "index.html#development-16-2-9",
+          "level": 3,
+          "number": "16.2.9",
+          "title": "Read the 10,000-gene bulk heatmap"
+        },
+        {
+          "html_target": "index.html#development-16-2-10",
+          "level": 3,
+          "number": "16.2.10",
+          "title": "Use expression and annotations already loaded in R"
+        },
+        {
+          "html_target": "index.html#development-16-3",
+          "level": 3,
+          "number": "16.3",
+          "title": "Jupyter notebook"
+        },
+        {
+          "html_target": "index.html#development-16-4",
+          "level": 3,
+          "number": "16.4",
+          "title": "Compare the same 10,000 × 10,000 PNG export"
+        }
+      ],
+      "source_markdown": "DEV_ENVIRONMENTS.md",
+      "source_markdown_sha256": "04c56e2fdc7fe70a455ff849c574ac399045337a5830d1809a8927e2262fe312",
+      "title": "Development environments"
+    }
+  ],
+  "guide_assets_included": false,
+  "guide_entrypoint": "index.html",
+  "guide_example_scripts_included": false,
+  "schema_version": 1,
+  "section_count": 392
+}
