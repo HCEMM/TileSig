@@ -1,0 +1,26 @@
+# PyPI ships the API and required packaging/license metadata only.
+include pyproject.toml setup.cfg MANIFEST.in PACKAGE_README.md LICENSE CITATION.cff
+recursive-include fast_pycomplexheatmap/vis_project-main/src/tilesig *.py
+exclude README.md PROJECT_PRINCIPLES.md RELEASE.md GITHUB_UPLOAD.md
+exclude RELEASE_ARTIFACTS.json VALIDATION.md VALIDATION_2026-12-01.md SHA256SUMS.txt
+exclude TILESIG_AI_GUIDE.md
+prune .github
+prune ai
+prune benchmarks
+prune docs
+prune examples
+prune figures
+prune release
+prune releases
+prune tests
+prune tools
+prune validation
+prune ComplexHeatmap-master
+prune PyComplexHeatmap-main
+prune fast_pycomplexheatmap/vis_project-main/scripts
+prune fast_pycomplexheatmap/vis_project-main/examples
+exclude fast_pycomplexheatmap/vis_project-main/config.example.yaml
+exclude fast_pycomplexheatmap/vis_project-main/requirements*.txt
+global-exclude __pycache__ *.py[cod]
+
+exclude .gitignore
